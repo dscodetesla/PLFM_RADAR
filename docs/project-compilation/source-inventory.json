@@ -1,0 +1,4526 @@
+{
+  "base_commit": "13120d2ee25fe8f3ca375e5b23c05973806799c7",
+  "scope": "tracked regular files in pilot snapshot; excludes new compilation files",
+  "entries": [
+    {
+      "path": ".agents/skills/artifact-evidence/SKILL.md",
+      "bytes": 1169,
+      "sha256": "8cd3dc1af4b1c1558e9d038bcb2bfd08d23b88443dbc0e6bd38602ef39073e27"
+    },
+    {
+      "path": ".agents/skills/cloud-mcp-pilot/SKILL.md",
+      "bytes": 1348,
+      "sha256": "fde1e03d14fc15e55de061d7f21f764f38b1e94ef63a25d025267e625334db6d"
+    },
+    {
+      "path": ".github/workflows/ci-tests.yml",
+      "bytes": 3925,
+      "sha256": "a7d616256aeea7a26d0378fa704aa250f88b0469ba9b04d3d4c211cf0e2b0675"
+    },
+    {
+      "path": ".gitignore",
+      "bytes": 1728,
+      "sha256": "82dcb89531aeace6f92c0dca585ca9c91667d89fed5687e5b9158e678497b5ed"
+    },
+    {
+      "path": ".python-version",
+      "bytes": 8,
+      "sha256": "f50159fad3f4319868eb38717b91d55843c41e9803014c8de05e116a6d0bcfdc"
+    },
+    {
+      "path": "1_Project_Description/Project_Description.docx",
+      "bytes": 2460606,
+      "sha256": "a74e00b3803bbcd5689f979dc48a92f1e1efca9f17f544aa341c951d9e57f8c7"
+    },
+    {
+      "path": "2_Functional Diagram & Interconnection Matrices/RADAR_V6.drawio",
+      "bytes": 63803,
+      "sha256": "d0457ddfe2a92324aad3c6742053bd63d6ac1fd48c2d1d1f3cf5fb78f1ef0368"
+    },
+    {
+      "path": "2_Functional Diagram & Interconnection Matrices/RADAR_V6.jpg",
+      "bytes": 186550,
+      "sha256": "93cfe5784162ab15ae9bd6faca8d78c14dfc681d537ffc78c3674bc6326f5327"
+    },
+    {
+      "path": "2_Functional Diagram & Interconnection Matrices/RADAR_V6_V2.png",
+      "bytes": 454081,
+      "sha256": "b0a6cb6ff0d50a08f27e81db662ba4a6da5bebe29d532a3096300b2433e3bf04"
+    },
+    {
+      "path": "3_Power Management/Power Management V6.xlsx",
+      "bytes": 17410,
+      "sha256": "a182ce31e3bff8533bebcc85f14503951cc36910dbd42d6b005b191845eb5396"
+    },
+    {
+      "path": "4_Schematics and Boards Layout/4_4_Board Stack-up/Stack_Hybrid.png",
+      "bytes": 142343,
+      "sha256": "8fdd1507c5560c86bb36848ad53db7ec97f1f80b77d189e095be6c3fad0c1f23"
+    },
+    {
+      "path": "4_Schematics and Boards Layout/4_6_Schematics/Antennas/Patch/4x4/Phased_Array_Ant.brd",
+      "bytes": 57403,
+      "sha256": "6d23e7cc4e6d95c0f24957db893b5fbe539984da62e5cb00274a3205890b6aa1"
+    },
+    {
+      "path": "4_Schematics and Boards Layout/4_6_Schematics/Antennas/Patch/4x4/Phased_Array_Ant.sch",
+      "bytes": 34490,
+      "sha256": "588220caf1e605f84b52703af0fc16e90daab5b5591504a2dd59a744fb282d53"
+    },
+    {
+      "path": "4_Schematics and Boards Layout/4_6_Schematics/Antennas/Patch/8x16/Patch_Anetnna_16_8.b#1",
+      "bytes": 53646,
+      "sha256": "d4911d0f3a247d4e6025b1c90ffe78fbed94c84cb6c2c98f0e35dc18d387bb43"
+    },
+    {
+      "path": "4_Schematics and Boards Layout/4_6_Schematics/Antennas/Patch/8x16/Patch_Anetnna_16_8.b#2",
+      "bytes": 53493,
+      "sha256": "590c3e72c18afecd9d7bd600805169cf930cbb14e6041a4929e22ec5704ce2a8"
+    },
+    {
+      "path": "4_Schematics and Boards Layout/4_6_Schematics/Antennas/Patch/8x16/Patch_Anetnna_16_8.b#3",
+      "bytes": 64583,
+      "sha256": "eeae9a2fbeb271b8b4cb21350ede49b7c48698d5cf3597c788f2715e825861f4"
+    },
+    {
+      "path": "4_Schematics and Boards Layout/4_6_Schematics/Antennas/Patch/8x16/Patch_Anetnna_16_8.b#4",
+      "bytes": 67338,
+      "sha256": "8bab367b75e9e0f9da03d742143d00254dfda6babfa1fa3aaac2777b276cc745"
+    },
+    {
+      "path": "4_Schematics and Boards Layout/4_6_Schematics/Antennas/Patch/8x16/Patch_Anetnna_16_8.b#5",
+      "bytes": 61134,
+      "sha256": "b956631cb2d5ce235d48cd4f05a759764a4570f7f79e736f3485d852947c8bac"
+    },
+    {
+      "path": "4_Schematics and Boards Layout/4_6_Schematics/Antennas/Patch/8x16/Patch_Anetnna_16_8.b#6",
+      "bytes": 60604,
+      "sha256": "631bb1482f693ad1553b2a68072eb93908e083f9262f60e008feadeb2f9f4083"
+    },
+    {
+      "path": "4_Schematics and Boards Layout/4_6_Schematics/Antennas/Patch/8x16/Patch_Anetnna_16_8.b#7",
+      "bytes": 57695,
+      "sha256": "068aa879fff77cd0aeb3409706061ca0a49f904b7511e4714e88952226e974b1"
+    },
+    {
+      "path": "4_Schematics and Boards Layout/4_6_Schematics/Antennas/Patch/8x16/Patch_Anetnna_16_8.b#8",
+      "bytes": 57553,
+      "sha256": "7cc02d633d55b97d41d84960d9957e42d1cc3be8df59a9365ab53ffe58cfdcf9"
+    },
+    {
+      "path": "4_Schematics and Boards Layout/4_6_Schematics/Antennas/Patch/8x16/Patch_Anetnna_16_8.b#9",
+      "bytes": 59740,
+      "sha256": "c9aa4cb00094d19b5691f1f24acd5573e371dfb8d80013504519dbf973440d3e"
+    },
+    {
+      "path": "4_Schematics and Boards Layout/4_6_Schematics/Antennas/Patch/8x16/Patch_Anetnna_16_8.brd",
+      "bytes": 53938,
+      "sha256": "fda43223fe70de5b4fdaae8e6ea79b190ac373e4e30497d17b3b76003637b51b"
+    },
+    {
+      "path": "4_Schematics and Boards Layout/4_6_Schematics/Antennas/Patch/8x16/Patch_Anetnna_16_8.s#1",
+      "bytes": 31510,
+      "sha256": "46ca669f6bea4742e83a923e8b33ebd5c5cf4612cc7ab6e4c84c8fb17a58ae1e"
+    },
+    {
+      "path": "4_Schematics and Boards Layout/4_6_Schematics/Antennas/Patch/8x16/Patch_Anetnna_16_8.s#2",
+      "bytes": 31510,
+      "sha256": "92950288ce7ea9bcacf65d7f84ae688f5e43f403b5037b751dee8e85094172b4"
+    },
+    {
+      "path": "4_Schematics and Boards Layout/4_6_Schematics/Antennas/Patch/8x16/Patch_Anetnna_16_8.s#3",
+      "bytes": 24670,
+      "sha256": "d890e6a47928b5e263aee1fbbebbe60dcfb4ce9ee39f4f7db2ed11eb531e3bb7"
+    },
+    {
+      "path": "4_Schematics and Boards Layout/4_6_Schematics/Antennas/Patch/8x16/Patch_Anetnna_16_8.s#4",
+      "bytes": 1463,
+      "sha256": "45784b68acb47fef6209a074b157d07e6eaa688376bea6ce95f384e82c0f1d6f"
+    },
+    {
+      "path": "4_Schematics and Boards Layout/4_6_Schematics/Antennas/Patch/8x16/Patch_Anetnna_16_8.sch",
+      "bytes": 24783,
+      "sha256": "c0e18e696e838f73e447065faabcb90f9193c79d3c02060893300edeb418204d"
+    },
+    {
+      "path": "4_Schematics and Boards Layout/4_6_Schematics/Antennas/Patch/8x16/place.scr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "4_Schematics and Boards Layout/4_6_Schematics/Antennas/Waveguide/DFSWA.dwg",
+      "bytes": 96190,
+      "sha256": "05a7d994d32460688c6f8970b99c64bc959db769c82395b83af1f58a347fad81"
+    },
+    {
+      "path": "4_Schematics and Boards Layout/4_6_Schematics/Antennas/Waveguide/Dielectric_Filled_Waveguide_Array_Spec.docx",
+      "bytes": 34907,
+      "sha256": "28ce7ab2a59adc6b0e53827e8041c49c56fffc777f204a6b8ee0ee14860d9807"
+    },
+    {
+      "path": "4_Schematics and Boards Layout/4_6_Schematics/FrequencySynthesizerBoard/Clocks_Freq_Synth_board.brd",
+      "bytes": 469841,
+      "sha256": "136eaedc18ee87fe3ec39602290f62514e778b6b5c42938ed0b3f362d2f5ac08"
+    },
+    {
+      "path": "4_Schematics and Boards Layout/4_6_Schematics/FrequencySynthesizerBoard/Clocks_Freq_Synth_board.sch",
+      "bytes": 1825451,
+      "sha256": "6e4e52f35e1c3c40bb0f0430996482d173112e7a2d9f4d6bcd3578654e859cee"
+    },
+    {
+      "path": "4_Schematics and Boards Layout/4_6_Schematics/MainBoard/RADAR_Main_Board.brd",
+      "bytes": 2752719,
+      "sha256": "5515c7483bb719b478464466eb8cd8a018b1277410a539d3e61948e8a7a9108a"
+    },
+    {
+      "path": "4_Schematics and Boards Layout/4_6_Schematics/MainBoard/RADAR_Main_Board.sch",
+      "bytes": 2759870,
+      "sha256": "05d5dfa2863c011d406f311b0c5c5846bc4d775b1a399dcc8452fa7dfe1b77c8"
+    },
+    {
+      "path": "4_Schematics and Boards Layout/4_6_Schematics/PowerAmplifierBoard/RF_PA.brd",
+      "bytes": 293730,
+      "sha256": "a8f9bd581e5f0aac5b0d1f30333c194eab258a6d5e814eac11ea6fe281c8c75b"
+    },
+    {
+      "path": "4_Schematics and Boards Layout/4_6_Schematics/PowerAmplifierBoard/RF_PA.sch",
+      "bytes": 448836,
+      "sha256": "49792cb6fbd2258410a6d972f0abb4cd3905e2f5c49609ab1d65e8404f900ba9"
+    },
+    {
+      "path": "4_Schematics and Boards Layout/4_6_Schematics/PowerBoard/PowerBoard.brd",
+      "bytes": 514068,
+      "sha256": "8ebf4ced1007120c93b887578f6bddd2ff30110920b8efc5e0e6f6608ec78d97"
+    },
+    {
+      "path": "4_Schematics and Boards Layout/4_6_Schematics/PowerBoard/PowerBoard.sch",
+      "bytes": 828274,
+      "sha256": "7c4840c6620098c098c54ef82d7137896e3d17a06ad3f4f9ecd63a7eb6eb449a"
+    },
+    {
+      "path": "4_Schematics and Boards Layout/4_6_Schematics/Stack_Hybrid.png",
+      "bytes": 60373,
+      "sha256": "599587f5281b41944687465bec287b1aa7bca371c4a75d701e47ee0cb5283278"
+    },
+    {
+      "path": "4_Schematics and Boards Layout/4_7_Production Files/Gerber_Main_Board/BOM_Main_Board.xlsx",
+      "bytes": 21880,
+      "sha256": "7f9590962d4d12598ccb853cd2893026280a66d8cfc3e41c4bb5cf7fc609e655"
+    },
+    {
+      "path": "4_Schematics and Boards Layout/4_7_Production Files/Gerber_Main_Board/CPL.xlsx",
+      "bytes": 38132,
+      "sha256": "a26bd231595d9fcc0b0d4e77b33c05e8fa5a68744e53e416ec80935fbbcbb962"
+    },
+    {
+      "path": "4_Schematics and Boards Layout/4_7_Production Files/Gerber_Main_Board/RADAR_Main_Board.L1",
+      "bytes": 1870936,
+      "sha256": "2de558c701cc93256c2f83659affd369f607f1cc3f5e56e760670abdea5dbba1"
+    },
+    {
+      "path": "4_Schematics and Boards Layout/4_7_Production Files/Gerber_Main_Board/RADAR_Main_Board.L10",
+      "bytes": 188520,
+      "sha256": "438fe6a07f2a809eb077f2446b23a7f2b49cf19ec144ae8b09e5ace83fb1e283"
+    },
+    {
+      "path": "4_Schematics and Boards Layout/4_7_Production Files/Gerber_Main_Board/RADAR_Main_Board.L2",
+      "bytes": 6045043,
+      "sha256": "f806947a23f9430dd0bfce11a26653b904c1acfb51e648856d7d3b7afc66675a"
+    },
+    {
+      "path": "4_Schematics and Boards Layout/4_7_Production Files/Gerber_Main_Board/RADAR_Main_Board.L3",
+      "bytes": 1345742,
+      "sha256": "284bc4fc1acdd05d3c6005bea71e3a8b066f5de4fb3447fa2067cec5c986fc5c"
+    },
+    {
+      "path": "4_Schematics and Boards Layout/4_7_Production Files/Gerber_Main_Board/RADAR_Main_Board.L4",
+      "bytes": 1132386,
+      "sha256": "95aef7f53f752f112deda6f300b98ec52643095616324e2cb3f480b8302afc00"
+    },
+    {
+      "path": "4_Schematics and Boards Layout/4_7_Production Files/Gerber_Main_Board/RADAR_Main_Board.L5",
+      "bytes": 6045043,
+      "sha256": "f806947a23f9430dd0bfce11a26653b904c1acfb51e648856d7d3b7afc66675a"
+    },
+    {
+      "path": "4_Schematics and Boards Layout/4_7_Production Files/Gerber_Main_Board/RADAR_Main_Board.L6",
+      "bytes": 945691,
+      "sha256": "13c4557aafc740ab6b0586f33700611719ffed70cb4e6638e4b1c8d2264565a2"
+    },
+    {
+      "path": "4_Schematics and Boards Layout/4_7_Production Files/Gerber_Main_Board/RADAR_Main_Board.L7",
+      "bytes": 6045043,
+      "sha256": "f806947a23f9430dd0bfce11a26653b904c1acfb51e648856d7d3b7afc66675a"
+    },
+    {
+      "path": "4_Schematics and Boards Layout/4_7_Production Files/Gerber_Main_Board/RADAR_Main_Board.L8",
+      "bytes": 1297917,
+      "sha256": "60b68afc057203eb9c04936c03de1bb9590c0522fe439267bbeabe19b8a3e433"
+    },
+    {
+      "path": "4_Schematics and Boards Layout/4_7_Production Files/Gerber_Main_Board/RADAR_Main_Board.L9",
+      "bytes": 6047133,
+      "sha256": "9e29ae2aacab6d8f6d30f91d44de5124d2301ca3db09b87d021691eb16d6719e"
+    },
+    {
+      "path": "4_Schematics and Boards Layout/4_7_Production Files/Gerber_Main_Board/RADAR_Main_Board.bps",
+      "bytes": 105,
+      "sha256": "30921ee0b6740c79d3a307fd783de877891f7927edfbc91742bbadb019cbb7d8"
+    },
+    {
+      "path": "4_Schematics and Boards Layout/4_7_Production Files/Gerber_Main_Board/RADAR_Main_Board.bsk",
+      "bytes": 105,
+      "sha256": "30921ee0b6740c79d3a307fd783de877891f7927edfbc91742bbadb019cbb7d8"
+    },
+    {
+      "path": "4_Schematics and Boards Layout/4_7_Production Files/Gerber_Main_Board/RADAR_Main_Board.drd",
+      "bytes": 76501,
+      "sha256": "be02bdb4d58faa159d481ea10d16b6ae19d884dd8b8e2691a4f0fe040243bb89"
+    },
+    {
+      "path": "4_Schematics and Boards Layout/4_7_Production Files/Gerber_Main_Board/RADAR_Main_Board.dri",
+      "bytes": 1306,
+      "sha256": "b88fcd6cc32bc86d6349452ed9de62496ae96e2b62cbe169f4e16e5e70454bed"
+    },
+    {
+      "path": "4_Schematics and Boards Layout/4_7_Production Files/Gerber_Main_Board/RADAR_Main_Board.drl",
+      "bytes": 182,
+      "sha256": "a19a79f3bdac16f92e0d2d8f2db5c6690a379ade336d45207bcce74dede0dfed"
+    },
+    {
+      "path": "4_Schematics and Boards Layout/4_7_Production Files/Gerber_Main_Board/RADAR_Main_Board.gpi",
+      "bytes": 1055,
+      "sha256": "63b59c6203144c832d152ea199674ce182b071ba3647eba5f23e59a85824b610"
+    },
+    {
+      "path": "4_Schematics and Boards Layout/4_7_Production Files/Gerber_Main_Board/RADAR_Main_Board.oln",
+      "bytes": 56208,
+      "sha256": "0c65d84cf376d2a508edd4bc88b16aeae5ec3f53503e87c80ac6fa85e238a014"
+    },
+    {
+      "path": "4_Schematics and Boards Layout/4_7_Production Files/Gerber_Main_Board/RADAR_Main_Board.slk",
+      "bytes": 613214,
+      "sha256": "26863d316d20afad0c2f6cd70f3a53f0ec42ed0b54282569eb0978e0b4884692"
+    },
+    {
+      "path": "4_Schematics and Boards Layout/4_7_Production Files/Gerber_Main_Board/RADAR_Main_Board.smb",
+      "bytes": 14883,
+      "sha256": "b4553813cdd1bfa4baec9c20660215e5803b59ce4cde9ce1f25a3251d3c01872"
+    },
+    {
+      "path": "4_Schematics and Boards Layout/4_7_Production Files/Gerber_Main_Board/RADAR_Main_Board.smt",
+      "bytes": 542243,
+      "sha256": "ac5c96dda2eacfff8c04f659f553eee9f033f78990a6df351df6d0d371f5ed29"
+    },
+    {
+      "path": "4_Schematics and Boards Layout/4_7_Production Files/Gerber_Main_Board/RADAR_Main_Board.tps",
+      "bytes": 616839,
+      "sha256": "75abfb0171df8a923aa5006df3a3100b44750359693b1797e93838b797ea826c"
+    },
+    {
+      "path": "4_Schematics and Boards Layout/4_7_Production Files/Gerber_PA/BOM.xlsx",
+      "bytes": 10633,
+      "sha256": "1aec2396e7e9ae6b7134e7a0ac090ab3d8a04c87354c3a2d5e989b00851b3f09"
+    },
+    {
+      "path": "4_Schematics and Boards Layout/4_7_Production Files/Gerber_PA/BOM_PA.xlsx",
+      "bytes": 11788,
+      "sha256": "cc198ce0b57c1d3ac2c3f9c68605759235f11c22a06742cb3ec6ea682ad0bf8a"
+    },
+    {
+      "path": "4_Schematics and Boards Layout/4_7_Production Files/Gerber_PA/CPL.xlsx",
+      "bytes": 10669,
+      "sha256": "e31c92b06f7c71befc7464d2b78ec1ffd0a01c358200b288f4bf586513839b1e"
+    },
+    {
+      "path": "4_Schematics and Boards Layout/4_7_Production Files/Gerber_PA/RF_PA.L1",
+      "bytes": 516980,
+      "sha256": "9ec698cb4c0c349c79b4be22c09aa27112666e18123d56b29a3d0b8fd8c2a9f9"
+    },
+    {
+      "path": "4_Schematics and Boards Layout/4_7_Production Files/Gerber_PA/RF_PA.L2",
+      "bytes": 89732,
+      "sha256": "07cdaf5822de316c256f49a6fbdf3257f2c9871554f831345c4aef82e53e4cf9"
+    },
+    {
+      "path": "4_Schematics and Boards Layout/4_7_Production Files/Gerber_PA/RF_PA.L3",
+      "bytes": 89732,
+      "sha256": "07cdaf5822de316c256f49a6fbdf3257f2c9871554f831345c4aef82e53e4cf9"
+    },
+    {
+      "path": "4_Schematics and Boards Layout/4_7_Production Files/Gerber_PA/RF_PA.L4",
+      "bytes": 92526,
+      "sha256": "511d2f1e98b2ab274eb71fb1fb8caf685c062686e79315997599317fad8cc058"
+    },
+    {
+      "path": "4_Schematics and Boards Layout/4_7_Production Files/Gerber_PA/RF_PA.adb",
+      "bytes": 38894,
+      "sha256": "1af6cac7a8e116145a6b7870c3d103f19c161713c55134f4f177e8b32e05f26d"
+    },
+    {
+      "path": "4_Schematics and Boards Layout/4_7_Production Files/Gerber_PA/RF_PA.adt",
+      "bytes": 38894,
+      "sha256": "1af6cac7a8e116145a6b7870c3d103f19c161713c55134f4f177e8b32e05f26d"
+    },
+    {
+      "path": "4_Schematics and Boards Layout/4_7_Production Files/Gerber_PA/RF_PA.bgl",
+      "bytes": 105,
+      "sha256": "30921ee0b6740c79d3a307fd783de877891f7927edfbc91742bbadb019cbb7d8"
+    },
+    {
+      "path": "4_Schematics and Boards Layout/4_7_Production Files/Gerber_PA/RF_PA.bps",
+      "bytes": 105,
+      "sha256": "30921ee0b6740c79d3a307fd783de877891f7927edfbc91742bbadb019cbb7d8"
+    },
+    {
+      "path": "4_Schematics and Boards Layout/4_7_Production Files/Gerber_PA/RF_PA.bsk",
+      "bytes": 105,
+      "sha256": "30921ee0b6740c79d3a307fd783de877891f7927edfbc91742bbadb019cbb7d8"
+    },
+    {
+      "path": "4_Schematics and Boards Layout/4_7_Production Files/Gerber_PA/RF_PA.drd",
+      "bytes": 5762,
+      "sha256": "e5471da0af6797ab68b6a96396a13c9cd0a456de144b5273300a2a9abe761a7e"
+    },
+    {
+      "path": "4_Schematics and Boards Layout/4_7_Production Files/Gerber_PA/RF_PA.dri",
+      "bytes": 1087,
+      "sha256": "efcb1aca50fc472dbe841167b28950b7f505749ff1bfff7f37ae2aa67399d404"
+    },
+    {
+      "path": "4_Schematics and Boards Layout/4_7_Production Files/Gerber_PA/RF_PA.drl",
+      "bytes": 91,
+      "sha256": "3ec9ad4665602f661c04ae566492cfd395ba0a3307767c68f7783fd9178152a1"
+    },
+    {
+      "path": "4_Schematics and Boards Layout/4_7_Production Files/Gerber_PA/RF_PA.fab",
+      "bytes": 60925,
+      "sha256": "bb9e558d6b9086c4fc918564afc29b4a797be3f4637b567e2e1650d24da448f8"
+    },
+    {
+      "path": "4_Schematics and Boards Layout/4_7_Production Files/Gerber_PA/RF_PA.gpi",
+      "bytes": 1229,
+      "sha256": "3d67bd9105be19140f660f9e61b012d658f02845b117716c7b7f9fae37ee619b"
+    },
+    {
+      "path": "4_Schematics and Boards Layout/4_7_Production Files/Gerber_PA/RF_PA.oln",
+      "bytes": 38894,
+      "sha256": "1af6cac7a8e116145a6b7870c3d103f19c161713c55134f4f177e8b32e05f26d"
+    },
+    {
+      "path": "4_Schematics and Boards Layout/4_7_Production Files/Gerber_PA/RF_PA.slk",
+      "bytes": 92521,
+      "sha256": "a5df9df9986004bf9eb532d33d6b56c12db0090336d80a3fa588dff80519b2ce"
+    },
+    {
+      "path": "4_Schematics and Boards Layout/4_7_Production Files/Gerber_PA/RF_PA.smb",
+      "bytes": 843,
+      "sha256": "d1b2f698ed45b46f61a8d936c1190d9cb9299cebc1687a9b037f5b69e24407a3"
+    },
+    {
+      "path": "4_Schematics and Boards Layout/4_7_Production Files/Gerber_PA/RF_PA.smt",
+      "bytes": 7969,
+      "sha256": "e651f6a22e39c9b3d2bb2d203d61b6911cf04d1eee655102a91e1d7c2ff96d33"
+    },
+    {
+      "path": "4_Schematics and Boards Layout/4_7_Production Files/Gerber_PA/RF_PA.tgl",
+      "bytes": 633,
+      "sha256": "acc7ef18d6f0dda767dce89f1364d95b37b86aaedf45302affa83b7996078a87"
+    },
+    {
+      "path": "4_Schematics and Boards Layout/4_7_Production Files/Gerber_PA/RF_PA.tps",
+      "bytes": 1700480,
+      "sha256": "79c3fe5831f4e925dbacd773bf2de56fa216c0ee2f76568b11bc44407627818b"
+    },
+    {
+      "path": "4_Schematics and Boards Layout/4_7_Production Files/Gerber_PA/RF_PA_MNB",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "4_Schematics and Boards Layout/4_7_Production Files/Gerber_PA/RF_PA_MNT",
+      "bytes": 714,
+      "sha256": "b8f500c7728f95082b21649c2e147670a5e26896de08282869fc9ea9268aff3f"
+    },
+    {
+      "path": "4_Schematics and Boards Layout/4_7_Production Files/Gerber_Patch_Antenna/BOM_Patch_Antenna.xlsx",
+      "bytes": 10669,
+      "sha256": "36206f974125f755628abeb06d3bf8ed01f559dd252bfd90ebaec46cfea5e578"
+    },
+    {
+      "path": "4_Schematics and Boards Layout/4_7_Production Files/Gerber_Patch_Antenna/CPL.xlsx",
+      "bytes": 10346,
+      "sha256": "8224555f1404a73ec0a8f0a4de006cb7d55ca33bee5415e22bb656433995c1f2"
+    },
+    {
+      "path": "4_Schematics and Boards Layout/4_7_Production Files/Gerber_Patch_Antenna/Patch_Anetnna_16_8.L1",
+      "bytes": 8312,
+      "sha256": "ee8d3a199210d326207bb53994db7f71e5ca40bbc042ee2e936a04fd2c76ef33"
+    },
+    {
+      "path": "4_Schematics and Boards Layout/4_7_Production Files/Gerber_Patch_Antenna/Patch_Anetnna_16_8.L2",
+      "bytes": 257096,
+      "sha256": "7856adf7be26fc54daaf9e251c126fffaa63ec860d72d93978e14d11b4492c9a"
+    },
+    {
+      "path": "4_Schematics and Boards Layout/4_7_Production Files/Gerber_Patch_Antenna/Patch_Anetnna_16_8.L3",
+      "bytes": 3653,
+      "sha256": "6bf8855987d3b4d0d276b0c3af642d8257080421b164daf82e82a8ea36a33faa"
+    },
+    {
+      "path": "4_Schematics and Boards Layout/4_7_Production Files/Gerber_Patch_Antenna/Patch_Anetnna_16_8.L4",
+      "bytes": 3653,
+      "sha256": "524bd32194dd8dd0f69155323e66c89448145df8054e3da060d5f7a902005874"
+    },
+    {
+      "path": "4_Schematics and Boards Layout/4_7_Production Files/Gerber_Patch_Antenna/Patch_Anetnna_16_8.adb",
+      "bytes": 22328,
+      "sha256": "ffdc65f52b9bd462c07a9680d6dfbb60a8718f303f315538a76344a2319fffae"
+    },
+    {
+      "path": "4_Schematics and Boards Layout/4_7_Production Files/Gerber_Patch_Antenna/Patch_Anetnna_16_8.adt",
+      "bytes": 64577,
+      "sha256": "10f7f4f150a08def99cae7dcb748e02d56de507d592121b5508e1146f51a00f5"
+    },
+    {
+      "path": "4_Schematics and Boards Layout/4_7_Production Files/Gerber_Patch_Antenna/Patch_Anetnna_16_8.bps",
+      "bytes": 105,
+      "sha256": "30921ee0b6740c79d3a307fd783de877891f7927edfbc91742bbadb019cbb7d8"
+    },
+    {
+      "path": "4_Schematics and Boards Layout/4_7_Production Files/Gerber_Patch_Antenna/Patch_Anetnna_16_8.bsk",
+      "bytes": 105,
+      "sha256": "30921ee0b6740c79d3a307fd783de877891f7927edfbc91742bbadb019cbb7d8"
+    },
+    {
+      "path": "4_Schematics and Boards Layout/4_7_Production Files/Gerber_Patch_Antenna/Patch_Anetnna_16_8.drd",
+      "bytes": 2510,
+      "sha256": "d29b0173f7d3f7065770f11659fd815140a65206ef3cb192add43d0584dfd3d4"
+    },
+    {
+      "path": "4_Schematics and Boards Layout/4_7_Production Files/Gerber_Patch_Antenna/Patch_Anetnna_16_8.dri",
+      "bytes": 1035,
+      "sha256": "cb37b297161ef601d2692eb808ca5abdce04da9b24c9b46ecbc8696a551f7c08"
+    },
+    {
+      "path": "4_Schematics and Boards Layout/4_7_Production Files/Gerber_Patch_Antenna/Patch_Anetnna_16_8.drl",
+      "bytes": 39,
+      "sha256": "c5ee0eea658d58415ba87c8e7d56184a31fe5ea57f31ff17fb1ecff61eb8f2b8"
+    },
+    {
+      "path": "4_Schematics and Boards Layout/4_7_Production Files/Gerber_Patch_Antenna/Patch_Anetnna_16_8.gpi",
+      "bytes": 1277,
+      "sha256": "8ba074809f8924709086122ac828ccf1b379a50315b60132b156177690215332"
+    },
+    {
+      "path": "4_Schematics and Boards Layout/4_7_Production Files/Gerber_Patch_Antenna/Patch_Anetnna_16_8.mnb",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "4_Schematics and Boards Layout/4_7_Production Files/Gerber_Patch_Antenna/Patch_Anetnna_16_8.mnt",
+      "bytes": 721,
+      "sha256": "f10b5bb187d9e7561bb31b1f703a7e3848b32b3f6479e7f78a250de18c5f1f15"
+    },
+    {
+      "path": "4_Schematics and Boards Layout/4_7_Production Files/Gerber_Patch_Antenna/Patch_Anetnna_16_8.oln",
+      "bytes": 22328,
+      "sha256": "ffdc65f52b9bd462c07a9680d6dfbb60a8718f303f315538a76344a2319fffae"
+    },
+    {
+      "path": "4_Schematics and Boards Layout/4_7_Production Files/Gerber_Patch_Antenna/Patch_Anetnna_16_8.slk",
+      "bytes": 16127,
+      "sha256": "cf4da9b8459e8461ede3179d001d226c074efb4dbb8691d1c835326839e8d2c1"
+    },
+    {
+      "path": "4_Schematics and Boards Layout/4_7_Production Files/Gerber_Patch_Antenna/Patch_Anetnna_16_8.smb",
+      "bytes": 3766,
+      "sha256": "ae81c4a624f807be0cd14adc3aefdde6560fc0118f51810684cd65a009d18a81"
+    },
+    {
+      "path": "4_Schematics and Boards Layout/4_7_Production Files/Gerber_Patch_Antenna/Patch_Anetnna_16_8.smt",
+      "bytes": 10592,
+      "sha256": "4f45b2917189e131acf5c809cfec46a5aeb924c1c1532f9de047be9ff29ff7ef"
+    },
+    {
+      "path": "4_Schematics and Boards Layout/4_7_Production Files/Gerber_Patch_Antenna/Patch_Anetnna_16_8.tps",
+      "bytes": 482,
+      "sha256": "2677fa89b32f1ce5a95907817becc40e0ba0765ea4a0fd8d5ce7af8dd92f1250"
+    },
+    {
+      "path": "4_Schematics and Boards Layout/4_7_Production Files/Gerber_PowerBoard/BOM.xlsx",
+      "bytes": 13781,
+      "sha256": "8b524ba54b0e5ca7cd8687c0564493d873a49a591d2cbf007b880c12101a61a3"
+    },
+    {
+      "path": "4_Schematics and Boards Layout/4_7_Production Files/Gerber_PowerBoard/BOM_Power_Board.xlsx",
+      "bytes": 15034,
+      "sha256": "fa0658a7c9279660ca04a43c2e6edb3a79423d89b794b691e42723f610623d66"
+    },
+    {
+      "path": "4_Schematics and Boards Layout/4_7_Production Files/Gerber_PowerBoard/CPL.xlsx",
+      "bytes": 20549,
+      "sha256": "d2f12050116fe2567de06ae8802f16b59d00070309003a727bc6c06f31ba0edf"
+    },
+    {
+      "path": "4_Schematics and Boards Layout/4_7_Production Files/Gerber_PowerBoard/PowerBoard.bot",
+      "bytes": 830528,
+      "sha256": "0fb2eb7b87050696991b97252e5f1dbf375d7f875bf32c2cc32915a289dba247"
+    },
+    {
+      "path": "4_Schematics and Boards Layout/4_7_Production Files/Gerber_PowerBoard/PowerBoard.bsk",
+      "bytes": 105,
+      "sha256": "30921ee0b6740c79d3a307fd783de877891f7927edfbc91742bbadb019cbb7d8"
+    },
+    {
+      "path": "4_Schematics and Boards Layout/4_7_Production Files/Gerber_PowerBoard/PowerBoard.bsp",
+      "bytes": 105,
+      "sha256": "30921ee0b6740c79d3a307fd783de877891f7927edfbc91742bbadb019cbb7d8"
+    },
+    {
+      "path": "4_Schematics and Boards Layout/4_7_Production Files/Gerber_PowerBoard/PowerBoard.csv",
+      "bytes": 6570,
+      "sha256": "48ae2e84a9d53004590fca89a6ce49f019a2466b2b2a63bc39164044ae8e497b"
+    },
+    {
+      "path": "4_Schematics and Boards Layout/4_7_Production Files/Gerber_PowerBoard/PowerBoard.drd",
+      "bytes": 17797,
+      "sha256": "e6af119d1ee69f5156fa73357cf6ddc30e74b795a97e755bbc3540bde559c9ca"
+    },
+    {
+      "path": "4_Schematics and Boards Layout/4_7_Production Files/Gerber_PowerBoard/PowerBoard.dri",
+      "bytes": 1155,
+      "sha256": "e5d15ae46125377aa6d93ee9dd2bca31c72cbecc6e5c0ff9240bf9e0c848b429"
+    },
+    {
+      "path": "4_Schematics and Boards Layout/4_7_Production Files/Gerber_PowerBoard/PowerBoard.drl",
+      "bytes": 130,
+      "sha256": "6eac393dde5d5d49791a7d41fd50b93fb77480472af2fb35bc3e9f2f64220915"
+    },
+    {
+      "path": "4_Schematics and Boards Layout/4_7_Production Files/Gerber_PowerBoard/PowerBoard.gpi",
+      "bytes": 1029,
+      "sha256": "96c31cc8b8421519921f5116cea0ae2ab0794b690256bd59e2f5ab2e4056cade"
+    },
+    {
+      "path": "4_Schematics and Boards Layout/4_7_Production Files/Gerber_PowerBoard/PowerBoard.mnb",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "4_Schematics and Boards Layout/4_7_Production Files/Gerber_PowerBoard/PowerBoard.mnt",
+      "bytes": 10246,
+      "sha256": "ccac03d520622dfe08b859021f12a020dcac7d3a5574d9ff8490418e910cd105"
+    },
+    {
+      "path": "4_Schematics and Boards Layout/4_7_Production Files/Gerber_PowerBoard/PowerBoard.oln",
+      "bytes": 33441,
+      "sha256": "23a7d66d683ca843aa71d390b3f66d24874d1f6fe985cc547f093d37615f48ab"
+    },
+    {
+      "path": "4_Schematics and Boards Layout/4_7_Production Files/Gerber_PowerBoard/PowerBoard.slk",
+      "bytes": 362549,
+      "sha256": "90c4304958dd53b74f939419bf819c7834d25316c47be55c952f5504e2d77e23"
+    },
+    {
+      "path": "4_Schematics and Boards Layout/4_7_Production Files/Gerber_PowerBoard/PowerBoard.smb",
+      "bytes": 23318,
+      "sha256": "689e652ce7c8f409c223e9a3b0316efbd3790543e175bf9a287fc980b9a23970"
+    },
+    {
+      "path": "4_Schematics and Boards Layout/4_7_Production Files/Gerber_PowerBoard/PowerBoard.smt",
+      "bytes": 64582,
+      "sha256": "89ad6652355f6f9805e65ecc3b39760c33ec190572ede36e12878d954de17d13"
+    },
+    {
+      "path": "4_Schematics and Boards Layout/4_7_Production Files/Gerber_PowerBoard/PowerBoard.top",
+      "bytes": 889674,
+      "sha256": "01b417a478e8356f9ed32647155da8ecf2987b910198d97668321fba4e6132fe"
+    },
+    {
+      "path": "4_Schematics and Boards Layout/4_7_Production Files/Gerber_PowerBoard/PowerBoard.tsp",
+      "bytes": 35550,
+      "sha256": "e31dc0f5de017c213f73fdba9069c0d5d2f80c6ca0f1bbc5e4ae41e099ec09f3"
+    },
+    {
+      "path": "4_Schematics and Boards Layout/4_7_Production Files/Gerber_PowerBoard/PowerBoard_CSV_BOM",
+      "bytes": 6570,
+      "sha256": "48ae2e84a9d53004590fca89a6ce49f019a2466b2b2a63bc39164044ae8e497b"
+    },
+    {
+      "path": "4_Schematics and Boards Layout/4_7_Production Files/Gerber_freq_synth/BOM_Freq_Synth.xlsx",
+      "bytes": 15632,
+      "sha256": "b0f13e9bee22d4df62448801cd43f45db9ae8b0db29a4efca90c66828616ba55"
+    },
+    {
+      "path": "4_Schematics and Boards Layout/4_7_Production Files/Gerber_freq_synth/CPL.xlsx",
+      "bytes": 16092,
+      "sha256": "982639c6259c8e50e492ecb76ffaeb1f985fa7bf35ea602eae767b76a7c1a811"
+    },
+    {
+      "path": "4_Schematics and Boards Layout/4_7_Production Files/Gerber_freq_synth/Clocks_Freq_Synth_board.L1",
+      "bytes": 148201,
+      "sha256": "0860192ae2b4d8fb1ec21725dee994608bf0cb4d1ec22288c2fb0388a7368db9"
+    },
+    {
+      "path": "4_Schematics and Boards Layout/4_7_Production Files/Gerber_freq_synth/Clocks_Freq_Synth_board.L2",
+      "bytes": 208151,
+      "sha256": "3b8dda581be55234c79142a253eabb68ee82d260630f2435b01018ea90535aec"
+    },
+    {
+      "path": "4_Schematics and Boards Layout/4_7_Production Files/Gerber_freq_synth/Clocks_Freq_Synth_board.L3",
+      "bytes": 143587,
+      "sha256": "b9a16464b2cca4be3e7981954ee81094feed58cbc42137bae9b736b2ceda9d92"
+    },
+    {
+      "path": "4_Schematics and Boards Layout/4_7_Production Files/Gerber_freq_synth/Clocks_Freq_Synth_board.L4",
+      "bytes": 55024,
+      "sha256": "4f1389daa6231efc372ef89427f63f45c37c094cd83fc444f9403b776c47e01b"
+    },
+    {
+      "path": "4_Schematics and Boards Layout/4_7_Production Files/Gerber_freq_synth/Clocks_Freq_Synth_board.L5",
+      "bytes": 208151,
+      "sha256": "3b8dda581be55234c79142a253eabb68ee82d260630f2435b01018ea90535aec"
+    },
+    {
+      "path": "4_Schematics and Boards Layout/4_7_Production Files/Gerber_freq_synth/Clocks_Freq_Synth_board.L6",
+      "bytes": 55925,
+      "sha256": "47f92bab513e7d799a40f1ec1898f55036b2c467739c864400fa138eab487c02"
+    },
+    {
+      "path": "4_Schematics and Boards Layout/4_7_Production Files/Gerber_freq_synth/Clocks_Freq_Synth_board.bps",
+      "bytes": 105,
+      "sha256": "30921ee0b6740c79d3a307fd783de877891f7927edfbc91742bbadb019cbb7d8"
+    },
+    {
+      "path": "4_Schematics and Boards Layout/4_7_Production Files/Gerber_freq_synth/Clocks_Freq_Synth_board.bsk",
+      "bytes": 178298,
+      "sha256": "e2b9eebb7378d62b6199d834014862e0b26ded34998b732ddf6a816df5b277db"
+    },
+    {
+      "path": "4_Schematics and Boards Layout/4_7_Production Files/Gerber_freq_synth/Clocks_Freq_Synth_board.csv",
+      "bytes": 6700,
+      "sha256": "e10ec1cdd69bd103b1a5e0fbcb8123be7bf1bf5647812f91488091d1f3bbbff3"
+    },
+    {
+      "path": "4_Schematics and Boards Layout/4_7_Production Files/Gerber_freq_synth/Clocks_Freq_Synth_board.drd",
+      "bytes": 14479,
+      "sha256": "088d95fec4036d6d64003ae222c4425f64ada0dbbca4c67a8d5c099d4cd1c9a4"
+    },
+    {
+      "path": "4_Schematics and Boards Layout/4_7_Production Files/Gerber_freq_synth/Clocks_Freq_Synth_board.dri",
+      "bytes": 1235,
+      "sha256": "dd9395207931ae3c875a76cabc615ff5fa002a144c14d1e8c8209350e8be4f3d"
+    },
+    {
+      "path": "4_Schematics and Boards Layout/4_7_Production Files/Gerber_freq_synth/Clocks_Freq_Synth_board.drl",
+      "bytes": 143,
+      "sha256": "365353acf05eb5012c13ff0450d7948fd1b44b2c1589e3f91656a413b42e02ad"
+    },
+    {
+      "path": "4_Schematics and Boards Layout/4_7_Production Files/Gerber_freq_synth/Clocks_Freq_Synth_board.gpi",
+      "bytes": 1325,
+      "sha256": "be7a220df580232f8ff8e33ed54b516ed2dbdbda7151b39fda7cfd376f17b88d"
+    },
+    {
+      "path": "4_Schematics and Boards Layout/4_7_Production Files/Gerber_freq_synth/Clocks_Freq_Synth_board.mnb",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "4_Schematics and Boards Layout/4_7_Production Files/Gerber_freq_synth/Clocks_Freq_Synth_board.mnt",
+      "bytes": 6026,
+      "sha256": "17ef4a3f157ba60f97cb1ff6700384b90f51841928f7bfe922caadca5917fe0a"
+    },
+    {
+      "path": "4_Schematics and Boards Layout/4_7_Production Files/Gerber_freq_synth/Clocks_Freq_Synth_board.oln",
+      "bytes": 22328,
+      "sha256": "a3421c64872c42763c4bba7093e5c8d7dd17b97ec764763e2273b935af7063b9"
+    },
+    {
+      "path": "4_Schematics and Boards Layout/4_7_Production Files/Gerber_freq_synth/Clocks_Freq_Synth_board.slk",
+      "bytes": 145616,
+      "sha256": "d527f525b2d916f635865d6f69dc16671ab53d5a1d473687d40247271535be10"
+    },
+    {
+      "path": "4_Schematics and Boards Layout/4_7_Production Files/Gerber_freq_synth/Clocks_Freq_Synth_board.smb",
+      "bytes": 5062,
+      "sha256": "c55b11644fd9c2ff3420099d573c7c135121ed42a1c7b9c4d9c1779d479494ef"
+    },
+    {
+      "path": "4_Schematics and Boards Layout/4_7_Production Files/Gerber_freq_synth/Clocks_Freq_Synth_board.smt",
+      "bytes": 30188,
+      "sha256": "91ce8189328786f9c5464231a4366c052a885116323cba65a5da75c2abd2a710"
+    },
+    {
+      "path": "4_Schematics and Boards Layout/4_7_Production Files/Gerber_freq_synth/Clocks_Freq_Synth_board.tps",
+      "bytes": 15891,
+      "sha256": "71debcc40668dcfaad3cbbcd3afb42cdbfd8f93c8138b63d93fb4fdcf9fe8993"
+    },
+    {
+      "path": "4_Schematics and Boards Layout/4_7_Production Files/Gerber_freq_synth/Clocks_Freq_Synth_board_BOM_CSV",
+      "bytes": 6700,
+      "sha256": "e10ec1cdd69bd103b1a5e0fbcb8123be7bf1bf5647812f91488091d1f3bbbff3"
+    },
+    {
+      "path": "4_Schematics and Boards Layout/4_7_Production Files/Gerber_freq_synth/Clocks_Freq_Synth_board_mnb",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "4_Schematics and Boards Layout/4_7_Production Files/Gerber_freq_synth/Clocks_Freq_Synth_board_mnt",
+      "bytes": 6026,
+      "sha256": "17ef4a3f157ba60f97cb1ff6700384b90f51841928f7bfe922caadca5917fe0a"
+    },
+    {
+      "path": "4_Schematics and Boards Layout/4_7_Production Files/PCBWay_Impedance_Note_RO4350B_h0p102mm.pdf",
+      "bytes": 3757,
+      "sha256": "1db1dc1f1f92b67bba3dbb6a33a3a5737fda7fe2cca256a79f497f12dca38a7b"
+    },
+    {
+      "path": "5_Simulations/AAF_openEMS/aaf_simulation.py",
+      "bytes": 14247,
+      "sha256": "dfb1bbc1cf92dedc090fe639ad134036643e255f9b7e95e0f7f88fe50fae49d6"
+    },
+    {
+      "path": "5_Simulations/Antenna/Quartz_Waveguide.py",
+      "bytes": 9360,
+      "sha256": "0451761dae8e0c5a36f8700f457d517e99d4ea8c800354ee2363381d4821476a"
+    },
+    {
+      "path": "5_Simulations/Antenna/openems_quartz_slotted_wg_10p5GHz.py",
+      "bytes": 10624,
+      "sha256": "43f89b540faf987d520f53173af04d757d208de279d1a6ddf2079275fe8626eb"
+    },
+    {
+      "path": "5_Simulations/DAC_ReconstructionFilter/DAC_RLPF.dat",
+      "bytes": 200919,
+      "sha256": "c7e8ff54e730384e12345ed127c3a6b703d376a6ddc4203c4b03a1469e597e4d"
+    },
+    {
+      "path": "5_Simulations/DAC_ReconstructionFilter/DAC_RLPF.dpl",
+      "bytes": 904,
+      "sha256": "4e1375ea1af95157c80bf41b027ca20e42e1ee75ec58589a5f0d0c455dbcb82e"
+    },
+    {
+      "path": "5_Simulations/DAC_ReconstructionFilter/DAC_RLPF.sch",
+      "bytes": 1937,
+      "sha256": "9b9bceeecdc43175694e8db1f66bc54f92c3fef87193867a071364276f6fe495"
+    },
+    {
+      "path": "5_Simulations/DAC_ReconstructionFilter/Generate_ChirpcsvFile.py",
+      "bytes": 4702,
+      "sha256": "f14dea6f353e9ae284e3f6c1d9d8be7d48699fe1efd00d2e52133a32be501406"
+    },
+    {
+      "path": "5_Simulations/DAC_ReconstructionFilter/dac_output.csv",
+      "bytes": 4273,
+      "sha256": "0b0f0633534020ad36ec8935bffd2dab15804e9a0be8c1643b4200c98bc28d50"
+    },
+    {
+      "path": "5_Simulations/DAC_ReconstructionFilter/multi_ramp_output.csv",
+      "bytes": 9332,
+      "sha256": "387d9015c7e4f7439abccfb077303ef16d80bcae9def64ba2087369a7d2244d0"
+    },
+    {
+      "path": "5_Simulations/DAC_ReconstructionFilter/multi_ramp_stairs.csv",
+      "bytes": 20527,
+      "sha256": "6edce1de450a60f11a168bfedecce0ac16015813d7b69d45060bcf4fa4a29588"
+    },
+    {
+      "path": "5_Simulations/DAC_ReconstructionFilter/ramp_output.csv",
+      "bytes": 861,
+      "sha256": "241e9780fa9fd809babd88f259a966c114b406781817024ce0e81e848cf42ad2"
+    },
+    {
+      "path": "5_Simulations/E_plane_Kaiser25dB_like.png",
+      "bytes": 58297,
+      "sha256": "4810b4c3c6e64064ded71065c2ff63c82b7c6a1b128a9a2875ef1bdcbb37065e"
+    },
+    {
+      "path": "5_Simulations/E_plane_cut.png",
+      "bytes": 64662,
+      "sha256": "643295671d22edaf32e8c9955839f52a4e67f73b64a7167a44b992c04d2596b3"
+    },
+    {
+      "path": "5_Simulations/Fencing/Via_fencing.py",
+      "bytes": 2105,
+      "sha256": "ec8c0fa9b67dc7b20ef4eb35a44c262f737a3d8a85466a15bd4171801b150559"
+    },
+    {
+      "path": "5_Simulations/Fencing/Via_fencing2.py",
+      "bytes": 2761,
+      "sha256": "f7b1d16a282faae968d4a84b09da64e47214642aeddd2d23a407d28fcd19f6b6"
+    },
+    {
+      "path": "5_Simulations/Fencing/via_fence_setup_pitch.png",
+      "bytes": 89314,
+      "sha256": "d3a14fdbf0f47e069da58066cc45c3741034bda5f585963b3cd3617e28284b02"
+    },
+    {
+      "path": "5_Simulations/Fencing/via_fence_setup_pitch_offset.png",
+      "bytes": 95248,
+      "sha256": "3e94684adcc041a605716b2c8a8fc11ac74df5df30f888dc08f1d7ef5f379c39"
+    },
+    {
+      "path": "5_Simulations/H_plane_Kaiser25dB_like.png",
+      "bytes": 61655,
+      "sha256": "124e6931790d290217a5bf6e2b5ce772df5cf16502165be698070a6f24a7a777"
+    },
+    {
+      "path": "5_Simulations/H_plane_cut.png",
+      "bytes": 61851,
+      "sha256": "3a0e3491d8b328fd970384d947e4f1631957d7d1b38e3fb35c7033c19db3b223"
+    },
+    {
+      "path": "5_Simulations/Heatmap_Kaiser25dB_like.png",
+      "bytes": 80888,
+      "sha256": "0eead79b7c17e53095e90bb1b6196c113ac957ef9fe31cf69ef8175c670996ba"
+    },
+    {
+      "path": "5_Simulations/IF_BPF/IF_BPF.dat",
+      "bytes": 36058,
+      "sha256": "827a7742c29324b9ec69080921fe5996ccad9fcb820e699ad3f0a2a8823ff65b"
+    },
+    {
+      "path": "5_Simulations/IF_BPF/IF_BPF.dpl",
+      "bytes": 1092,
+      "sha256": "a2692f1151acd727084f63116a3995abcff40819c2f664ea9959ddb64b50e51d"
+    },
+    {
+      "path": "5_Simulations/IF_BPF/IF_BPF.sch",
+      "bytes": 1445,
+      "sha256": "243a5f6394fee82e8d502eb0545986ec8f4556975e15e6634be5357a5d460a74"
+    },
+    {
+      "path": "5_Simulations/IF_BPF_Balanced/IF_BPF_Balanced.dat",
+      "bytes": 20000119,
+      "sha256": "62e53150eba01b92dbda76ee7c2381d5332b8d5232214199447cf3901e154d26"
+    },
+    {
+      "path": "5_Simulations/IF_BPF_Balanced/IF_BPF_Balanced.dpl",
+      "bytes": 1481,
+      "sha256": "805adeabe63df66c167ce5b70575302711037f667fcbf7a83797bd3739796c9e"
+    },
+    {
+      "path": "5_Simulations/IF_BPF_Balanced/IF_BPF_Balanced.sch",
+      "bytes": 6150,
+      "sha256": "cbaabacb990062823cc1cb976b6aa10eb6c5778cd10139d8c3f9a4ada8640611"
+    },
+    {
+      "path": "5_Simulations/IF_BPF_Balanced/multiband_signal.csv",
+      "bytes": 354209,
+      "sha256": "dfaf86a69976105899bcb52e03b5f6af52bb39d4c27c9915e4e4de5b843f1991"
+    },
+    {
+      "path": "5_Simulations/IF_BPF_Balanced/six_tone_signal.csv",
+      "bytes": 349628,
+      "sha256": "8ecdce20892c943ec0c6af4e42583f6dd4ae8783812ea9a9c82bca02342a1815"
+    },
+    {
+      "path": "5_Simulations/Matlab/16_8.m",
+      "bytes": 2199,
+      "sha256": "2a790eb2ab6b9b7546884505a1aa956c443142f9c476095139cb3a70bb45f6e5"
+    },
+    {
+      "path": "5_Simulations/Matlab/Antenna16_8.m",
+      "bytes": 4280,
+      "sha256": "9d028d4f08f2e23180c43317e6b1ca6f2fc87fa47fb5192765cc46db9c81ec97"
+    },
+    {
+      "path": "5_Simulations/Matlab/Antenna_array.m",
+      "bytes": 1629,
+      "sha256": "0f8b7e69fb6739b1df52a949168c9a107f5659370cbbd945d737da726491ba41"
+    },
+    {
+      "path": "5_Simulations/Matlab/DielectricCatalog.csv",
+      "bytes": 667,
+      "sha256": "5630ad6a6e9a7d8741317d73433065336912676f9ba3fac51a6f75888d6a9ed8"
+    },
+    {
+      "path": "5_Simulations/Matlab/antenna16_antenna8.m",
+      "bytes": 3325,
+      "sha256": "bc06024e4d49b2543123ab45ee7c9dd5e37706ae6acd0886f6fe0760b573808c"
+    },
+    {
+      "path": "5_Simulations/Matlab/pattern_data.mat",
+      "bytes": 176360,
+      "sha256": "9d0563436c666437bf8c4f2c7f332975df3ccc1c05d0558622ee8cb990502f45"
+    },
+    {
+      "path": "5_Simulations/QPA2962.dat",
+      "bytes": 7258,
+      "sha256": "abca7b97a7df5dea139994829bd1b98a170a96530e32b00afb2d8edd37c2c752"
+    },
+    {
+      "path": "5_Simulations/QPA2962.dpl",
+      "bytes": 1069,
+      "sha256": "e66c79718c08deadc44b1c307084969d339edcd11e644ab417ac5c8e9254c523"
+    },
+    {
+      "path": "5_Simulations/QPA2962.sch",
+      "bytes": 864,
+      "sha256": "5780694efebe4f5a762459b097de1e0269aef854e3db7e454602ff68281cdf3f"
+    },
+    {
+      "path": "5_Simulations/RF switch/Impedance.dat",
+      "bytes": 15258,
+      "sha256": "b10e3de6cc0c434010c1bfc62c053ca4d8f6f55587043fa275e4c573d27a8e0b"
+    },
+    {
+      "path": "5_Simulations/RF switch/Impedance.dpl",
+      "bytes": 1217,
+      "sha256": "f9acf6120928521272815c76624d85e3d94003fd8f97bca4b577795cbe968880"
+    },
+    {
+      "path": "5_Simulations/RF switch/Impedance.sch",
+      "bytes": 946,
+      "sha256": "8a247b645f4f642b6efc777f714b2217c1047d675179dd218184a580c11d0168"
+    },
+    {
+      "path": "5_Simulations/RF switch/Sparameters/M3SWA2-34DR+_3.5V_RF1 ON_100MHz_Plus25DegC_UNIT1.s3p",
+      "bytes": 6372,
+      "sha256": "5af585ac7136ad6b648879113fcc3b5729bfd697c681bccfb65b64710e6c0b16"
+    },
+    {
+      "path": "5_Simulations/RF switch/Sparameters/M3SWA2-34DR+_3.5V_RF1 ON_40GHz_Plus25DegC_UNIT1.s3p",
+      "bytes": 85949,
+      "sha256": "6aaac854e3bcc8f0d08d1ec080298c6df0b0d3daf4b0393d27e3b075e616852a"
+    },
+    {
+      "path": "5_Simulations/RF switch/Sparameters/M3SWA2-34DR+_3.5V_RF2 ON_100MHz_Plus25DegC_UNIT1.s3p",
+      "bytes": 6376,
+      "sha256": "bb16788322b10f5b78097a4c319204e9bd05bc591190451a5ecfe45fa67154f2"
+    },
+    {
+      "path": "5_Simulations/RF switch/Sparameters/M3SWA2-34DR+_3.5V_RF2 ON_40GHz_Plus25DegC_UNIT1.s3p",
+      "bytes": 85936,
+      "sha256": "53776095de9158a0c9943f97d750d8495971e37a60dc0c440a03e62072a61d41"
+    },
+    {
+      "path": "5_Simulations/Sim_BPF_Te_100um/Drawing1.bak",
+      "bytes": 147299,
+      "sha256": "213a5bbf530513a940af3f71f8fad22802a324ff86083fcbd68239549b8a1395"
+    },
+    {
+      "path": "5_Simulations/Sim_BPF_Te_100um/Drawing1.dxf",
+      "bytes": 147299,
+      "sha256": "70f459ae12adc4718543a47c98fb1f446058b0db3ae59e718cf920359fe30282"
+    },
+    {
+      "path": "5_Simulations/Sim_BPF_Te_100um/Gerber/Gerber-backups/Gerber-2025-09-21_024138.zip",
+      "bytes": 3302,
+      "sha256": "e77766ad7bb4e67a34e0e70f08e76898264533677d02fa9400011bff85005260"
+    },
+    {
+      "path": "5_Simulations/Sim_BPF_Te_100um/Gerber/Gerber.kicad_pcb",
+      "bytes": 78,
+      "sha256": "3e491cd8085eff0d6c95f0a11a135421cbcfce4c5620e6356c3896e122f1772b"
+    },
+    {
+      "path": "5_Simulations/Sim_BPF_Te_100um/Gerber/Gerber.kicad_prl",
+      "bytes": 2414,
+      "sha256": "020bfb83dabf1c451dd7979d71e5c7c4029981e831b58599803fe3b6f03ed6af"
+    },
+    {
+      "path": "5_Simulations/Sim_BPF_Te_100um/Gerber/Gerber.kicad_pro",
+      "bytes": 8359,
+      "sha256": "a0a6fe97c7ca35eafbb46cd4622874d155de086b40bf4a7ea9b0edf18c736509"
+    },
+    {
+      "path": "5_Simulations/Sim_BPF_Te_100um/Gerber/Gerber.kicad_sch",
+      "bytes": 229,
+      "sha256": "a04c41f540b4d67bbe1b98dba7d6a4c31dffbf0071731fea742e12ac5eeeffed"
+    },
+    {
+      "path": "5_Simulations/Sim_BPF_Te_100um/Gerber/fp-info-cache",
+      "bytes": 3,
+      "sha256": "13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354"
+    },
+    {
+      "path": "5_Simulations/Sim_BPF_Te_100um/Sim_BPF_Te_100um.dat",
+      "bytes": 35770,
+      "sha256": "7760c51aa9655b952631fc75b591ea41243c3624d6f14892afa92d09bee05af4"
+    },
+    {
+      "path": "5_Simulations/Sim_BPF_Te_100um/Sim_BPF_Te_100um.dpl",
+      "bytes": 798,
+      "sha256": "634e9ff4ff8fda8a904f9c28f9bd46fd30d3340568f401c563b9889b8ba74d8d"
+    },
+    {
+      "path": "5_Simulations/Sim_BPF_Te_100um/Sim_BPF_Te_100um.gds",
+      "bytes": 1343,
+      "sha256": "f8c2b66bc7549bcf8cbccffcace50930893c35606a0472f4ba1b86e4e73f0621"
+    },
+    {
+      "path": "5_Simulations/Sim_BPF_Te_100um/Sim_BPF_Te_100um.ite",
+      "bytes": 614,
+      "sha256": "2311c4bb2e4735dd3ba922ede20a5bc8b4ab1379339db636203fd5007f05f2ea"
+    },
+    {
+      "path": "5_Simulations/Sim_BPF_Te_100um/Sim_BPF_Te_100um.net",
+      "bytes": 82,
+      "sha256": "7d21fb84c33b2886727be299dd7dee1f05756b605315feb0b12d7f0dc17bee93"
+    },
+    {
+      "path": "5_Simulations/Sim_BPF_Te_100um/Sim_BPF_Te_100um.pcb",
+      "bytes": 1195,
+      "sha256": "48ae14921c9b030c66761e74ca29d77dc2743cfbf12f97cdbbea97904294c509"
+    },
+    {
+      "path": "5_Simulations/Sim_BPF_Te_100um/Sim_BPF_Te_100um.pdf",
+      "bytes": 2491,
+      "sha256": "451af2e660cb35c73d99bcc59c85c6e61ea67250cbbb36ab24a6a81af23e6deb"
+    },
+    {
+      "path": "5_Simulations/Sim_BPF_Te_100um/Sim_BPF_Te_100um.sch",
+      "bytes": 1747,
+      "sha256": "cb9c39b95fe82cd16e6b7344f28757f7d7c27bd2e76c36851b2c82a9ca64e0a2"
+    },
+    {
+      "path": "5_Simulations/Sim_BPF_Te_100um/gerber_file.gbr",
+      "bytes": 119,
+      "sha256": "103337dec857b80e0c15f0d546e2b2853f73c4b042471bb244548b9e9ec893af"
+    },
+    {
+      "path": "5_Simulations/Sim_BPF_Te_100um/qucs2grb_log.txt",
+      "bytes": 174,
+      "sha256": "6a1fba8cefaf72f6abfc4df5948293c465d713fa2a2357b45780ceab295a6867"
+    },
+    {
+      "path": "5_Simulations/Slotted_DielectricFilled_Waveguide.m",
+      "bytes": 4150,
+      "sha256": "dcb974ea903aeabfcab2806607a8a45772deef732fa7df2f2d7bb656f77184a3"
+    },
+    {
+      "path": "5_Simulations/Stub_BPF/Stub_BPF.dat",
+      "bytes": 35770,
+      "sha256": "df7fa7ca6afe00bb9f641a82a141fd75feabb658d419e3c24bee624189057596"
+    },
+    {
+      "path": "5_Simulations/Stub_BPF/Stub_BPF.net",
+      "bytes": 76,
+      "sha256": "d2244e082b153f80ac82942850c331418e427a96837ab2de1f0f11218097f757"
+    },
+    {
+      "path": "5_Simulations/Stub_BPF/Stub_BPF.sch",
+      "bytes": 1534,
+      "sha256": "646c240c709f313284179deea8f2f663b487bd26bd39d3931492ff8c25909ccf"
+    },
+    {
+      "path": "5_Simulations/Stub_BPF_V5.dat",
+      "bytes": 35770,
+      "sha256": "6be12cce9e22ff42ad0a815839d33bee88bae7b82b7adb4e0df349817e204212"
+    },
+    {
+      "path": "5_Simulations/Stub_BPF_V5.dpl",
+      "bytes": 1107,
+      "sha256": "1ea123219c844a2a6032350b1458ecf7fb3c92a293d1dc3703f14093314e6976"
+    },
+    {
+      "path": "5_Simulations/Stub_BPF_V5.sch",
+      "bytes": 1542,
+      "sha256": "85500b45644bef3d644408ecbfc8b236efaafd5caf8ffcb5d74e940b31a1e240"
+    },
+    {
+      "path": "5_Simulations/array_pattern_Kaiser25dB_like.py",
+      "bytes": 3378,
+      "sha256": "bed11d3b5cb69d8fb0ca56ef3c3754889de312342b56bc8d70c9194c250a2479"
+    },
+    {
+      "path": "5_Simulations/array_pattern_heatmap.png",
+      "bytes": 79129,
+      "sha256": "a1a74fd56ef2157ab38887152033693ac6a9a6b59d86eed0d733627c62351e02"
+    },
+    {
+      "path": "5_Simulations/sim_wg_alumina_32/et",
+      "bytes": 3959244,
+      "sha256": "7384c00da3bc544aced375b7617b9750f965c42e88b893a85bc32b2529b33175"
+    },
+    {
+      "path": "5_Simulations/sim_wg_alumina_32/ht",
+      "bytes": 3959114,
+      "sha256": "0a0cbedb9d0c235ccbdb3c018c883d913010aa4ef3201f30c48de51f554a6d36"
+    },
+    {
+      "path": "5_Simulations/sim_wg_alumina_32/port_it1A",
+      "bytes": 264,
+      "sha256": "42024d206f5cbcaaf5acfceb9c77ac440bbfcff8e1be1f2998c2f5b79415ba1a"
+    },
+    {
+      "path": "5_Simulations/sim_wg_alumina_32/port_it1B",
+      "bytes": 264,
+      "sha256": "5f58ec1e46974c8828cad7f17fccd77a0a532911aa09a9ebc443d5373c49f33c"
+    },
+    {
+      "path": "5_Simulations/sim_wg_alumina_32/port_ut1A",
+      "bytes": 227,
+      "sha256": "521b4347e8cacc40ece675215b0b134acd2763a3de364c8f5d0a06ee45f4eeda"
+    },
+    {
+      "path": "5_Simulations/sim_wg_alumina_32/port_ut1B",
+      "bytes": 227,
+      "sha256": "c924cb14320d1d60f5aca7648b4663096ecb164e964a6ca45dcca987bdeefacf"
+    },
+    {
+      "path": "5_Simulations/sim_wg_alumina_32/port_ut1C",
+      "bytes": 227,
+      "sha256": "505c644a2faa2fae60d55c6b72754551473aad7a635e14437235ab79af98b102"
+    },
+    {
+      "path": "5_Simulations/sim_wg_alumina_32/wg_alumina_32.xml",
+      "bytes": 51768,
+      "sha256": "23b0ff55243f5e37f993141cab59b3158a8b825ed921ea316533e2e1b12d38f3"
+    },
+    {
+      "path": "5_Simulations/sim_wg_alumina_fast/et",
+      "bytes": 187112,
+      "sha256": "17f24f41f619e0e9fa673416dce39bf3c126757b802d727dca9aff1d82f537cc"
+    },
+    {
+      "path": "5_Simulations/sim_wg_alumina_fast/ht",
+      "bytes": 187067,
+      "sha256": "33076a0c193a9ebbaa3e415cb3826c0254f07c335091ddbbbd24edd343e02635"
+    },
+    {
+      "path": "5_Simulations/sim_wg_alumina_fast/port_it1A",
+      "bytes": 302128,
+      "sha256": "e7789535545842168bd7a37032cccac38373cc81b429a04dbf19ac4d3c7c9fee"
+    },
+    {
+      "path": "5_Simulations/sim_wg_alumina_fast/port_it1B",
+      "bytes": 302435,
+      "sha256": "9cf81b8cdc1464696f01be85bd85c24397d73c57217a6d922ba9793cd7492842"
+    },
+    {
+      "path": "5_Simulations/sim_wg_alumina_fast/port_ut1A",
+      "bytes": 301904,
+      "sha256": "939b031706315c892aca27f1b6056a5be988435b85681d534b81452e13c17148"
+    },
+    {
+      "path": "5_Simulations/sim_wg_alumina_fast/port_ut1B",
+      "bytes": 303079,
+      "sha256": "9c455a2bba223b846f7288207efe621828da29b1f09bf81dd0092f5e129f11d6"
+    },
+    {
+      "path": "5_Simulations/sim_wg_alumina_fast/port_ut1C",
+      "bytes": 303333,
+      "sha256": "e88c11473d15ed2f32aba9350f3ef861759dfb602c890998e761068eccd85269"
+    },
+    {
+      "path": "5_Simulations/sim_wg_alumina_fast/wg_alumina.xml",
+      "bytes": 14566,
+      "sha256": "b191189d408d0acaff3259c056dc52a4dd9d2c316850b0efecb8c54333c80bee"
+    },
+    {
+      "path": "5_Simulations/slot_layout_taper32.csv",
+      "bytes": 2830,
+      "sha256": "daa1eda089932565a95b898245e174030602c3445d3920a498560944c5b9e269"
+    },
+    {
+      "path": "5_Simulations/wg_alumina_slotted_openems.m",
+      "bytes": 12106,
+      "sha256": "1c9563791f3e18794ee1ea5eca35408f1fd8ef6f0a2ef929f8d1d880e4bee32e"
+    },
+    {
+      "path": "6_Application Notes/UG-290.pdf",
+      "bytes": 1808972,
+      "sha256": "1161be6f190b84d54dbf43728d0587db071c5c156702fb173adf15ac9bbd36f9"
+    },
+    {
+      "path": "7_Components Datasheets and Application notes/60124102122403.pdf",
+      "bytes": 492481,
+      "sha256": "e3454ac870dfb55acc7408ee1c8f72035d44b10424dbca04c47adb195c65e9dd"
+    },
+    {
+      "path": "7_Components Datasheets and Application notes/8-12GHz  MTH801C-20   SMA Broadband Circulator .pdf",
+      "bytes": 284249,
+      "sha256": "e24da8fc1c04155d3e2003010e26de110763a47f17fd4cddbd519d6303c4d808"
+    },
+    {
+      "path": "7_Components Datasheets and Application notes/AD9484/AD9434_AD9484_Schematic.pdf",
+      "bytes": 501286,
+      "sha256": "71a9e5b58dbf714452f76e2f10fdf364a0757600fb1c44c71447174d959130cc"
+    },
+    {
+      "path": "7_Components Datasheets and Application notes/AD9484/AD9484.pdf",
+      "bytes": 617388,
+      "sha256": "dd05e06b43b1e48f1d3fd3c203f8064ce9244e4b418b1667727fbe50251bed54"
+    },
+    {
+      "path": "7_Components Datasheets and Application notes/AD9484/RX_Chain_Gain_Noise_Summary_ABAC_Radar.docx",
+      "bytes": 28310,
+      "sha256": "35d7330e0b7ebf204ac77626b034707c5b20f3bf86a1c3c057ca0321bd13e082"
+    },
+    {
+      "path": "7_Components Datasheets and Application notes/AD9484/UG-290.pdf",
+      "bytes": 1808972,
+      "sha256": "1161be6f190b84d54dbf43728d0587db071c5c156702fb173adf15ac9bbd36f9"
+    },
+    {
+      "path": "7_Components Datasheets and Application notes/AD9484/ad8352.pdf",
+      "bytes": 464324,
+      "sha256": "132b22bf8f2f33f1ebbd887683b4416381c8b04fd651d844853df4207b452fbe"
+    },
+    {
+      "path": "7_Components Datasheets and Application notes/AD9708.pdf",
+      "bytes": 249389,
+      "sha256": "c34522d696bbeb940d231886e44553ef9aa139915cabfec1b27f9da14fb89d73"
+    },
+    {
+      "path": "7_Components Datasheets and Application notes/ADAR1000.pdf",
+      "bytes": 4949957,
+      "sha256": "3dc71368a78f17934e60d4ca147290e403a41ef24aabd2bdc367da992e223af0"
+    },
+    {
+      "path": "7_Components Datasheets and Application notes/ADF4382A/ADF4382A.pdf",
+      "bytes": 2029782,
+      "sha256": "7f0b8b1ff3835b7fd4da54564a469000fe3ffeacdd91022a3847c75d129ff8cc"
+    },
+    {
+      "path": "7_Components Datasheets and Application notes/ADF4382A/eval_adf4382a_ug_2185-3392420.pdf",
+      "bytes": 2383388,
+      "sha256": "8d7fc7efc537ec45429ffe923c5de4e612fa7bfd7fbe06285dcf24c957d2ba5d"
+    },
+    {
+      "path": "7_Components Datasheets and Application notes/ADM7151.pdf",
+      "bytes": 1169758,
+      "sha256": "e2d199a9e640dbfe838e64ef12493fe7a339d61c990fda0de5a6fd293fd677c5"
+    },
+    {
+      "path": "7_Components Datasheets and Application notes/AT93C46A.pdf",
+      "bytes": 213674,
+      "sha256": "d633486eb50bfc2302df66ba56005b0216f42b1b9f715aa3d8532d6403f4abf3"
+    },
+    {
+      "path": "7_Components Datasheets and Application notes/DS_FT2232H.pdf",
+      "bytes": 2506088,
+      "sha256": "8bc525e4ea8e5b040948500b1c62f2ddaa1d6b9a631b639b973c7158905a485e"
+    },
+    {
+      "path": "7_Components Datasheets and Application notes/DS_FT232RN.pdf",
+      "bytes": 1494129,
+      "sha256": "37a5dcb5039e20e29a5077e43399e86d4c6c31eaadda7d57970819b321652172"
+    },
+    {
+      "path": "7_Components Datasheets and Application notes/EP4RKU_2b-1858448.pdf",
+      "bytes": 194827,
+      "sha256": "2ce2d9a4d23beef1b51e1b4002431483b80b714b133db660800f29a2f9844af8"
+    },
+    {
+      "path": "7_Components Datasheets and Application notes/FR2-SMA-KFD0405A_2025-08-11.pdf",
+      "bytes": 2363955,
+      "sha256": "fb5b63f94fe6d04ab1c1a0682e0b09721a1ab9eed21f8e28156f86d8ff39e1a4"
+    },
+    {
+      "path": "7_Components Datasheets and Application notes/LTC5552f.pdf",
+      "bytes": 1733693,
+      "sha256": "35e3d7657943146bcb8b489293e47387e39ebdd3a8cc79c175c3fda975dd7751"
+    },
+    {
+      "path": "7_Components Datasheets and Application notes/LTC6419fa.pdf",
+      "bytes": 1221604,
+      "sha256": "10ef00fe103e17c4f44d63ebb4f66c5f3d1dc13e4098cb17fd65993b1c8ca8ed"
+    },
+    {
+      "path": "7_Components Datasheets and Application notes/M3SWA2-34DR+.pdf",
+      "bytes": 804296,
+      "sha256": "71077428962a117ccc1ae8d925e656adf789538f34d6fa3e0f2e7126e42c1c47"
+    },
+    {
+      "path": "7_Components Datasheets and Application notes/MAX1449-3468915.pdf",
+      "bytes": 363405,
+      "sha256": "78935cc55d7b02adbec4536a4720ac6e679989cd9a7aef13afb9ddf769a44861"
+    },
+    {
+      "path": "7_Components Datasheets and Application notes/MMIQA-0218HPSM-Integrated Drive GaAs MMIC IQ Mixer.pdf",
+      "bytes": 10686722,
+      "sha256": "5cd186957ddc683afbbe8a449d9e8d274d3bf5a6b35869d08e364e88f4bdaeb6"
+    },
+    {
+      "path": "7_Components Datasheets and Application notes/MTX2-143+.pdf",
+      "bytes": 343827,
+      "sha256": "90a8180f84ed2d3796fda997943bb0336f993c1da071a1597fdeb1b6b590f263"
+    },
+    {
+      "path": "7_Components Datasheets and Application notes/PMA2-123LNW+.pdf",
+      "bytes": 668518,
+      "sha256": "60b8a6081f8c63e0cf07732de3f44ce7ef9f79ca62430f57f26649c7eb0a1e4c"
+    },
+    {
+      "path": "7_Components Datasheets and Application notes/PMA5_123_3W_2b-3577903.pdf",
+      "bytes": 958824,
+      "sha256": "e8f6bc5973d9911e8f653a1698a2a97f7589fe39abaf33d2f197280dbb8a2d0d"
+    },
+    {
+      "path": "7_Components Datasheets and Application notes/QPA1013D Data Sheet.pdf",
+      "bytes": 417472,
+      "sha256": "7e3af710024f44ea55b8ece562e24e9740bce06e00334fd9d2822b4de2d34276"
+    },
+    {
+      "path": "7_Components Datasheets and Application notes/QPA2962/QPA2962 Data Sheet.pdf",
+      "bytes": 924373,
+      "sha256": "324108455ec797bd8d76d525a8de3d6f024e733ce90f5cb6259b0a1010b5873a"
+    },
+    {
+      "path": "7_Components Datasheets and Application notes/QPA2962/QPA2962_22V1680mA_s2p/QPA2962_SN63_22v1680ma_25C.s2p",
+      "bytes": 47428,
+      "sha256": "01e59bfb45abe8f0c8e0430aa9c2d14195f59d2fc00ee4c01b632c267eb405ac"
+    },
+    {
+      "path": "7_Components Datasheets and Application notes/QPA2962/QPA2962_22V1680mA_s2p/QPA2962_SN63_22v1680ma_85C.s2p",
+      "bytes": 47425,
+      "sha256": "63099ea6b15e28117f91f1dd6f59fe0e63ff2061bba38bbe97f54e701935111b"
+    },
+    {
+      "path": "7_Components Datasheets and Application notes/QPA2962/QPA2962_22V1680mA_s2p/QPA2962_SN63_22v1680ma_n40C.s2p",
+      "bytes": 47431,
+      "sha256": "1ace45bbceb77f45c25329e9ad412a762eec991508b2fe9cdb831a4e4fa1e030"
+    },
+    {
+      "path": "7_Components Datasheets and Application notes/QPM1021 Data Sheet.pdf",
+      "bytes": 691140,
+      "sha256": "1b4e44e8aa5d1bac4986adeb3743299d5cec9311c8cb0643b56e4b82bbebf9dd"
+    },
+    {
+      "path": "7_Components Datasheets and Application notes/RO4000 Laminates RO4003C and RO4350B - Data Sheet (1).pdf",
+      "bytes": 872600,
+      "sha256": "51b920d81356884d6924e608ead6f8555ce1bd2ac635ebd255102d040e6afd0d"
+    },
+    {
+      "path": "7_Components Datasheets and Application notes/RO4000 Laminates RO4003C and RO4350B - Data Sheet.pdf",
+      "bytes": 872600,
+      "sha256": "51b920d81356884d6924e608ead6f8555ce1bd2ac635ebd255102d040e6afd0d"
+    },
+    {
+      "path": "7_Components Datasheets and Application notes/SMIQ-5143H+.pdf",
+      "bytes": 925035,
+      "sha256": "75280a9ef6157adab7726676916f336cdae017e73631e0aa728489a0667f10e8"
+    },
+    {
+      "path": "7_Components Datasheets and Application notes/STUW81300TR.pdf",
+      "bytes": 1951811,
+      "sha256": "d0080d4b5363f019d33e498a26ddfb072355369751c084cc1bb25b5046cab21a"
+    },
+    {
+      "path": "7_Components Datasheets and Application notes/TGA2623_Data_Sheet-1518452.pdf",
+      "bytes": 914252,
+      "sha256": "ff66b398a0bcea1c216642c9ca757ed62caa4b76cf1ec73848596da9ee7b0642"
+    },
+    {
+      "path": "7_Components Datasheets and Application notes/ads7830.pdf",
+      "bytes": 551706,
+      "sha256": "53cdbe184257a0946084cf7588e5c48cf51e4e00ee8425c1c2c6b4896d66dcea"
+    },
+    {
+      "path": "7_Components Datasheets and Application notes/adtr1107.pdf",
+      "bytes": 1763324,
+      "sha256": "ceedaeca76da2f50f80577ea07199c29ba2dd55906b4b59ca5ba91bcaa361c33"
+    },
+    {
+      "path": "7_Components Datasheets and Application notes/attenuator_n_catalog_partition37_en.pdf",
+      "bytes": 1453795,
+      "sha256": "4acad10417e0c24c4a893bed7ebe2d29362be9b51288aa74d3b83c4b16c4d1ec"
+    },
+    {
+      "path": "7_Components Datasheets and Application notes/dac7578.pdf",
+      "bytes": 5199634,
+      "sha256": "c8ee034b0d4c71c82598bbc36d1951e802ae39ecf90feeb266af7d318d4ae931"
+    },
+    {
+      "path": "7_Components Datasheets and Application notes/hr2220p601r-10-datasheet.pdf",
+      "bytes": 132778,
+      "sha256": "d498e51a55a64d430c19c0fff382945e9960e1385f91312131c083494b2c817e"
+    },
+    {
+      "path": "7_Components Datasheets and Application notes/ina241a.pdf",
+      "bytes": 3048116,
+      "sha256": "c175ed52fe0b44e42d739601b25a7cb44a4d6e36b0218c5ae59a7f22e4b1618a"
+    },
+    {
+      "path": "7_Components Datasheets and Application notes/lm2663.pdf",
+      "bytes": 929961,
+      "sha256": "dea6ebc4bc067bb4fa7755a37ea52ced747b221431dfcf90ef5f3bd10a90e625"
+    },
+    {
+      "path": "7_Components Datasheets and Application notes/max20029-max20029d.pdf",
+      "bytes": 401212,
+      "sha256": "c313162cb059757e1a395829d47c025ffd6840890e9737c64cab7b7a37d18448"
+    },
+    {
+      "path": "7_Components Datasheets and Application notes/opa703.pdf",
+      "bytes": 1374765,
+      "sha256": "793367ac46306b8638fc7907cd3c2d70d23ddc0d72f2a93674324af32dfec67e"
+    },
+    {
+      "path": "7_Components Datasheets and Application notes/tmp35_36_37.pdf",
+      "bytes": 430522,
+      "sha256": "6ce062fb73f0bebb61f82775aca0be56903c2b8484a7fc89a0cf71961189f8ee"
+    },
+    {
+      "path": "7_Components Datasheets and Application notes/tps562201.pdf",
+      "bytes": 1652088,
+      "sha256": "c8602bc9429497871fd5d950e2f10ae41b4c29b32bbd25e2cb92ce7da3db12dc"
+    },
+    {
+      "path": "7_Components Datasheets and Application notes/tps7a8300.pdf",
+      "bytes": 2994474,
+      "sha256": "d2eea9033314b3f7277fadc4e0087f7c56b07da172c602efa9e5405f0d8c23eb"
+    },
+    {
+      "path": "8_Utils/0044.jpg",
+      "bytes": 125074,
+      "sha256": "785fa206dd4ca59f1a39bd26a4f46db27089cecbbd9a0dbef4f79f6eb3d6ad8f"
+    },
+    {
+      "path": "8_Utils/3fb1dabf-2c6d-4b5d-b471-48bc461ce914.jpg",
+      "bytes": 269288,
+      "sha256": "d6695017eb9bba588b79ab5bf6a0a3965ba257111c9be306c3fb46ff94a596d5"
+    },
+    {
+      "path": "8_Utils/AERIS-10_RADAR.png",
+      "bytes": 386588,
+      "sha256": "ea2d759367890ce702ec93948714995085537f27bb33fde7bff88a6c30771459"
+    },
+    {
+      "path": "8_Utils/Antenna_Array.jpg",
+      "bytes": 90814,
+      "sha256": "8c5be5fd10bec45924510d7a3b0c252b13879cf78e9e8ca2497697811bae43f8"
+    },
+    {
+      "path": "8_Utils/Eagle_ CAD_Libs/142-0731-211.lbr",
+      "bytes": 8622,
+      "sha256": "897c31d783794d40f850ad39cc9b13caea92b77cf1269f7417455eeaeaac1033"
+    },
+    {
+      "path": "8_Utils/Eagle_ CAD_Libs/AD9523BCPZ.lbr",
+      "bytes": 29201,
+      "sha256": "eb662bf193ec26d712103b1e892422630a4570cf78294ae27de75b61009674b0"
+    },
+    {
+      "path": "8_Utils/Eagle_ CAD_Libs/AFII-TC-0015.lbr",
+      "bytes": 8374,
+      "sha256": "af9e1bb7b5188a11af7515bcf42ca31072bed4121379fdd4c32d9f322da71707"
+    },
+    {
+      "path": "8_Utils/Eagle_ CAD_Libs/Air_Link.lbr",
+      "bytes": 579033,
+      "sha256": "77d4e5f5193ae226fbc50a99815918571985101cb0261a967aa2cab095be9433"
+    },
+    {
+      "path": "8_Utils/Eagle_ CAD_Libs/CONMCX013.lbr",
+      "bytes": 9680,
+      "sha256": "bc4fa905d001a5ca0d3b98410bd8b024d3a61a57f3f30e8194783cfd426fa1a9"
+    },
+    {
+      "path": "8_Utils/Eagle_ CAD_Libs/Eagle_WR-SMP_rev21a.lbr",
+      "bytes": 94459,
+      "sha256": "1b8b3ff9558ae0115c63f616897d2f6dca9d00a62003832bf3e171a15d9babd2"
+    },
+    {
+      "path": "8_Utils/Eagle_ CAD_Libs/My_Library.lbr",
+      "bytes": 2388698,
+      "sha256": "e1b9c734793ed4d4255057c12177a180f4a203eaacd883c4a540303eecf3518c"
+    },
+    {
+      "path": "8_Utils/Eagle_ CAD_Libs/My_Library_2.lbr",
+      "bytes": 765635,
+      "sha256": "4fb0ba8b866e5a54752528a79e4ed3069c08d2e424e408f68758d7aedd4e3495"
+    },
+    {
+      "path": "8_Utils/Eagle_ CAD_Libs/My_Library_RADAR.lbr",
+      "bytes": 1576211,
+      "sha256": "4ce1900ef309a017127c803aad8a1b03c06db0d92efd29eeae4bc668d381ac3c"
+    },
+    {
+      "path": "8_Utils/Eagle_ CAD_Libs/My_Library_SDR.lbr",
+      "bytes": 385695,
+      "sha256": "31b8bdc41236088fe5ee66671a92b4b39a38c22131f68e79dea82ce9a8069449"
+    },
+    {
+      "path": "8_Utils/Eagle_ CAD_Libs/NRF905.lbr",
+      "bytes": 18496,
+      "sha256": "38710ad2998e644343f2523dd9592f4afae239cef5538fc872d3c8643bc15567"
+    },
+    {
+      "path": "8_Utils/Eagle_ CAD_Libs/QPA2811.lbr",
+      "bytes": 15245,
+      "sha256": "400cbc454aa6ad7b42792455329bdd4fb7b27d88f3d43bc808f481eb40353120"
+    },
+    {
+      "path": "8_Utils/Eagle_ CAD_Libs/SF2321D.lbr",
+      "bytes": 8355,
+      "sha256": "b0e2df7bb421e4bc1d3cb3c506629e175aa787f34bf7e02d32c07736ab8967a0"
+    },
+    {
+      "path": "8_Utils/Eagle_ CAD_Libs/Trans_Wolfspeed_CGH40006P_eec_IPC_A.lbr",
+      "bytes": 9902,
+      "sha256": "9c27954d3fd934b655156af75f19748da7e18c24c70d4a8290ae1d7f7d7d95c7"
+    },
+    {
+      "path": "8_Utils/Eagle_ CAD_Libs/XC7A100T-1FGG484C.lbr",
+      "bytes": 94436,
+      "sha256": "71fb5fd28bb944b218ad7bd1c58b68905e5b36ea5c118c65f89982c2071d4e3a"
+    },
+    {
+      "path": "8_Utils/Eagle_ CAD_Libs/XC7A50T-2CPG236I.lbr",
+      "bytes": 49400,
+      "sha256": "7e70ca34775f2820cc1980309ca6943c5b02ea2c5e60900e2f5f05c400ab9828"
+    },
+    {
+      "path": "8_Utils/Eagle_ CAD_Libs/XC7A50T-2FTG256I.lbr",
+      "bytes": 56199,
+      "sha256": "5d30dfb28f9a2c41fe0aeb3823d8265448291442344b6cd2b4639b19553a6487"
+    },
+    {
+      "path": "8_Utils/Eagle_ CAD_Libs/XC7S50-1CSGA324C.lbr",
+      "bytes": 68008,
+      "sha256": "2758b3cc3ead4322506cb30997752800c4eac2e6b0b0c942bc2852d6752e1466"
+    },
+    {
+      "path": "8_Utils/Eagle_ CAD_Libs/mmWAVE.lbr",
+      "bytes": 494336,
+      "sha256": "c2992185eb7ec1730a5969acc7793dd6492f6dec36230bf120c5d739c08acb0a"
+    },
+    {
+      "path": "8_Utils/GUI.jpg",
+      "bytes": 102265,
+      "sha256": "18ed0c20671e103c3dc0e4b0af349c3250d2ce25204cf25cb8e0142be4a8bd59"
+    },
+    {
+      "path": "8_Utils/GUI_V6.gif",
+      "bytes": 3063642,
+      "sha256": "951405e9f9da0799f12855783788c73b1e4d17507d8affb9474ad45cd0f95eda"
+    },
+    {
+      "path": "8_Utils/Mechanical_Drawings/Down_Part_Waveguide.dwg",
+      "bytes": 106305,
+      "sha256": "6645f0e4d4e7aa5b61cbfca3ba10e4ef1115f8f5bb8884f403d1c07bbc9d3dbf"
+    },
+    {
+      "path": "8_Utils/Mechanical_Drawings/Enclosure.bak",
+      "bytes": 360503,
+      "sha256": "3c5e8b689d4c3243e6496697263eb01344c0ca264e33fbc2f1a949fdab073de4"
+    },
+    {
+      "path": "8_Utils/Mechanical_Drawings/Enclosure.dwg",
+      "bytes": 360998,
+      "sha256": "2852edefaf810b47639c199f39db74c7ff9060ae253871a6f0e5bca382a8ddfc"
+    },
+    {
+      "path": "8_Utils/Mechanical_Drawings/Heat_Sink_Main_Board.dwg",
+      "bytes": 97429,
+      "sha256": "58c52cf69df0f07f4f79abbca9a0d19164513723b19ba508f8f968005bafb055"
+    },
+    {
+      "path": "8_Utils/Mechanical_Drawings/Heat_Sink_PA.dwg",
+      "bytes": 83335,
+      "sha256": "bc3928c45a53c91a23dfbe83f4c4d2cb6596e24d055bafff97543f83c35a3699"
+    },
+    {
+      "path": "8_Utils/Mechanical_Drawings/RADAR_V1.bak",
+      "bytes": 35248,
+      "sha256": "681d8005e25b8ea512da363ad545d805ea41752b75ae10256893da00d0566bd7"
+    },
+    {
+      "path": "8_Utils/Mechanical_Drawings/RADAR_V1.dwg",
+      "bytes": 43742,
+      "sha256": "2a9976da16c63dadb8900690dfae8cc40ba7433517e8441cbac27e97d0e5327a"
+    },
+    {
+      "path": "8_Utils/Mechanical_Drawings/SlipRing.dwg",
+      "bytes": 246062,
+      "sha256": "7be353215321e902852f519a82f999f4f2ea5d6d576f6d9a16a4fe33b33af2e2"
+    },
+    {
+      "path": "8_Utils/Mechanical_Drawings/Upper_Part_Waveguide.dwg",
+      "bytes": 1117043,
+      "sha256": "437b32fc25bad87c5be824ddc0bf69e129c08024f5c5b31e182d540db347bcdd"
+    },
+    {
+      "path": "8_Utils/Mechanical_Drawings/Waveguide.dwg",
+      "bytes": 3405202,
+      "sha256": "91ef2b38cd8f7b939f1bbb12590a0dcfb4dcfad472d5fab213aeef2ba3646e78"
+    },
+    {
+      "path": "8_Utils/Nawfal.png",
+      "bytes": 1003849,
+      "sha256": "00906415633f5bf925c13a74f960e615b335b624c6cf72344e0bdf8cf231667d"
+    },
+    {
+      "path": "8_Utils/PCBWAY.jpg",
+      "bytes": 61784,
+      "sha256": "b28bd7ae82b6e9ecbc5d1ff60f5af0e1ce51572ee4246511179352449b34b098"
+    },
+    {
+      "path": "8_Utils/Python/CSV_radar.py",
+      "bytes": 6614,
+      "sha256": "11bda676803835a32517cfe087e04f71280029d1b0ea982b0eedcc15f99c5f73"
+    },
+    {
+      "path": "8_Utils/Python/CSV_radar_2.py",
+      "bytes": 3357,
+      "sha256": "028e8de1a2dbd26d11917e3701c9a1e7782a2365c684f5ce630542dd90ec22e0"
+    },
+    {
+      "path": "8_Utils/Python/FFT_Ramp_Frequency.py",
+      "bytes": 667,
+      "sha256": "2b20925c330006f93c9a0af57b1f5e45069d54aa9f60a70ae4a2cd94d690d451"
+    },
+    {
+      "path": "8_Utils/Python/Gen_Triangular.py",
+      "bytes": 1267,
+      "sha256": "0c28596485cb9253ef57dd22377f074e87a487e717372a67a587bf5074f4e836"
+    },
+    {
+      "path": "8_Utils/Python/Generic_Ramp_Frequency.py",
+      "bytes": 988,
+      "sha256": "2970fa0046f728a47b5b226a0f813cf05359186c291119f9584049ec75f8b9d5"
+    },
+    {
+      "path": "8_Utils/Python/Generic_Triangular_Frequency.py",
+      "bytes": 1300,
+      "sha256": "786ca4a794884b397763ca4e251cf2fe1b442482da63ed2b62dda86ed2f63fe2"
+    },
+    {
+      "path": "8_Utils/Python/LUT.py",
+      "bytes": 725,
+      "sha256": "4d8bd12be2578916d20d9ea9c56aa54b9b1b5e8fdee0d0c42a13076039c05ebd"
+    },
+    {
+      "path": "8_Utils/Python/RADAR_eq.py",
+      "bytes": 13342,
+      "sha256": "aa40c6fc2ec84adc2ec0f55320ca0cee91ac3131da480edf944ecb49ddd8c396"
+    },
+    {
+      "path": "8_Utils/Python/Ramp_Frequency.py",
+      "bytes": 202,
+      "sha256": "10ea803440047f58041c0d9f71f6d300797995cbcc27aa59549b1a7a34665d0e"
+    },
+    {
+      "path": "8_Utils/Python/patch_antenna.py",
+      "bytes": 2119,
+      "sha256": "ab5403c609785baf9f5cd2ce000e24ecd8eedee8934bea3a38e395ac3db88bf0"
+    },
+    {
+      "path": "8_Utils/Python/small_test_radar_data.csv",
+      "bytes": 55702,
+      "sha256": "99b35fcabccb3e2137c5a99c3e86b0d496baa69a6d05a1b4b2d6bd2143974e5b"
+    },
+    {
+      "path": "8_Utils/Python/test_radar_data.csv",
+      "bytes": 475630,
+      "sha256": "1ddf0e9d22faf312d7db5ac0517972f56449f7245e36d176f86e754edebab8e5"
+    },
+    {
+      "path": "8_Utils/RADAR_V6_V2.jpg",
+      "bytes": 282816,
+      "sha256": "29c6ca9d2d454844b3ff66237649681e7dd1a0489ab7ee19d5a4a658c42e610d"
+    },
+    {
+      "path": "8_Utils/RADAR_V6_V2.png",
+      "bytes": 454081,
+      "sha256": "b0a6cb6ff0d50a08f27e81db662ba4a6da5bebe29d532a3096300b2433e3bf04"
+    },
+    {
+      "path": "8_Utils/SplitRing_test.mp4",
+      "bytes": 1622125,
+      "sha256": "a1ba167799968b9af64c563954b4aa4573482b0b178ab4d99f83f6c840ae9633"
+    },
+    {
+      "path": "8_Utils/b79a6fe3-5abf-473d-b3e2-178e6a9cf4da - Copie.jpg",
+      "bytes": 152797,
+      "sha256": "f46dff117c4122a4cdd99d68b003e7b88811d816fcee830034eff3ba54ec2844"
+    },
+    {
+      "path": "9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/ADAR1000_AGC.cpp",
+      "bytes": 3890,
+      "sha256": "3e9f2526723c40dbaf8450e5593841d7e834207b84e1d40edf61f81e0d4c6194"
+    },
+    {
+      "path": "9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/ADAR1000_AGC.h",
+      "bytes": 3338,
+      "sha256": "458ad5181342d836d2ab805e0c8421a72c3b456dfabea126e9c93fc7a6c44f15"
+    },
+    {
+      "path": "9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/ADAR1000_Manager.cpp",
+      "bytes": 37786,
+      "sha256": "7701c4003a7d8747fed36440c98eba1c70f68f07633f5d919037b7cec04b927a"
+    },
+    {
+      "path": "9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/ADAR1000_Manager.h",
+      "bytes": 9331,
+      "sha256": "0f4ca6d102c1d22745c105dd679b5e30c1bee6cc67e048347da0fc8aa196e6ff"
+    },
+    {
+      "path": "9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/ADS7830.H",
+      "bytes": 4354,
+      "sha256": "6dfa09b0720c9b5dc6cc394d6453f7435b1750dd802fcb7d5df6261d60c82c12"
+    },
+    {
+      "path": "9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/ADS7830.c",
+      "bytes": 7497,
+      "sha256": "1cdb4e56fe0f06941403eae1c01eedd63d7cc090541f90be9abc8fc14cbf38b1"
+    },
+    {
+      "path": "9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/BMP180.cpp",
+      "bytes": 14777,
+      "sha256": "483a45a7a72624d490b3f8276acc1cfd1d7c25fe6c2fc8ecaf6def8fa24a73a7"
+    },
+    {
+      "path": "9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/BMP180.h",
+      "bytes": 6247,
+      "sha256": "fda82ff2413872c87dd3cb434468cb1ee556bd697c5f9b4289f262334e3e0963"
+    },
+    {
+      "path": "9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/DA5578.c",
+      "bytes": 15774,
+      "sha256": "5adbb4a724cf1ffe7ac7797533eedfb3cc397f0c02f4bea989965f7432e9b1e0"
+    },
+    {
+      "path": "9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/DAC5578.H",
+      "bytes": 4093,
+      "sha256": "8dcd621c6919fa84fac1d53522425fe12c725a309c9f135bc080c596d85594d9"
+    },
+    {
+      "path": "9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/GY_85_HAL.c",
+      "bytes": 4200,
+      "sha256": "fcc995838211b27ae17274a4a75fc3849442892b42c4c619b3f5c0814878f8b5"
+    },
+    {
+      "path": "9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/GY_85_HAL.h",
+      "bytes": 605,
+      "sha256": "4e234137810c840e734d3e707ff5d27ff5bbfdf0aed82b8ffdb00590c488addf"
+    },
+    {
+      "path": "9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/RadarSettings.cpp",
+      "bytes": 3352,
+      "sha256": "2975ea36fab85acb2651173159017b0ff157eb8ea4ac06923e58367b527cc4ae"
+    },
+    {
+      "path": "9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/RadarSettings.h",
+      "bytes": 1782,
+      "sha256": "c35ae4c8d15c540a6ba9aac86722b1ce954ed4a90c8b1afe2d4ce16b285862ba"
+    },
+    {
+      "path": "9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/TinyGPS++.cpp",
+      "bytes": 13229,
+      "sha256": "8a1a6685d4706a51438c430f176f867af4399e4c429482c1b19fca759b1d1641"
+    },
+    {
+      "path": "9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/TinyGPS++.h",
+      "bytes": 8545,
+      "sha256": "b266008c6d46e4ba4e98e18f9af553d5da89e3ebfb8e2ea68c1275c1c568b965"
+    },
+    {
+      "path": "9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/TinyGPSPlus.h",
+      "bytes": 1110,
+      "sha256": "1221383cc0e9b0bdf3a006015fb34936a109df429b3c15dae73ca6a685b85b8b"
+    },
+    {
+      "path": "9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/USBHandler.cpp",
+      "bytes": 4532,
+      "sha256": "6c293e2682809d7d7eab932d099cbffd2502fc617073ed0055a11a42392f7a42"
+    },
+    {
+      "path": "9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/USBHandler.h",
+      "bytes": 1186,
+      "sha256": "4a75600e707a2445a306a4fa0381174a7ac20d5fc373576f8328e6be0d867ee5"
+    },
+    {
+      "path": "9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/ad9523.c",
+      "bytes": 21135,
+      "sha256": "ab055b264d56ca99c4bb45c32d041b85d54c88257ac4e51d57d892050f620daf"
+    },
+    {
+      "path": "9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/ad9523.h",
+      "bytes": 17335,
+      "sha256": "6a551956e935f2f5f1844181e39692de5823b78f3d3318f268ceb11300efc853"
+    },
+    {
+      "path": "9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/adf4382.c",
+      "bytes": 55154,
+      "sha256": "0aa489bdeca54e5e69d093ace98f4ca50e5721789cff06af4ac620de408c77b1"
+    },
+    {
+      "path": "9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/adf4382.h",
+      "bytes": 26808,
+      "sha256": "b74b342ac2ff53ad363c48fe2ba02af0573a3ae4f8fa50ab2ac3e7224d0e844a"
+    },
+    {
+      "path": "9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/adf4382a_manager.c",
+      "bytes": 25928,
+      "sha256": "288f53dd8ea368ea337fcbf5035558181751b3431b0414ca7c213f487f38c8be"
+    },
+    {
+      "path": "9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/adf4382a_manager.h",
+      "bytes": 3510,
+      "sha256": "82d9438b74e880a0cd63fb36f80895f68b9b1c6d0890f9f50c7f0c63634670bb"
+    },
+    {
+      "path": "9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/diag_log.h",
+      "bytes": 4475,
+      "sha256": "44c8bf25d403eff7bf26eafdc9669375b307a8d3cc0ab83a88ed1993f370ab76"
+    },
+    {
+      "path": "9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/errno.h",
+      "bytes": 2966,
+      "sha256": "6ce78129e9e09524fc0be742047699ca444a8dbd87024b7e2dbecfff4638e626"
+    },
+    {
+      "path": "9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/gps_handler.cpp",
+      "bytes": 3612,
+      "sha256": "4da2d88fe163e482e37463ab16b4aca153943a21a94dc7135c62be630581f552"
+    },
+    {
+      "path": "9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/gps_handler.h",
+      "bytes": 671,
+      "sha256": "de99bd2c82c7a8e0d058f6ee3a91313f199d90eadf9d79ae8df09fa9fe0ad312"
+    },
+    {
+      "path": "9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/iio.c",
+      "bytes": 54397,
+      "sha256": "84d995be0a59d8f9c3eb7004a6a92c97f7b1f137b0409a67710f5f5b413ce425"
+    },
+    {
+      "path": "9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/iio.h",
+      "bytes": 5125,
+      "sha256": "9b24597e8ed25019c8684d06985931c2363621734d8dbbbb2ba37e565fd3cfb3"
+    },
+    {
+      "path": "9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/iio_app.c",
+      "bytes": 14286,
+      "sha256": "1340756189624b809ef0efccb74082340b61aaad62f7ede719383eda7effc95f"
+    },
+    {
+      "path": "9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/iio_app.h",
+      "bytes": 4410,
+      "sha256": "d2426564c05883b65bd720d155c14a359de9683e9a228b8f5040fe0699fa90f1"
+    },
+    {
+      "path": "9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/iio_trigger.c",
+      "bytes": 6327,
+      "sha256": "a932d65a0748618b9aa18781d5bc19183090151b376ff391368cfb63b67ee7cc"
+    },
+    {
+      "path": "9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/iio_trigger.h",
+      "bytes": 4803,
+      "sha256": "1fba1a85f4fd540d84153355590bb2b9a81f62759f5976e44f0822a89c0eb04e"
+    },
+    {
+      "path": "9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/iio_types.h",
+      "bytes": 8469,
+      "sha256": "e9945ab9e5805670538b18028f8269a7f57c12ba2d98105902bd31a105d9de51"
+    },
+    {
+      "path": "9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/iiod.c",
+      "bytes": 23695,
+      "sha256": "b96d5b37e6a1e8ccdc89cb92c5de97b9b33b0a8cf5e97d385762caaf333185e8"
+    },
+    {
+      "path": "9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/iiod.h",
+      "bytes": 6955,
+      "sha256": "5fd92691b92f7eea36b1e5a996bb317886f142060d5343353d1ccfa018d76a5a"
+    },
+    {
+      "path": "9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/iiod_private.h",
+      "bytes": 5359,
+      "sha256": "725353eb564feb1cdc9916ea606dea8e4c12ce3d06ceb5d23f14afe5306b725d"
+    },
+    {
+      "path": "9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/jesd204.h",
+      "bytes": 8603,
+      "sha256": "646e8dd8231d01a3aad390acccdabfc2f8896ac5fae12a07c1e21cf5a8055238"
+    },
+    {
+      "path": "9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/no_os_ain.h",
+      "bytes": 2783,
+      "sha256": "d38d35954030c2d1697b7404f8e442152da21699dcf238bb79ec4c69776a6589"
+    },
+    {
+      "path": "9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/no_os_alloc.c",
+      "bytes": 2857,
+      "sha256": "0938a5174ca92ed79824de780f72dc175218d95b8f179a57e9eea49e58ea069b"
+    },
+    {
+      "path": "9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/no_os_alloc.h",
+      "bytes": 2318,
+      "sha256": "6ca4ce938bd3e805e4be5b82696956632afeb16a8cb650a41218a24d65e2b65b"
+    },
+    {
+      "path": "9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/no_os_aout.h",
+      "bytes": 3040,
+      "sha256": "94bf39bc3fb4ed6edafcd251e5bf445209aee897bdb9f2609298673ec50dc039"
+    },
+    {
+      "path": "9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/no_os_axi_io.h",
+      "bytes": 2190,
+      "sha256": "59dd1f83bd789ac7831e27f798547e3c26275ce17fe988a4d7a4a284b93ca0d4"
+    },
+    {
+      "path": "9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/no_os_circular_buffer.c",
+      "bytes": 10845,
+      "sha256": "7a928c13fc698c7c2bf37e6809821d50ca9856f901032d8a9fb2508b13821b80"
+    },
+    {
+      "path": "9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/no_os_circular_buffer.h",
+      "bytes": 3831,
+      "sha256": "0f7894b3923e4204292aaecff203e9d949f0a0b7080f53809420030a6cc5e6c9"
+    },
+    {
+      "path": "9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/no_os_clk.c",
+      "bytes": 5848,
+      "sha256": "fad3b6e64b7cee44c4d981817eec27b8b3b6a3ac0aca0fc647f4bf870d98d32d"
+    },
+    {
+      "path": "9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/no_os_clk.h",
+      "bytes": 4664,
+      "sha256": "a6bc34c0c9c3bcd000bc1c1d434431ab497f02079b1fd67bce2311d01b7ea0b3"
+    },
+    {
+      "path": "9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/no_os_crc.h",
+      "bytes": 2061,
+      "sha256": "4ecafa7d40907cba6710365e8f01b83d64ffd918e03ada963aa104ff5f207961"
+    },
+    {
+      "path": "9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/no_os_crc16.c",
+      "bytes": 3972,
+      "sha256": "e3be119d6228c34e78c24f990640e2463fd1b1aaa4e30e004b33466eeae8d4ce"
+    },
+    {
+      "path": "9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/no_os_crc16.h",
+      "bytes": 2331,
+      "sha256": "2b233b97012f20664dab403255fbf2f778c8008c8cee094ed61cb215cf20060c"
+    },
+    {
+      "path": "9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/no_os_crc24.c",
+      "bytes": 4064,
+      "sha256": "907aba5d1331f957860abfd72b4b0e0a90c25092190ecb8350b31935efb6a9c0"
+    },
+    {
+      "path": "9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/no_os_crc24.h",
+      "bytes": 2335,
+      "sha256": "1965a75d09b09addc18fc997d3d2d7e9def91f29597a1852a3ffe2eac7694004"
+    },
+    {
+      "path": "9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/no_os_crc8.c",
+      "bytes": 3806,
+      "sha256": "55d57dbcb5e89ccd88db21938f2fca03ab6a3cc2f4454f9037c45b3d175fd6cf"
+    },
+    {
+      "path": "9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/no_os_crc8.h",
+      "bytes": 2306,
+      "sha256": "fb3d73c91a9ec4c6625a962cf3fb188daedf37fc970bdd7e692a2d9cd558e6f9"
+    },
+    {
+      "path": "9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/no_os_delay.h",
+      "bytes": 2328,
+      "sha256": "798a43690566ccfd4d1d3edd8df2852d38c3c8a0bdccd42954cf854e1bc2e294"
+    },
+    {
+      "path": "9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/no_os_dma.c",
+      "bytes": 11909,
+      "sha256": "255ec234fdfa6eda0a7acd0e441710a60cbf1292566bda328c2e88569b2b2bfb"
+    },
+    {
+      "path": "9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/no_os_dma.h",
+      "bytes": 9028,
+      "sha256": "2be312be14cf1f4ee866d65661a836395e267bd7811f43553f2e4a3982aec978"
+    },
+    {
+      "path": "9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/no_os_eeprom.c",
+      "bytes": 4066,
+      "sha256": "1d04a233bf55edc5b456f689a1da1062089ccca82331eb36a7b085a748f712e6"
+    },
+    {
+      "path": "9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/no_os_eeprom.h",
+      "bytes": 3839,
+      "sha256": "299a1820277e44a24fbe6eb88571e0d5a87fa88ae0b3d3758a17d6e09003929e"
+    },
+    {
+      "path": "9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/no_os_error.h",
+      "bytes": 2164,
+      "sha256": "3dccfaf82cc988a4ef90d50d80f0d3cb6486bbca8987e66340746a5de1fdb283"
+    },
+    {
+      "path": "9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/no_os_fifo.c",
+      "bytes": 3779,
+      "sha256": "ca0267cbc166b391498d75be7256babff82a53a6e8c657b269fef4e5c073afc1"
+    },
+    {
+      "path": "9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/no_os_fifo.h",
+      "bytes": 2470,
+      "sha256": "c79520ef92ef659b25c986d2cddf1ce87cd3df5521876ae94930975f490ca057"
+    },
+    {
+      "path": "9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/no_os_flash.h",
+      "bytes": 3572,
+      "sha256": "e3851de050c79f8e31f2c62dfd5304e42c1869c1e64d2b1e3328475362c3c8d2"
+    },
+    {
+      "path": "9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/no_os_font_8x8.c",
+      "bytes": 8511,
+      "sha256": "77e6786b4a95d85b95b6612525292d2de0502559453f493ce5242f2c9b688ed6"
+    },
+    {
+      "path": "9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/no_os_gpio.c",
+      "bytes": 6315,
+      "sha256": "eef34196dd7201a65717ffd946a1ab7c1a7c7bf5e42674c4a27917de522222ca"
+    },
+    {
+      "path": "9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/no_os_gpio.h",
+      "bytes": 5830,
+      "sha256": "93b3df44e815b384c88f7654b423281f983a1f2e5837b4c17cf8ee157137e4f1"
+    },
+    {
+      "path": "9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/no_os_i2c.c",
+      "bytes": 6335,
+      "sha256": "ec407d99cb6aeca5c7411326b9c7b30772a1dcf00b09c5fae3c70dcd5921d316"
+    },
+    {
+      "path": "9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/no_os_i2c.h",
+      "bytes": 5071,
+      "sha256": "c96dbf662fb9cbebc032daf9535a60bb7a46aa14c009f53741010177988b9473"
+    },
+    {
+      "path": "9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/no_os_i3c.c",
+      "bytes": 19199,
+      "sha256": "a8d81a863cde76c204060f676e793f3a1d7a1387b7e009b84a5b3f018b30cac5"
+    },
+    {
+      "path": "9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/no_os_i3c.h",
+      "bytes": 15467,
+      "sha256": "5a6c0760bba137e125c5a40b6785fc085dd863378ab6131f2fb8acc880ffe595"
+    },
+    {
+      "path": "9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/no_os_init.h",
+      "bytes": 1987,
+      "sha256": "fc89e3967aba5e546bd933051c14a7b0118eedb2c73080a1a3f42e5be0f76aa3"
+    },
+    {
+      "path": "9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/no_os_irq.c",
+      "bytes": 7813,
+      "sha256": "c7e72bdcd3ba597f048eb205aff81f553f0dd3e18949fc36259dc4da4fcf52c5"
+    },
+    {
+      "path": "9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/no_os_irq.h",
+      "bytes": 8191,
+      "sha256": "d6e4fcb9e8844526ce491f789168c2ed952bfc1105d18e5785292c4409e0bafc"
+    },
+    {
+      "path": "9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/no_os_lf256fifo.c",
+      "bytes": 4530,
+      "sha256": "7f5249d289df9a57d992d7d7622a7b2b4bd4f0a9dc7db0d866a934e9a88e4c84"
+    },
+    {
+      "path": "9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/no_os_lf256fifo.h",
+      "bytes": 2396,
+      "sha256": "96cec5a6bd3536bb8365a04e94a29324389e4ec12f8ce69969b7561c48b4d69c"
+    },
+    {
+      "path": "9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/no_os_list.c",
+      "bytes": 20882,
+      "sha256": "fbda8f21666507b58d939853dbab4c73d2ec85b49456191cd9e489d4b63d9583"
+    },
+    {
+      "path": "9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/no_os_list.h",
+      "bytes": 11121,
+      "sha256": "f8126ef7eef7fcc310d013b3e60ca310c39a97602c310e7782d344cd49be0adb"
+    },
+    {
+      "path": "9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/no_os_mdio.c",
+      "bytes": 3970,
+      "sha256": "75d789f7a0e1753a25febbab9962ba091a9baa4049107f4ffb51712db8d90ad6"
+    },
+    {
+      "path": "9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/no_os_mdio.h",
+      "bytes": 4326,
+      "sha256": "bfe125fd17753f96fd6b5c6ab659114661b3d72cc35e8faa12e2111bbb6db7a9"
+    },
+    {
+      "path": "9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/no_os_mutex.c",
+      "bytes": 2550,
+      "sha256": "10ceafb0647818cfe3a5b7ec4f7d36d38088f540b1919341a82ae72dd3646ec9"
+    },
+    {
+      "path": "9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/no_os_mutex.h",
+      "bytes": 3268,
+      "sha256": "93b0bc128b61f550c24eb5ca64256d4d246c8a86c5e54987c2ff159923a6f497"
+    },
+    {
+      "path": "9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/no_os_pid.c",
+      "bytes": 6042,
+      "sha256": "5f858e39f89b039a3a0f2475ed08dbcec0cb34e5415256502f3849d3adfe0445"
+    },
+    {
+      "path": "9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/no_os_pid.h",
+      "bytes": 3276,
+      "sha256": "12bdaf804f014222286fc029127547cb3cc04bebd7f130eb6377ebead4658e5b"
+    },
+    {
+      "path": "9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/no_os_print_log.h",
+      "bytes": 4612,
+      "sha256": "d1704635e2321ae022ceeb6c659f6856de5ffa5a7e9f2bcb969160ab35178a42"
+    },
+    {
+      "path": "9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/no_os_pwm.c",
+      "bytes": 7879,
+      "sha256": "a2ad6da92810b0d1d0e2c798830e33a079ccb28f8b5ea8c319d0f311ee571cbd"
+    },
+    {
+      "path": "9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/no_os_pwm.h",
+      "bytes": 6811,
+      "sha256": "eb04713f2e2663fb7ca8965d328bccb34b96aa062acd3873635bf20660a6228d"
+    },
+    {
+      "path": "9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/no_os_rtc.h",
+      "bytes": 3444,
+      "sha256": "618e0d16a1cdc86f7602cf02fd80594278b1de048f63360a364b72210d1657b2"
+    },
+    {
+      "path": "9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/no_os_semaphore.c",
+      "bytes": 2641,
+      "sha256": "8edc4b447c51155c26eeee2ac2cf111e3429d2d47d7da99ec41fe74c7f9c1878"
+    },
+    {
+      "path": "9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/no_os_semaphore.h",
+      "bytes": 2288,
+      "sha256": "9bc65ded10faf3c777d913e1f9ae8727c44c7fcb2b9534146cfaee19151bafc6"
+    },
+    {
+      "path": "9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/no_os_sin_lut.c",
+      "bytes": 4211,
+      "sha256": "8755ed9b000e08397cf1270ca914aedd5fd6c315082f65921975b69d76548354"
+    },
+    {
+      "path": "9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/no_os_spi.c",
+      "bytes": 8173,
+      "sha256": "887661479c0f6ff6855f6de20dc562146b29059863d768a426892e2dfaa26dae"
+    },
+    {
+      "path": "9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/no_os_spi.h",
+      "bytes": 9074,
+      "sha256": "deb3f9178a71582e302c27fe3b9cb32ec49c80295f13a999fc7bf3a98cbdf471"
+    },
+    {
+      "path": "9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/no_os_tdm.c",
+      "bytes": 4360,
+      "sha256": "4c296137a37d08f770378ceb5146f05c1059ee3c0ea661460448f9770674a9af"
+    },
+    {
+      "path": "9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/no_os_tdm.h",
+      "bytes": 5636,
+      "sha256": "9eaac9833d2b675c63925d335303ed97e2c635e2ae6e61333e7ca720a87ab3be"
+    },
+    {
+      "path": "9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/no_os_timer.c",
+      "bytes": 6535,
+      "sha256": "e891952e772f0ff55c73884ef191304d5cb93a7eae7a8adef5d663af79a57dfb"
+    },
+    {
+      "path": "9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/no_os_timer.h",
+      "bytes": 5440,
+      "sha256": "e2ded2c5b52f354c1e6a8c01a3605144aa8e15e20e26a8f0511977e0da1cb18d"
+    },
+    {
+      "path": "9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/no_os_trng.c",
+      "bytes": 3369,
+      "sha256": "53eac90426a5d12973c9cef19dda147083461329a57205153311b0d0ec631091"
+    },
+    {
+      "path": "9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/no_os_trng.h",
+      "bytes": 3532,
+      "sha256": "0888ea77e1febd30e9efa443b1849769332650e4f474cb7d630d7d02aebe5a0a"
+    },
+    {
+      "path": "9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/no_os_uart.c",
+      "bytes": 6454,
+      "sha256": "ef7a4d2d3eaf2725c06d891ac97ca9b60721d8b6fef5007ae9940eb46ad318c4"
+    },
+    {
+      "path": "9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/no_os_uart.h",
+      "bytes": 6182,
+      "sha256": "81effffc5da3415b86c67b534ff74554f685ff0593e13928f5c6e806a2bd3c83"
+    },
+    {
+      "path": "9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/no_os_units.h",
+      "bytes": 3357,
+      "sha256": "6695707e27e059ed60f320e1479ab01d34c790898b576e7d83825e526b50a0eb"
+    },
+    {
+      "path": "9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/no_os_util.c",
+      "bytes": 12457,
+      "sha256": "23d8440c8c60731e26fce23d1686a42072ca57bcc93fa66cb4b7a4f20e1fdd59"
+    },
+    {
+      "path": "9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/no_os_util.h",
+      "bytes": 8513,
+      "sha256": "86820af4e7ed21f37271e41451a8307380b65a09caa4340e5494d55140c3035e"
+    },
+    {
+      "path": "9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/platform_noos_stm32.H",
+      "bytes": 891,
+      "sha256": "27d6b7f445fbb8698ab1398258d052deef0cf726ac6bfbc14c8797f026dc99e4"
+    },
+    {
+      "path": "9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/platform_noos_stm32.c",
+      "bytes": 2209,
+      "sha256": "80b10780eeaa89d5a91915e2022a4c5703553ec5a52136951b0788c1bfacff14"
+    },
+    {
+      "path": "9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/stm32_delay.c",
+      "bytes": 376,
+      "sha256": "b5fea38499dbcc2f964854c2dd86b3dd644f1a5806f15cd3f1489ab5222a5956"
+    },
+    {
+      "path": "9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/stm32_delay.h",
+      "bytes": 220,
+      "sha256": "a65e2911ac5371188ce20dba0131143cb818b152f7555b56ff9dc0e3b90657ea"
+    },
+    {
+      "path": "9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/stm32_dma.c",
+      "bytes": 7791,
+      "sha256": "ea2a2c3f9065925018f6642f77165c92f25cb9836a80fe62efba7b434d6bee4e"
+    },
+    {
+      "path": "9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/stm32_dma.h",
+      "bytes": 3292,
+      "sha256": "a0f070e74b5e347823b14920691e7a69370c0f2b37d1f672ef14a9bb4e4895f5"
+    },
+    {
+      "path": "9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/stm32_gpio.c",
+      "bytes": 9915,
+      "sha256": "a2ab22873ef2a822b36fc0b0a83976fa0838d40d288461881d5f338375f35ea7"
+    },
+    {
+      "path": "9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/stm32_gpio.h",
+      "bytes": 2639,
+      "sha256": "f2f8eea3ff93904c7e387e1be913ded371cbdb63842ae8d1723824677ad3a5de"
+    },
+    {
+      "path": "9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/stm32_gpio_irq.c",
+      "bytes": 12683,
+      "sha256": "ba87b2944ef92414ed55eb5019de05304fbdebf3a6a84041a6f1ca335fe78b92"
+    },
+    {
+      "path": "9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/stm32_gpio_irq.h",
+      "bytes": 2586,
+      "sha256": "5b75afd981b3de59b03478c5d07bcf53c8fdae08ffd2bc5591a0a6a05cc3adb1"
+    },
+    {
+      "path": "9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/stm32_hal.h",
+      "bytes": 163,
+      "sha256": "82d4c96fd5f354d0e1110c757ae20e834e9efa04bdc84a3cdaa76fde6b9cebf3"
+    },
+    {
+      "path": "9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/stm32_i2c.c",
+      "bytes": 6577,
+      "sha256": "6de7347734bd8d4ef355ea02c8435acb69848503c695c2c3160b6d8dd4396232"
+    },
+    {
+      "path": "9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/stm32_i2c.h",
+      "bytes": 2534,
+      "sha256": "e0bb2a52d2e9cb55adddb2096d0f907ad38f94181533f321f9987c511b0af282"
+    },
+    {
+      "path": "9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/stm32_irq.c",
+      "bytes": 22589,
+      "sha256": "ea3a8e088f4e1d51d60f1f4c0d9fb0d281204c0bb0e19b90722b9f3a9d229e15"
+    },
+    {
+      "path": "9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/stm32_irq.h",
+      "bytes": 2127,
+      "sha256": "26c762a65f94774bac943d57e5dbe339d0a071edc454d5c0867a9e03d49fd341"
+    },
+    {
+      "path": "9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/stm32_pwm.c",
+      "bytes": 28617,
+      "sha256": "6d996a8e7c74cc9acbf467d5759679cb5dd965a6bcd9ee239b670e73860feee4"
+    },
+    {
+      "path": "9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/stm32_pwm.h",
+      "bytes": 4619,
+      "sha256": "c293c2ff6f87150625d58d17a216fb37a2a863ae157a59feb6766270f6f70dee"
+    },
+    {
+      "path": "9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/stm32_spi.c",
+      "bytes": 3666,
+      "sha256": "f8578f1fddcda3e47af9d84fcd153f33d3d0c62c430c635f734c9f856c877eca"
+    },
+    {
+      "path": "9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/stm32_spi.h",
+      "bytes": 935,
+      "sha256": "33c5114346430a64d1694300d8470000cf1a94df706c59b5cf8ac0537f27c56c"
+    },
+    {
+      "path": "9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/stm32_timer.c",
+      "bytes": 8637,
+      "sha256": "7b99b85ea471f4c4f370fcf2e64ce36709c3ce1cc998fd0bad959e77f9070221"
+    },
+    {
+      "path": "9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/stm32_timer.h",
+      "bytes": 2553,
+      "sha256": "91461a465cff6ccf1fe20609ebca07fe180d4c4dbe26995080625efd24123382"
+    },
+    {
+      "path": "9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/stm32_uart.c",
+      "bytes": 8161,
+      "sha256": "6e1aa46eed6e21db8f92abd2b255a6726d4cf2713197eea117f8f7668a92d6f9"
+    },
+    {
+      "path": "9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/stm32_uart.h",
+      "bytes": 2837,
+      "sha256": "2296b2845051ac2a82a6b4575c2b2a22e347c74dae4386f7f037e833692f0393"
+    },
+    {
+      "path": "9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/stm32f7xx_hal_conf.h",
+      "bytes": 19834,
+      "sha256": "1c4a538e5eb244346ea845cd34b250121703ffd74c5698c8be22c67e498fb80a"
+    },
+    {
+      "path": "9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/stm32f7xx_hal_msp.c",
+      "bytes": 15433,
+      "sha256": "ef41e61904fefc05adc40756453e5c83061ed2c1116c1acdbbef96b0c663e37d"
+    },
+    {
+      "path": "9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/stm32f7xx_it.c",
+      "bytes": 5765,
+      "sha256": "76b450e075994448522e5f7ba21a458c193377c6712c02d1a234c20f101a46c1"
+    },
+    {
+      "path": "9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/stm32f7xx_it.h",
+      "bytes": 1957,
+      "sha256": "3d0cf7da376a5ffa0a7c3895f41a98f664ffb91ac9f74adbced396e3f66b4f98"
+    },
+    {
+      "path": "9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/syscalls.c",
+      "bytes": 2847,
+      "sha256": "1589f3d61a3625fb2e4604c6ffd48518fda29d1b78bf774b2d91d76236e1777f"
+    },
+    {
+      "path": "9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/sysmem.c",
+      "bytes": 2726,
+      "sha256": "ae7da85ddcf68727218002cace4d885d363c9e1cd1955ca1b10ccc5e3075b9b5"
+    },
+    {
+      "path": "9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/system_stm32f7xx.c",
+      "bytes": 8719,
+      "sha256": "496f2869fc809b58983740cc855707ec07b77903865d6a72ff1197cadd3ef281"
+    },
+    {
+      "path": "9_Firmware/9_1_Microcontroller/9_1_2_C_Cpp_Algorithms/STM32_ALGO.docx",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "9_Firmware/9_1_Microcontroller/9_1_3_C_Cpp_Code/main.cpp",
+      "bytes": 112140,
+      "sha256": "a223dec1a01fb5b5f32ec59d16581d142b8996698e4bfb628937a5cb0540a671"
+    },
+    {
+      "path": "9_Firmware/9_1_Microcontroller/9_1_3_C_Cpp_Code/main.h",
+      "bytes": 6344,
+      "sha256": "53471c5ac32f826083d6f82ccd2bd16edaa0518dab9144a916d9c038c67df17a"
+    },
+    {
+      "path": "9_Firmware/9_1_Microcontroller/9_1_3_C_Cpp_Code/um982_gps.c",
+      "bytes": 18127,
+      "sha256": "f6880e2125c5e07d7dde6a50257351d7524f09a19a5ae6d0bc1b54e217117d82"
+    },
+    {
+      "path": "9_Firmware/9_1_Microcontroller/9_1_3_C_Cpp_Code/um982_gps.h",
+      "bytes": 7779,
+      "sha256": "7a02f6e36652023d8106a6906ef8d0245d502fd57ddee142931e8418533e7b6d"
+    },
+    {
+      "path": "9_Firmware/9_1_Microcontroller/tests/.gitignore",
+      "bytes": 922,
+      "sha256": "2400317cd9aee2dc124e817b85dd8fcb1be9825d509d25383196b91f2dc58e82"
+    },
+    {
+      "path": "9_Firmware/9_1_Microcontroller/tests/Makefile",
+      "bytes": 9671,
+      "sha256": "e1015202f35975bc0ab044b73b8fae7c0eca63ddaf76b1c1ea5b973f59a13206"
+    },
+    {
+      "path": "9_Firmware/9_1_Microcontroller/tests/ad_driver_mock.c",
+      "bytes": 4088,
+      "sha256": "278028cdfffd3a1dd087412ca2d1dcd52dc10b805da48dacca4c6c11808dc6e4"
+    },
+    {
+      "path": "9_Firmware/9_1_Microcontroller/tests/ad_driver_mock.h",
+      "bytes": 6893,
+      "sha256": "259065b656a9f892f5f6e0b685aa86a57542365b893be2d2a2adc31f06087fa3"
+    },
+    {
+      "path": "9_Firmware/9_1_Microcontroller/tests/shims/adf4382.h",
+      "bytes": 130,
+      "sha256": "4c310c49bcbb67458c53235e62a5f4d4efd21e376242f5658961b2645d91ce09"
+    },
+    {
+      "path": "9_Firmware/9_1_Microcontroller/tests/shims/adf4382a_manager.h",
+      "bytes": 3594,
+      "sha256": "79fe55cbe54a75d915e3c4ab4021087c14ec10a8ac4b3fa95700501defab49e7"
+    },
+    {
+      "path": "9_Firmware/9_1_Microcontroller/tests/shims/diag_log.h",
+      "bytes": 599,
+      "sha256": "8b7e5623c1bb15043f7d9a16e13096d3da3b3defd8bd70876ca29e6eeeace3db"
+    },
+    {
+      "path": "9_Firmware/9_1_Microcontroller/tests/shims/main.h",
+      "bytes": 4705,
+      "sha256": "189cbdfc9087d3ca3bf69af7abd5b247eb4a314a7d36b1c999ba503e273258bc"
+    },
+    {
+      "path": "9_Firmware/9_1_Microcontroller/tests/shims/no_os_delay.h",
+      "bytes": 249,
+      "sha256": "7b8868dee67127426bf1ff69b247a7f41c60e82734fc2c145fc6cbbaf6c2eb97"
+    },
+    {
+      "path": "9_Firmware/9_1_Microcontroller/tests/shims/no_os_spi.h",
+      "bytes": 136,
+      "sha256": "1b1add4820582499f0b89411e890452de2132adf21901a244184755325167f69"
+    },
+    {
+      "path": "9_Firmware/9_1_Microcontroller/tests/shims/no_os_units.h",
+      "bytes": 235,
+      "sha256": "ca23b21660f8ff4f9883572f6f8672118adaec33f4d6e6628fb458564da7a967"
+    },
+    {
+      "path": "9_Firmware/9_1_Microcontroller/tests/shims/no_os_util.h",
+      "bytes": 588,
+      "sha256": "52cf2cefa8e529543025609616178c820972d7f284cac190c3f5fca969089e93"
+    },
+    {
+      "path": "9_Firmware/9_1_Microcontroller/tests/shims/platform_noos_stm32.h",
+      "bytes": 737,
+      "sha256": "5d026e47234914ebc081e54bb882ef306b5f61e7fbefeb4580745c0a275a1864"
+    },
+    {
+      "path": "9_Firmware/9_1_Microcontroller/tests/shims/stm32_spi.h",
+      "bytes": 923,
+      "sha256": "3e4e51c3be19f451764bf7af4a72ec4d301f3448ca6f28185c9513bac5b36221"
+    },
+    {
+      "path": "9_Firmware/9_1_Microcontroller/tests/shims/stm32f7xx_hal.h",
+      "bytes": 142,
+      "sha256": "f8ef3393a5f2ea8a19d370a5c119b08060d6de5fd5ff6200dad554b9b5597ad3"
+    },
+    {
+      "path": "9_Firmware/9_1_Microcontroller/tests/stm32_hal_mock.c",
+      "bytes": 11303,
+      "sha256": "0c01b6faa74c8288a98bca1f59710c35f5de443ae3e1c61e4b8d5d1e01a8e02d"
+    },
+    {
+      "path": "9_Firmware/9_1_Microcontroller/tests/stm32_hal_mock.h",
+      "bytes": 7943,
+      "sha256": "db7b74f2348c789f4d96bb3ff0d8497829edfcb44c8564b669a5edeae19bdc96"
+    },
+    {
+      "path": "9_Firmware/9_1_Microcontroller/tests/test_agc_outer_loop.cpp",
+      "bytes": 12784,
+      "sha256": "31cac2d9144975052a43cf582f18e5a043c55f2217e355bf41da9892bb88d1fb"
+    },
+    {
+      "path": "9_Firmware/9_1_Microcontroller/tests/test_bug10_spi_cs_not_toggled.c",
+      "bytes": 4014,
+      "sha256": "ad861843c9bee5688a25d956d13ae8f06bdf2f9b23241a3230acc59e4ace3cd1"
+    },
+    {
+      "path": "9_Firmware/9_1_Microcontroller/tests/test_bug11_platform_spi_transmit_only.c",
+      "bytes": 1915,
+      "sha256": "0e1989c19613edb9088e455d3fba353ffe0b5c60b452450a215a2d61a04581db"
+    },
+    {
+      "path": "9_Firmware/9_1_Microcontroller/tests/test_bug12_pa_cal_loop_inverted.c",
+      "bytes": 3599,
+      "sha256": "7563064a045748fe19ad207b258ce07a718a2752fee3a9a7ba8ead4cd8502131"
+    },
+    {
+      "path": "9_Firmware/9_1_Microcontroller/tests/test_bug13_dac2_adc_buffer_mismatch.c",
+      "bytes": 3463,
+      "sha256": "087e974970e5a44904033d506a8de2d88a3610dde9a5c68171244103f8bc59f6"
+    },
+    {
+      "path": "9_Firmware/9_1_Microcontroller/tests/test_bug14_diag_section_args.c",
+      "bytes": 1997,
+      "sha256": "baca3c762e2700119ca34e065f97cb8fc550304b17a47002970d061d32aad816"
+    },
+    {
+      "path": "9_Firmware/9_1_Microcontroller/tests/test_bug15_htim3_dangling_extern.c",
+      "bytes": 3382,
+      "sha256": "3b9eced9392f6f4f3a95dfa6eca7d893eed143b99c22b43a150a5f1556bf517a"
+    },
+    {
+      "path": "9_Firmware/9_1_Microcontroller/tests/test_bug1_timed_sync_init_ordering.c",
+      "bytes": 2499,
+      "sha256": "f748361a515625353f32f158363073b524f21d75a4c075bcc1bcf782bb47bb44"
+    },
+    {
+      "path": "9_Firmware/9_1_Microcontroller/tests/test_bug2_ad9523_double_setup.c",
+      "bytes": 3395,
+      "sha256": "66ceab702579fa94230a40caef4d1070f80a21577e70f4546e8d968319a129b9"
+    },
+    {
+      "path": "9_Firmware/9_1_Microcontroller/tests/test_bug3_timed_sync_noop.c",
+      "bytes": 3959,
+      "sha256": "5e40db0cb46a903a56d8226790c00dfb97993d8f0af6ab6fe48a8ed27d763e1a"
+    },
+    {
+      "path": "9_Firmware/9_1_Microcontroller/tests/test_bug4_phase_shift_before_check.c",
+      "bytes": 3405,
+      "sha256": "e47357886f517c2bc7fcd6673599e2b03fde35eb4bd0f20ebfa469753fb65649"
+    },
+    {
+      "path": "9_Firmware/9_1_Microcontroller/tests/test_bug5_fine_phase_gpio_only.c",
+      "bytes": 4786,
+      "sha256": "20ec1977b33825b328cc355c1f0bcd6c39deca17bea6070628a30a458dbe0cb9"
+    },
+    {
+      "path": "9_Firmware/9_1_Microcontroller/tests/test_bug6_timer_variable_collision.c",
+      "bytes": 3715,
+      "sha256": "a911a9de724556151c95110d457b97905398e00e35fd629cc74d12afe2abff5c"
+    },
+    {
+      "path": "9_Firmware/9_1_Microcontroller/tests/test_bug7_gpio_pin_conflict.c",
+      "bytes": 6543,
+      "sha256": "1b8ed759382e29e8a7011952ac7cb331e0f9b078be9bbe4668529e6d8e463d2b"
+    },
+    {
+      "path": "9_Firmware/9_1_Microcontroller/tests/test_bug8_uart_commented_out.c",
+      "bytes": 3267,
+      "sha256": "459de76756808c692c6864a8672f014a178ab78e68375ea402adf5c5edba2451"
+    },
+    {
+      "path": "9_Firmware/9_1_Microcontroller/tests/test_bug9_platform_ops_null.c",
+      "bytes": 2123,
+      "sha256": "5d7a0e47708400f4d45302188a9f68e3363547cd2a3ccd996833d9548f0607fe"
+    },
+    {
+      "path": "9_Firmware/9_1_Microcontroller/tests/test_gap3_emergency_state_ordering.c",
+      "bytes": 5478,
+      "sha256": "a53a9d3048e6d36c8e99901775b2fc5ac234dab6218e11234985539d8d32675a"
+    },
+    {
+      "path": "9_Firmware/9_1_Microcontroller/tests/test_gap3_emergency_stop_rails.c",
+      "bytes": 4180,
+      "sha256": "77c0f57dd1743124b30a58e44f9c1e2bde096e93e69d70addd6e79310f074602"
+    },
+    {
+      "path": "9_Firmware/9_1_Microcontroller/tests/test_gap3_health_watchdog_cold_start.c",
+      "bytes": 6198,
+      "sha256": "757336ee6a6cfaedaaefbfc594012b877159b8300f5645b16dfbf81295c31a2e"
+    },
+    {
+      "path": "9_Firmware/9_1_Microcontroller/tests/test_gap3_idq_periodic_reread.c",
+      "bytes": 4591,
+      "sha256": "782275ddc74281f9bf6cedaae8cef58796e6dfcc6b4a8420b0238262ec959dc3"
+    },
+    {
+      "path": "9_Firmware/9_1_Microcontroller/tests/test_gap3_iwdg_config.c",
+      "bytes": 3714,
+      "sha256": "541c6b5373cdb65357ae1a103a8b203a069c0c09381b166e41f8f7dfff006747"
+    },
+    {
+      "path": "9_Firmware/9_1_Microcontroller/tests/test_gap3_overtemp_emergency_stop.c",
+      "bytes": 4332,
+      "sha256": "15d78426bc11f3c817898341cdbd6045c37da4f4aa9a0eccf392da312f440223"
+    },
+    {
+      "path": "9_Firmware/9_1_Microcontroller/tests/test_gap3_temperature_max.c",
+      "bytes": 3652,
+      "sha256": "4b4750c20b3fbd57c069a7928a21c9424be45bf7901878b0e65992fc08a89598"
+    },
+    {
+      "path": "9_Firmware/9_1_Microcontroller/tests/test_um982_gps.c",
+      "bytes": 25725,
+      "sha256": "1bf7218a8471a91ba82892e8b5df551f2d9fbe7ceb28d7d26f2263a89b0a33ce"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/.gitignore",
+      "bytes": 134,
+      "sha256": "d049de7c7c0e8ac6bcb4e8e8b6e35e47a22cad1fe5c4aa646978225d64cce413"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/ad9484_interface_400m.v",
+      "bytes": 6416,
+      "sha256": "17407b61346fff8d96eff9c4aa9ac2e917561c0550bc48b8ddb5f0f1d605a150"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/adc_clk_mmcm.v",
+      "bytes": 8208,
+      "sha256": "6e349e5e708cdb151c760a724926dc57f1c92120ee812d4a1e41cc391058eba8"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/adc_clk_mmcm_integration.md",
+      "bytes": 5242,
+      "sha256": "e5f7d6eba7fe8f9700098d9b1797df1cc85069ddf2aaf068871f5ae607bcf5fb"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/cdc_modules.v",
+      "bytes": 8995,
+      "sha256": "5d8e986c4d1927c1fd4f66628fd64b01b2796cc2880716eb35932bbf63fb140b"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/cfar_ca.v",
+      "bytes": 23087,
+      "sha256": "03cc6aa3eb93a9ad07fd0456fe384821faec333be9e32d00b4302406e1ece9b4"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/chirp_memory_loader_param.v",
+      "bytes": 5975,
+      "sha256": "2027105dc3c5a24749a0123a8f3cd764df5989fd12252ee3d3c28ffb6ba11643"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/cic_decimator_4x_enhanced.v",
+      "bytes": 34052,
+      "sha256": "09ca00cde3a72b2d5aec2c716ae4e5bbd493b4c32b34b7053604eb964b53bc98"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/constraints/README.md",
+      "bytes": 11099,
+      "sha256": "99daa294d3f2db668d8576211be63573e9acf691af22352d2d095d0b46fbddb1"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/constraints/adc_clk_mmcm.xdc",
+      "bytes": 5675,
+      "sha256": "f595492f5e633bac76fea57598524540f90457227c0872484adb35917769b195"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/constraints/debug_ila.xdc",
+      "bytes": 11798,
+      "sha256": "2422652ed202fd22ee5f756e4f126618cb04a362eb9c55d27af058ed94bb572c"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/constraints/te0712_te0701_minimal.xdc",
+      "bytes": 2907,
+      "sha256": "edd4fe3555c550653d0a98429a5b3cf5802b9c4aadf95ac9c14a7094eb47f2b0"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/constraints/te0713_te0701_minimal.xdc",
+      "bytes": 2642,
+      "sha256": "1ec0257217083634f78253a509ad9649c4636f6d56dac5d740dc95b989e02d88"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/constraints/te0713_te0701_umft601x.xdc",
+      "bytes": 17470,
+      "sha256": "685cddbd8ee7425d82bc4f83f227d1364cf6e7e7651b597a287aa3b84d25e078"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/constraints/xc7a200t_fbg484.xdc",
+      "bytes": 41069,
+      "sha256": "027bcd0a47bba283faf1ed961c934ab3407d60e0ac90c9e07528eac3638cf995"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/constraints/xc7a50t_ftg256.xdc",
+      "bytes": 25720,
+      "sha256": "e709819683dcd8621dffe0ef7050fa8fbd9bd12a5617fac86acab5b6a1d25e23"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/dac_interface_single.v",
+      "bytes": 2577,
+      "sha256": "d99a088be84adc58ceb0667ee927fdadffdd7fde2116348617d823560b41a631"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/ddc_400m.v",
+      "bytes": 26528,
+      "sha256": "90650495d7eafba476c0129c8a9783ce6f9366106e0a4b958ea1a8d199c9339a"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/ddc_input_interface.v",
+      "bytes": 2050,
+      "sha256": "3401619900edba667f20db52c02380fa4667b0d14994a971c1f05027bbe43620"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/doppler_processor.v",
+      "bytes": 21232,
+      "sha256": "93e981e924ec4f572ab7ee6e7e7052626337408de3a47ba42e72b62ae4df389a"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/edge_detector.v",
+      "bytes": 818,
+      "sha256": "28eef367f7f2ea0b24ce6491b5a3f81042b62098778386dac8bba509b49d3619"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/fft_engine.v",
+      "bytes": 25502,
+      "sha256": "5bd01f33e49bddfb1f8a615fcb12ca5c4c5d8f2bf5ef678f199bbaa55e0e39e4"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/fft_twiddle_1024.mem",
+      "bytes": 1414,
+      "sha256": "29c0b8a2efe64f98738c59a9191340bcf3f8ae239b04e93a5bed322ccbdebfb4"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/fft_twiddle_16.mem",
+      "bytes": 181,
+      "sha256": "c6f56d6e8e7048ed58dde7d623642419e259497bc52e7430039a1de689b8a2fa"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/fir_lowpass.v",
+      "bytes": 13006,
+      "sha256": "35400b7ad8d1dc6651400e6bacd9bfb177f133dd9b285a560ddb5740416e3198"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/formal/fv_cdc_adc.sby",
+      "bytes": 264,
+      "sha256": "6709f7adbb9bc44c780dcb45da11f09e72f303af935854469800a2fd93aebbf2"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/formal/fv_cdc_adc.v",
+      "bytes": 12357,
+      "sha256": "14e342ace7aeb93f5c5f21694b152dc0e2622d8c7313151af4082e9f47d8b172"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/formal/fv_cdc_handshake.sby",
+      "bytes": 283,
+      "sha256": "a94b3966134b0ba3fe579eb1f38d320ec3db9d377a76d42619fbcbedc30f3eb4"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/formal/fv_cdc_handshake.v",
+      "bytes": 17099,
+      "sha256": "f6317f3af8af24ba01e468dd357f2e87f1b56c9f831aaa44fe639b802a91eeee"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/formal/fv_cdc_handshake_cover.sby",
+      "bytes": 250,
+      "sha256": "6aa56ee6428944820de2282f5a1e41dd80060a8614b662c76d099a8a81846403"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/formal/fv_cdc_single_bit.sby",
+      "bytes": 284,
+      "sha256": "a0da0db5253bfba1ff3d7fb89343f893b90ee83c7c28b1416a3cd8cfb98b925a"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/formal/fv_cdc_single_bit.v",
+      "bytes": 7536,
+      "sha256": "638da5f7fb00713a93204b44ce1270fc4b6fde06a6e237c6246adfd6b401696a"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/formal/fv_doppler_processor.sby",
+      "bytes": 436,
+      "sha256": "fa0e86af1c76da231495edcd0aa63c9e459cb5b0b6c106abd6668a66d97f5f28"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/formal/fv_doppler_processor.v",
+      "bytes": 8925,
+      "sha256": "32a00280b15ea1dc2032f1d98031abbf9fe66a3c78f06aaada616e5680b55700"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/formal/fv_radar_mode_controller.sby",
+      "bytes": 315,
+      "sha256": "91e47e8f0ab5684483d49695c39dcedeb8ad86a2dbc297668ae1773338e43f95"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/formal/fv_radar_mode_controller.v",
+      "bytes": 9580,
+      "sha256": "9c31aef5fa31540cba75545faccd7310102c89ca280ab80951b9aa27ee340acd"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/formal/fv_range_bin_decimator.sby",
+      "bytes": 303,
+      "sha256": "3230a6c81f0dbec87cde2e39f16c77b7fc0900570cf2205039669577a600b8ac"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/formal/fv_range_bin_decimator.v",
+      "bytes": 10481,
+      "sha256": "910706ca676fc91e81d10908449e509af0990cdd7551d8271507864b1ebbc8bd"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/fpga_self_test.v",
+      "bytes": 12823,
+      "sha256": "e13c10fb8c10eddb03a4226bc21e0c46e23cea29d426101e99a0750e1d508489"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/frequency_matched_filter.v",
+      "bytes": 4077,
+      "sha256": "40e61036f7c4ff9b42bba3473b7639d7551a77a634316cd5084269a6e412c4d4"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/latency_buffer.v",
+      "bytes": 4211,
+      "sha256": "95d7d5c76e5282123bde0fd2247ceb836a21b461cd6fb02696998f70fcf476fa"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/long_chirp_lut.mem",
+      "bytes": 10800,
+      "sha256": "201995686c771a1d912b6400829a6062a31d8dc68315c7814316c37b0e7a1e4a"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/long_chirp_seg0_i.mem",
+      "bytes": 5120,
+      "sha256": "ca138e2a1da24d2da80e206f4e367f5a0edbc09338be23a6e9d990af2b0bc259"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/long_chirp_seg0_q.mem",
+      "bytes": 5120,
+      "sha256": "4325e85ab3768390fd59edf0e68145d941e4749dfd110adbd738827fb815ac87"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/long_chirp_seg1_i.mem",
+      "bytes": 5120,
+      "sha256": "a8d0d455d779336ae07fea9651e4d686d00d8578df8e723e1bb5f165ee706c37"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/long_chirp_seg1_q.mem",
+      "bytes": 5120,
+      "sha256": "f8fe5bb0e0c90c2ae67523ee796d293722e18dd0d51309a61acc796573f53ea8"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/long_chirp_seg2_i.mem",
+      "bytes": 5120,
+      "sha256": "73273cde50e31828a450b9837f8894e6a325d80c4832fcdfe51116348d73d418"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/long_chirp_seg2_q.mem",
+      "bytes": 5120,
+      "sha256": "fb0ec17c06ace6c7ad480f6e63a889aab70c86eaea9368db3f57ad6f159b2c8b"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/long_chirp_seg3_i.mem",
+      "bytes": 5120,
+      "sha256": "e7e233497d806cb619d7e8298219a3f017d2739745b77378c831dce865330083"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/long_chirp_seg3_q.mem",
+      "bytes": 5120,
+      "sha256": "e7e233497d806cb619d7e8298219a3f017d2739745b77378c831dce865330083"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/matched_filter_multi_segment.v",
+      "bytes": 21038,
+      "sha256": "de3db46c5baf084567ba5b08649e992f4bbf4fc3d34afa26c883f6f8fb4e5111"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/matched_filter_processing_chain.v",
+      "bytes": 47638,
+      "sha256": "1e24df6f9608c92983e2e1814451215b240d8887bae9fb35a39bb247aff28b60"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/mti_canceller.v",
+      "bytes": 6871,
+      "sha256": "aaac281927e468f2e335778872f53e9fd7b75c37e5d610a054fab323486da9f8"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/nco_400m_enhanced.v",
+      "bytes": 15660,
+      "sha256": "61f9d6a0983c19285005801128b7b3997ac74e29ffd190581b5e31c27af7cf07"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/plfm_chirp_controller.v",
+      "bytes": 12500,
+      "sha256": "8fbf4e28209b179447bed8c71a5f5bf19a9a0491f3226148c8c89847f0424d3a"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/radar_mode_controller.v",
+      "bytes": 14033,
+      "sha256": "521411819c42e4adb8db8e874f98c043d75c2aac3a9d08efc0ad70b6d5794e57"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/radar_receiver_final.v",
+      "bytes": 18048,
+      "sha256": "771dab1ddd66fdc5cec730f5e7940cfd73ddf1fae0cb56c6f6847af869988f36"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/radar_system_top.v",
+      "bytes": 44526,
+      "sha256": "6f7d4af64f149acbf2652021a2d8d659476b326562f172bcdee3c74a3fc75327"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/radar_system_top_50t.v",
+      "bytes": 8878,
+      "sha256": "9c495e9e53ca6337d8fbb198fc90d1e164e3ca7f3d5cc50e2a1c1bc87abbca5f"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/radar_system_top_te0712_dev.v",
+      "bytes": 1082,
+      "sha256": "787eab49c0d155a63bd34312d8417126f68fea8775789b2d503314f81e4a75fd"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/radar_system_top_te0713_dev.v",
+      "bytes": 1140,
+      "sha256": "b2830068bb7675717d7b0cd647ce7fafacfd7c91ee7adbc6c8dc6355df410984"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/radar_system_top_te0713_umft601x_dev.v",
+      "bytes": 4624,
+      "sha256": "e6ba3160e9a84d7677aa1dfeb1f1f5a0597e5515683ecef8b29800f23756c498"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/radar_transmitter.v",
+      "bytes": 8115,
+      "sha256": "15cc182de2d7de8c29c8767ff7bf50d20984706f54da07204d36018f39b35464"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/range_bin_decimator.v",
+      "bytes": 15734,
+      "sha256": "986c424be8681e20412e5768d85c4aefafc93c3d3a3e6628f1b09406867808ae"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/run_regression.sh",
+      "bytes": 18593,
+      "sha256": "499d9fdbcd6748fd4e8e465c5e5d3604bff7c5b9a6c460fe99909c7278fdf6c9"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/rx_gain_control.v",
+      "bytes": 12094,
+      "sha256": "a7f7a104b07a34289f532deb831de3298d9170d4406e92e33ca20d9f816592aa"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/scripts/200t/build_200t.tcl",
+      "bytes": 19576,
+      "sha256": "62fdf6563d3d22e731eed8469071c83fc739cef7dbb15a43cb8203f540589771"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/scripts/50t/build_50t.tcl",
+      "bytes": 6790,
+      "sha256": "7abcae32a566f493e2e0709211019d409d432e6bffcc1baf3ec0b12dfc31bb3a"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/scripts/te0712/build_te0712_dev.tcl",
+      "bytes": 2179,
+      "sha256": "c090ca0b76448bb859c03041be3dfa4aff4b3b4830d4dff97427902e9f4fb6f7"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/scripts/te0713/build_te0713_dev.tcl",
+      "bytes": 1974,
+      "sha256": "98252a9bd2c3bb6e692c27bc0bcc9fcc11be7e79af610897d826859343679c3a"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/scripts/te0713/build_te0713_umft601x_dev.tcl",
+      "bytes": 2243,
+      "sha256": "e5ba52760be0a7c44dd045a42535589084be6c2494ca5c0ebd3de85447957c3f"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/scripts/utils/ila_capture.tcl",
+      "bytes": 26919,
+      "sha256": "dffe8a1a3457f402359b4725c137ba1af1242b8bebd31b8fb1a098773dd0d361"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/scripts/utils/insert_ila_probes.tcl",
+      "bytes": 27674,
+      "sha256": "3c49a4d66c7e5a1c494bba38d13c53561e95cfead1d5c9f476b5241d8df0179d"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/scripts/utils/program_fpga.tcl",
+      "bytes": 13647,
+      "sha256": "2dbb098192796468971914e17981ebe86aa6a99f63c3706e33cbb616f980a0d2"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/scripts/utils/run_cdc_and_netlist.tcl",
+      "bytes": 2064,
+      "sha256": "e94e0444573e2382f5180e134fb305ad13ef4a166e42d3ef81b527680a6d7aae"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/short_chirp_i.mem",
+      "bytes": 250,
+      "sha256": "7c08050b1e6298f577f1a8af77376ae95ce0db509409f4fbc182601db5111c57"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/short_chirp_q.mem",
+      "bytes": 250,
+      "sha256": "b06c4768c60f3b290f54acb776e00d705d2834404b1c40a97c12413ce0e103b4"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/ad9484_interface_400m_stub.v",
+      "bytes": 1706,
+      "sha256": "e0bf81f472fe4509e6ca2b153d85c692ab1a0b03e0e20560bef79be45b5ae09d"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/cic_dc_output.csv",
+      "bytes": 678,
+      "sha256": "517983bf1509db73a125263d36839b571fa2b9ec39f72753fe80a8ac8f155fa4"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/cic_impulse_output.csv",
+      "bytes": 133,
+      "sha256": "8599e20397152e4f581f91ff856088b9c62a7e42b1dff0f43057157f123090c5"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/cic_sine_passband.csv",
+      "bytes": 7490,
+      "sha256": "9fb1750577e44c6bf7049c3ad9466a155df42bacbdb27ed12adccce568013dff"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/cosim/adc_dc.hex",
+      "bytes": 49202,
+      "sha256": "fc24ad99752d29161ca0f5b56cb5d918965dcc47542f01cf606cfb7a82b89894"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/cosim/adc_multi_target.hex",
+      "bytes": 49202,
+      "sha256": "84f79969f535797f8888781205448ec5ef2e304e01f338042750f0dbbda4dcaa"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/cosim/adc_noise_only.hex",
+      "bytes": 49202,
+      "sha256": "098194a27311ff92251f75ac77ca07255929436b8d788cdcbaaea195c530f9bf"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/cosim/adc_sine_1mhz.hex",
+      "bytes": 49202,
+      "sha256": "c99e0e5ba6a45dd2bdc0a7516f83ae1b3b2f2ec5fd89ef163d12e99833917e5b"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/cosim/adc_single_target.hex",
+      "bytes": 49202,
+      "sha256": "322a839d7ec55f004b4824e02fd5c2c54d24d6f40f8e71504db67888b7351c7f"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/cosim/bb_mf_test_i.hex",
+      "bytes": 5170,
+      "sha256": "d221fe76dd6db8dc0514121779a2fdb3b4cc7ef194ac8506b638d3b5412f8f30"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/cosim/bb_mf_test_q.hex",
+      "bytes": 5170,
+      "sha256": "bb4ee017e10bbce635eba577389fd7c9309d1a3688a7316a36406865c2fbc410"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/cosim/compare.py",
+      "bytes": 15602,
+      "sha256": "bf3f5e6b4427f940642725bcf5cda4e7442e1f9dbe2c5687edc850550047cf18"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/cosim/compare_dc.csv",
+      "bytes": 86333,
+      "sha256": "48328c4700f9031725ce14fb28c57cbdfb91702e33596cbfc87ca84a0589b468"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/cosim/compare_doppler.py",
+      "bytes": 10946,
+      "sha256": "2b33747adbd19d6b850d570c60899f929fe0d39795e5d78d1f5d3e203b49399c"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/cosim/compare_mf.py",
+      "bytes": 10882,
+      "sha256": "7051d0b0271fe91b8449260976df67a0f82b58f6199d712e039d08b22a23bdef"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/cosim/compare_mf_chirp.csv",
+      "bytes": 22731,
+      "sha256": "232184e5535de9eb1332b58ba09b4943f3d0c184dced0fe6197726c5d9f1073d"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/cosim/compare_mf_dc.csv",
+      "bytes": 25329,
+      "sha256": "6e33b5d1cb2a5cbff3377f2ef648a3c1c9b9f70e2fd926f5ad0077caba0bce93"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/cosim/compare_mf_impulse.csv",
+      "bytes": 20977,
+      "sha256": "7d8ee5ec5fbc4651c17f0d93ed27132f60e288189c2f0d4792269d78460954b8"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/cosim/compare_mf_tone5.csv",
+      "bytes": 27853,
+      "sha256": "c5cfaa329687f628f4290cd9098ee488c3e2ab26b449aa0664918f3070e6dd5a"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/cosim/compare_multi_target.csv",
+      "bytes": 153598,
+      "sha256": "0670ef8cafb778c4e6798d1cf6a60abb71d8e7bb54460c3549b8b39633f64228"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/cosim/compare_noise_only.csv",
+      "bytes": 126512,
+      "sha256": "d64edb3f119e093537f693d09dce560aea209737baf5c58c9b0f99534eb4477a"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/cosim/compare_sine_1mhz.csv",
+      "bytes": 124455,
+      "sha256": "4a75cda4e0350bc3b5fd8f1ed971d6e6b987bd5093c8b02799cc04b30d0c8656"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/cosim/compare_single_target.csv",
+      "bytes": 122391,
+      "sha256": "c4f72e40df9b584122b2f9f3d7454605e29048056f61547ce17d8ed71b0a2951"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/cosim/doppler_golden_py_moving.csv",
+      "bytes": 20840,
+      "sha256": "23030e593d8510153a2f73b4f9b1d69584b67384f9e2611ca516d4a766539d40"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/cosim/doppler_golden_py_moving.hex",
+      "bytes": 18482,
+      "sha256": "43e40040681fc43c7d21af85609e2bbde7bc46dec3538cfeb4b67b94f6806dc4"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/cosim/doppler_golden_py_stationary.csv",
+      "bytes": 20819,
+      "sha256": "028098d2a04f3e7291cc656c608c1c3e27866aa72fe9cee37c4ad1155965c0e6"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/cosim/doppler_golden_py_stationary.hex",
+      "bytes": 18482,
+      "sha256": "8701b1d1bb884c9f2af4737a67cde17bdfec9b21f2f99a15f403a83ebfe56c95"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/cosim/doppler_golden_py_two_targets.csv",
+      "bytes": 20866,
+      "sha256": "3e6e4a1949e3b78f8aa91cbd07a8eda901d378385a980e5e305ca4e96a524386"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/cosim/doppler_golden_py_two_targets.hex",
+      "bytes": 18482,
+      "sha256": "beac889813cb5e76fceed8cc13a492138ef1d0724833f1aee37d49f3d0cb15ba"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/cosim/doppler_input_moving.hex",
+      "bytes": 18482,
+      "sha256": "eef5adf6f08d90fafbe03162353697274204742ba2f71f88ffa7a01b82addce3"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/cosim/doppler_input_stationary.hex",
+      "bytes": 18482,
+      "sha256": "30a0090da6a2ff962fcb074b0cdb12bf4d30bfcbdb1fc0d564fcd1713dd2ec13"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/cosim/doppler_input_two_targets.hex",
+      "bytes": 18482,
+      "sha256": "396a7cf97e5c3f80f30e7807129d315ba2adfa44637a3aabafe5e4b00b8a3fe4"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/cosim/fpga_model.py",
+      "bytes": 52289,
+      "sha256": "3606506d63e0d88c3f9d9bcac2849b670b70455c268f7a5d5ca2373827aac315"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/cosim/gen_chirp_mem.py",
+      "bytes": 6565,
+      "sha256": "4218b497ce2590f2aa8117f7bbe1c4ab14d92038accfd06cbe8e411e93a5451c"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/cosim/gen_doppler_golden.py",
+      "bytes": 7342,
+      "sha256": "ba9e7ed517d8364abab16e93c77ac9cfcca20dce5965deeb0aa3a60e8833a7d5"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/cosim/gen_mf_cosim_golden.py",
+      "bytes": 6205,
+      "sha256": "e7ce9abe8a12d2f6f8237fdf7e9f5e2d2476036ac0ff7e4928aafdd8a6bf0543"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/cosim/gen_multiseg_golden.py",
+      "bytes": 17926,
+      "sha256": "a405d02e428c2875a7d433fb0fcab8f7d4495675ff7dd2b78cf2ed77e7f335ca"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/cosim/mf_golden_py_chirp.csv",
+      "bytes": 9263,
+      "sha256": "8c04742030427cd98135a9d7fa6f67d31dba8bcb9ad9ce7c7187f98bf29952e6"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/cosim/mf_golden_py_dc.csv",
+      "bytes": 9538,
+      "sha256": "6a5445a88bd702672e946b0d09552f07e6d75311a9d0407d418c95bb77ea17ae"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/cosim/mf_golden_py_i_chirp.hex",
+      "bytes": 5120,
+      "sha256": "5a4a76ff9809c635889ffa647483c090f9186bbc30f47818761f5a79477c00ee"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/cosim/mf_golden_py_i_dc.hex",
+      "bytes": 5120,
+      "sha256": "85ba0231d9d1162b3c2ce9514655448c76b9699b72aa61812cf434fb13997054"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/cosim/mf_golden_py_i_impulse.hex",
+      "bytes": 5120,
+      "sha256": "990d1fa8d5b3286b2da92d7909d0836ef20094025facce1efe224251864ec886"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/cosim/mf_golden_py_i_tone5.hex",
+      "bytes": 5120,
+      "sha256": "eaaf228c0cc7f5e989c8ffbe64bf74a9eec53c57a2ed3ad052640002748a538e"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/cosim/mf_golden_py_impulse.csv",
+      "bytes": 8382,
+      "sha256": "0c10b5bd92d7155d173eefe437db3fd8811f334089aa19ec748608ecefa8506e"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/cosim/mf_golden_py_q_chirp.hex",
+      "bytes": 5120,
+      "sha256": "417714efb8d0b908f8e0b6e20c25a7b5b6e2d648e1dc4e90df3c4c726dd41ab5"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/cosim/mf_golden_py_q_dc.hex",
+      "bytes": 5120,
+      "sha256": "68e3132b9d38ae9b3d8f41fb100c2a470f67ae4fbd7af3bbc6a911d66557b94d"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/cosim/mf_golden_py_q_impulse.hex",
+      "bytes": 5120,
+      "sha256": "dfdc12a88026ad1650c24ea9a9e235da257477a77eb9a28f287986ad2182a3b3"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/cosim/mf_golden_py_q_tone5.hex",
+      "bytes": 5120,
+      "sha256": "412841bcea6c5fcf4e1a6087dadfc21035e35d706e375bb331ec2168539d77b1"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/cosim/mf_golden_py_tone5.csv",
+      "bytes": 10800,
+      "sha256": "986d6776f21546dc0b83bfb201058101a8fabfd7216f142a06ae70c8f41fa7e8"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/cosim/mf_ref_dc_i.hex",
+      "bytes": 5120,
+      "sha256": "fb0772310ba07c29c0e69f6f632b3f743addebfb4c06163bbac0388374f378cd"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/cosim/mf_ref_dc_q.hex",
+      "bytes": 5120,
+      "sha256": "e7e233497d806cb619d7e8298219a3f017d2739745b77378c831dce865330083"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/cosim/mf_ref_impulse_i.hex",
+      "bytes": 5120,
+      "sha256": "55cd37fc60f6ffd1512778ae457fd16b063af967b90dec593db1043d8dee2e22"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/cosim/mf_ref_impulse_q.hex",
+      "bytes": 5120,
+      "sha256": "e7e233497d806cb619d7e8298219a3f017d2739745b77378c831dce865330083"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/cosim/mf_ref_tone5_i.hex",
+      "bytes": 5120,
+      "sha256": "1a142c7d1005e3902bf5ee13c76a2ba0a3047b2c2b6d14de0c530af3d000336f"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/cosim/mf_ref_tone5_q.hex",
+      "bytes": 5120,
+      "sha256": "fb59b648a0e4de86ca4abad6c43a4c81bfb0711e709fccbcab59087e3e832c31"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/cosim/mf_sig_dc_i.hex",
+      "bytes": 5120,
+      "sha256": "fb0772310ba07c29c0e69f6f632b3f743addebfb4c06163bbac0388374f378cd"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/cosim/mf_sig_dc_q.hex",
+      "bytes": 5120,
+      "sha256": "e7e233497d806cb619d7e8298219a3f017d2739745b77378c831dce865330083"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/cosim/mf_sig_impulse_i.hex",
+      "bytes": 5120,
+      "sha256": "55cd37fc60f6ffd1512778ae457fd16b063af967b90dec593db1043d8dee2e22"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/cosim/mf_sig_impulse_q.hex",
+      "bytes": 5120,
+      "sha256": "e7e233497d806cb619d7e8298219a3f017d2739745b77378c831dce865330083"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/cosim/mf_sig_tone5_i.hex",
+      "bytes": 5120,
+      "sha256": "1a142c7d1005e3902bf5ee13c76a2ba0a3047b2c2b6d14de0c530af3d000336f"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/cosim/mf_sig_tone5_q.hex",
+      "bytes": 5120,
+      "sha256": "fb59b648a0e4de86ca4abad6c43a4c81bfb0711e709fccbcab59087e3e832c31"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/cosim/multiseg_golden.csv",
+      "bytes": 49112,
+      "sha256": "2b393d96189d0df65929f38720d154a4addfb44b871787258ff0614679f77aa3"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/cosim/multiseg_golden_seg0_i.hex",
+      "bytes": 5120,
+      "sha256": "603043d2a04daf757577981e1d5282e05b00426951bdfb67d17fabe61c5abca6"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/cosim/multiseg_golden_seg0_q.hex",
+      "bytes": 5120,
+      "sha256": "c937682978137d09f6552e8f3bd0cfe6482cd894589531c9903e4ca19e52e5e4"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/cosim/multiseg_golden_seg1_i.hex",
+      "bytes": 5120,
+      "sha256": "6d000bac786fb985c2da7a9119d8174a56b9e8f4f81199551acc0cb5e688b095"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/cosim/multiseg_golden_seg1_q.hex",
+      "bytes": 5120,
+      "sha256": "38d2ed134adfca1d3f81f04e533f6d7fc339500138efcd72350110a84c10b7d2"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/cosim/multiseg_golden_seg2_i.hex",
+      "bytes": 5120,
+      "sha256": "68f15fb2b20f235cd2692c7ef5eeafd94cc2fe445a172e08874a898366c2133a"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/cosim/multiseg_golden_seg2_q.hex",
+      "bytes": 5120,
+      "sha256": "c69c5b2b9ab735c51e2b1b1cdf81c2efaa27cae01de4fcf9f457e63fe7b746a5"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/cosim/multiseg_golden_seg3_i.hex",
+      "bytes": 5120,
+      "sha256": "bc9f2d04510b2c6e19c33ebc1c2e8bcc89b39f6272c13a464a91ff28132f03ba"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/cosim/multiseg_golden_seg3_q.hex",
+      "bytes": 5120,
+      "sha256": "95c5250ddfb3b9bdea25f4e7e18a37ef3f0e9c72c632cd84f9edeed9010f26ab"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/cosim/multiseg_input_i.hex",
+      "bytes": 17589,
+      "sha256": "bfcfd3c5eceb53ce1e579480f7e1dd5324ef9972bc14bae1747360c2920d8cc2"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/cosim/multiseg_input_q.hex",
+      "bytes": 17533,
+      "sha256": "0a0d140532a8a2374bc5d9a53feccd58cb7627612a8b9ddf056591bf74d78457"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/cosim/multiseg_ref_seg0_i.hex",
+      "bytes": 5120,
+      "sha256": "2a1333fafdf5353dee1c66dcefd5506617bb7de96a051cef55f7a58ca2e4b415"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/cosim/multiseg_ref_seg0_q.hex",
+      "bytes": 5120,
+      "sha256": "93671768e8439128f52b5038de9cfa69e5fe3097516edcd6d30390e798f6b528"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/cosim/multiseg_ref_seg1_i.hex",
+      "bytes": 5120,
+      "sha256": "f9173a665914945eed056790ca77705986ed5bf5a7cfe54e729edb9d57bfc131"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/cosim/multiseg_ref_seg1_q.hex",
+      "bytes": 5120,
+      "sha256": "d14c5f7cb03425f379180ad7a353234239bb910cd39a11bf1cda287977a1918d"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/cosim/multiseg_ref_seg2_i.hex",
+      "bytes": 5120,
+      "sha256": "53ef2ca654eb5f9333d92f5dd72adac25dcd7a2d6c503c8afb24b3821205c08a"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/cosim/multiseg_ref_seg2_q.hex",
+      "bytes": 5120,
+      "sha256": "8b7d1d5796d3f45127c7791e1527985def45bf6576e3de7f6f4372bd368cb35e"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/cosim/multiseg_ref_seg3_i.hex",
+      "bytes": 5120,
+      "sha256": "34fd11419fa0e7d4382650f0532c02806c1952c0964b00b9d041760a34cd11f5"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/cosim/multiseg_ref_seg3_q.hex",
+      "bytes": 5120,
+      "sha256": "11db0ccb7ca1e02f6b0621b4780cc0905f5949b9f935e5d2bce6d82b3aec12ea"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/cosim/multiseg_short_golden.csv",
+      "bytes": 9155,
+      "sha256": "7c9d349d7801b8e767e09c34c6139499b34d84c9701da8f34a159ce6595dc23b"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/cosim/multiseg_short_golden_i.hex",
+      "bytes": 5120,
+      "sha256": "e2907774d259f99988cb176330319cceaef4b9bc4b6b61ee0841427374fc9330"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/cosim/multiseg_short_golden_q.hex",
+      "bytes": 5120,
+      "sha256": "355eabf39fa483e263007cf2523d5824eca766dd9c554d76aa2aff7f2d095c9a"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/cosim/multiseg_short_input_i.hex",
+      "bytes": 275,
+      "sha256": "f5a3c60df0880728e9da76b66ff712e6d91445aec8c2605869b33cc9cea6bb3e"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/cosim/multiseg_short_input_q.hex",
+      "bytes": 274,
+      "sha256": "210f3e69d56079a51da9b00619cf37d946dc3ae3dd0d1ee7e310db05ac934f59"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/cosim/multiseg_short_ref_i.hex",
+      "bytes": 5120,
+      "sha256": "9ec7ff62950a3ec1a3079d732621566d809a5d81b4ff7fce26a95ba7edd2784f"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/cosim/multiseg_short_ref_q.hex",
+      "bytes": 5120,
+      "sha256": "bd4814bbf451fde2e97fda814bc9d5948a1307a701f930c90335898765c5946c"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/cosim/radar_scene.py",
+      "bytes": 23927,
+      "sha256": "89b8853bd8678ab82aea12e5383153ea7e49f86e7b31e6e49606a93f37815008"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/cosim/real_data/golden_reference.py",
+      "bytes": 57202,
+      "sha256": "2150f00ec854b1e3d253b8af5b91ee32f4ddb116638c50f48298b970d344137d"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/cosim/real_data/hex/STALE_NOTICE.md",
+      "bytes": 1417,
+      "sha256": "594ae307ff990046dc83f7c942232ceee91567a5d41ff1fb5f897d27ed8937ce"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/cosim/real_data/hex/adc_chirp0.hex",
+      "bytes": 3072,
+      "sha256": "ad0b1bdbd63b49e6858fe7896a8aaaacc2050affd3f00fbaa9ba39ea4916a3d9"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/cosim/real_data/hex/chirp0_i.hex",
+      "bytes": 5120,
+      "sha256": "e5cba003d58e2a9aad21a7f226d343cda080b8d4402ce19eec5c9e905859f7aa"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/cosim/real_data/hex/chirp0_q.hex",
+      "bytes": 5120,
+      "sha256": "532308ae76200b606504249679dddd6462ba4685b5855cb174c3be83a72108f3"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/cosim/real_data/hex/decimated_range_i.hex",
+      "bytes": 10240,
+      "sha256": "e91935d9790a62c76b2fb225fc47a3622649a96828269177d64faf789457d2ad"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/cosim/real_data/hex/decimated_range_i.npy",
+      "bytes": 16512,
+      "sha256": "7188b36636f427e815153cc09a07c090116b670338912627c618b54994f1fef0"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/cosim/real_data/hex/decimated_range_q.hex",
+      "bytes": 10240,
+      "sha256": "b638a4036cd7a684c93644be86c8abbbc939e4afc89fd2b3209bbc6afffff5b0"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/cosim/real_data/hex/decimated_range_q.npy",
+      "bytes": 16512,
+      "sha256": "1f0a47b1ac29af9842eb2ad71cf83f532b75f7c577263effcd8d7c3edf9f957d"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/cosim/real_data/hex/detection_mag.npy",
+      "bytes": 16512,
+      "sha256": "d517fce2ffef9c497ac348cc2eca53b92b11dfb3e07dab1c305cc821f3013023"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/cosim/real_data/hex/detections.txt",
+      "bytes": 4231,
+      "sha256": "92fdaf3a295280430ba07f5cd0b23fcf20c39b029e1d59fad290bca6bcb135b2"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/cosim/real_data/hex/doppler_input_realdata.hex",
+      "bytes": 18432,
+      "sha256": "66e8ac88f164082fb94a16e94de5022045f2b081c6e028533c8380001d6a67df"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/cosim/real_data/hex/doppler_map_i.hex",
+      "bytes": 10240,
+      "sha256": "4cc935a23e6cb10b635ebcc14c1b825268051e451a0dbf8d50486581c3d58ad9"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/cosim/real_data/hex/doppler_map_i.npy",
+      "bytes": 16512,
+      "sha256": "a1d9c6de82dfe08ab1a775f4a4308848568826365738d3409209e9b3e850d729"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/cosim/real_data/hex/doppler_map_q.hex",
+      "bytes": 10240,
+      "sha256": "f5d8549609028559e45e1bc72e025b35d95fa3ecd2b45aa76cbcc397a7fec385"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/cosim/real_data/hex/doppler_map_q.npy",
+      "bytes": 16512,
+      "sha256": "a7bed508eeb531fb4dab13ab18482c144df5f73821ff6a72becd17a6cf6f0099"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/cosim/real_data/hex/doppler_ref_i.hex",
+      "bytes": 10240,
+      "sha256": "4cc935a23e6cb10b635ebcc14c1b825268051e451a0dbf8d50486581c3d58ad9"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/cosim/real_data/hex/doppler_ref_q.hex",
+      "bytes": 10240,
+      "sha256": "f5d8549609028559e45e1bc72e025b35d95fa3ecd2b45aa76cbcc397a7fec385"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/cosim/real_data/hex/fullchain_cfar_det.hex",
+      "bytes": 4096,
+      "sha256": "47bcde3f1410100452f60a55e210d0ebc4c335369dfc72a766e6a59bdcb1fafd"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/cosim/real_data/hex/fullchain_cfar_detections.txt",
+      "bytes": 269,
+      "sha256": "113c6a3675cea452eb79374b53d51634df0a222e0113aac84c5756b609da1b34"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/cosim/real_data/hex/fullchain_cfar_flags.npy",
+      "bytes": 2176,
+      "sha256": "e5b8c417ed82f057251ac7c0ab8a68574085cae041ca053ea05e6bf8993e67c5"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/cosim/real_data/hex/fullchain_cfar_mag.hex",
+      "bytes": 12288,
+      "sha256": "bc7e7ee820a79212a2015d54c0cde387c84102187cb7d36285a48d9c410ec8b0"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/cosim/real_data/hex/fullchain_cfar_mag.npy",
+      "bytes": 16512,
+      "sha256": "694c2d9795e5a01f9a78c4c35e58b90e5e6ba6a0ca3f016fd780ac393cc26fa3"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/cosim/real_data/hex/fullchain_cfar_thr.hex",
+      "bytes": 12288,
+      "sha256": "609db514a4286cba9116413e45bc69aa45d66e243900627cc6bb3a00544fafe0"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/cosim/real_data/hex/fullchain_cfar_thr.npy",
+      "bytes": 16512,
+      "sha256": "67e90dd2ddc3d05d91ac04b3486fed65521c9db3af5f286783bfef9f6371a0ee"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/cosim/real_data/hex/fullchain_detection_mag.hex",
+      "bytes": 12288,
+      "sha256": "4c2580443722fd47cb3fc98f14c67e02328b94787edc0a50c2eead616c786730"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/cosim/real_data/hex/fullchain_detections.txt",
+      "bytes": 2451,
+      "sha256": "e08d8ff1e6c5f396a27ea861216c10634088c679f29359a85dc088663b66cbb3"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/cosim/real_data/hex/fullchain_doppler_i.npy",
+      "bytes": 16512,
+      "sha256": "dd1fd610279ceff3eaa730e40278ac84b23761a40e2601dcd48851f2137c12c1"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/cosim/real_data/hex/fullchain_doppler_q.npy",
+      "bytes": 16512,
+      "sha256": "41b4cd419927c0653f669d3af07614fd889846773e5b64b7dc887f4464041e7a"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/cosim/real_data/hex/fullchain_doppler_ref_i.hex",
+      "bytes": 10240,
+      "sha256": "e8a298bbafb6a99f76ceb319fdfcdec302bebf9f19130cd6bcd658abe65c8566"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/cosim/real_data/hex/fullchain_doppler_ref_packed.hex",
+      "bytes": 18432,
+      "sha256": "d4cc17df3c9e8707282af479e2443df05c3774a67adadba50f7761499f3b6904"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/cosim/real_data/hex/fullchain_doppler_ref_q.hex",
+      "bytes": 10240,
+      "sha256": "7d5840c636d02528f78a861e06c05b6a776f088bd0cdd4625db206d9db4a90cf"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/cosim/real_data/hex/fullchain_mti_doppler_i.npy",
+      "bytes": 16512,
+      "sha256": "401d11567c13cff9882395ce15d5e8827fa7c6c04e992cd25470ec238b78b8db"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/cosim/real_data/hex/fullchain_mti_doppler_q.npy",
+      "bytes": 16512,
+      "sha256": "e54605785fc15e118f377c78de11a4fbf23defa66ce0d03a83f06a1979cb4a62"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/cosim/real_data/hex/fullchain_mti_doppler_ref_i.hex",
+      "bytes": 10240,
+      "sha256": "a4ef94938a4ae25e0347d2bd1686359bd7aa08ae30d442bf4d9e9361e6fafdee"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/cosim/real_data/hex/fullchain_mti_doppler_ref_q.hex",
+      "bytes": 10240,
+      "sha256": "c5afd4e771c1d4153916fea906305b1500d9b8e5b2f1c69bdf777554d181b446"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/cosim/real_data/hex/fullchain_mti_i.npy",
+      "bytes": 16512,
+      "sha256": "cd0c71877cc3788417ee841bfc2da711e1c962b687dc99b9f4da2110cb6cdb40"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/cosim/real_data/hex/fullchain_mti_q.npy",
+      "bytes": 16512,
+      "sha256": "99fa959220e58dfb6f053cff8cbaa44c02f30de2dce09b755bb6f920a2fc2bd9"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/cosim/real_data/hex/fullchain_mti_ref_i.hex",
+      "bytes": 10240,
+      "sha256": "fa356c150b9c3a1f517cc3df7e0703312de8c22e156934a30af263403f511a54"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/cosim/real_data/hex/fullchain_mti_ref_q.hex",
+      "bytes": 10240,
+      "sha256": "b2abdf7099fc2215916386cffcdce3fb301d6ca8c08e00f2260bffbb93fbc458"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/cosim/real_data/hex/fullchain_notched_ref_i.hex",
+      "bytes": 10240,
+      "sha256": "ad9b2a9e1312f0ce31cae0fe71597dc775df9ff168fe95dfd8e38a7f633a880b"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/cosim/real_data/hex/fullchain_notched_ref_packed.hex",
+      "bytes": 18432,
+      "sha256": "aab0945eaf019e97e569b1b93f374950a88eee538cbbe856120f791332741b98"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/cosim/real_data/hex/fullchain_notched_ref_q.hex",
+      "bytes": 10240,
+      "sha256": "92b36df5a3dfefffa1dc0e4c1346c0c22d1e46a20af78a86fd47e5cf855a0b46"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/cosim/real_data/hex/fullchain_range_input.hex",
+      "bytes": 294912,
+      "sha256": "f7359c045865123c2f2959b2dc4cf6adb614af0ec536e9fcae0ae1bf4be6f27a"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/cosim/real_data/hex/post_ddc_i.hex",
+      "bytes": 163840,
+      "sha256": "92781f150496287d890d63304cbc17989fcb2dec5a252cbb39ff26c18380ed2d"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/cosim/real_data/hex/post_ddc_q.hex",
+      "bytes": 163840,
+      "sha256": "fe8eb85901b5587505f2e1f6a347b241800c61302baca8852927c68cc77234c0"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/cosim/real_data/hex/range_fft_all_i.npy",
+      "bytes": 262272,
+      "sha256": "000a2ab7f15f3410e83f5a4336bfe132fb2610edc9e585ed780dc5136254cb4a"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/cosim/real_data/hex/range_fft_all_q.npy",
+      "bytes": 262272,
+      "sha256": "12fbf55c82fe2747c461bfc83930283a3b571d02201c22c78fbfbe6fdad5e2a8"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/cosim/real_data/hex/range_fft_chirp0_i.hex",
+      "bytes": 5120,
+      "sha256": "0be0575104570e32b227ba5ce14c5572c97517892514925c550dd84d18d7f62c"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/cosim/real_data/hex/range_fft_chirp0_q.hex",
+      "bytes": 5120,
+      "sha256": "0dbe28e9cfd604f0081973c3180c1321bb5e86cdad7abdced7614124dc809709"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/cosim/ref_chirp_i.hex",
+      "bytes": 5170,
+      "sha256": "a80ee06171d4ac38aa330b285ffa29c343348b050e5d88fb9917637baf2c32a4"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/cosim/ref_chirp_q.hex",
+      "bytes": 5170,
+      "sha256": "997e3702973e57d07a58f442493fe0a91b7eb8a460654f3a3c81cc175e548829"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/cosim/rtl_bb_dc.csv",
+      "bytes": 43950,
+      "sha256": "1c713431068b0f87bdf1a65c246240a56513c199d300e43fd9e7b01a740875a6"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/cosim/rtl_bb_multi_target.csv",
+      "bytes": 66046,
+      "sha256": "f793cbf70f872ddeba18252cecc4d35eb5affa165510f77fc45fffe8dc101241"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/cosim/rtl_bb_noise_only.csv",
+      "bytes": 55159,
+      "sha256": "8cc652c5ff73e6a64d4a787375b67b88b299769bc24098bbc3f3d8ec5502c02a"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/cosim/rtl_bb_sine_1mhz.csv",
+      "bytes": 57923,
+      "sha256": "f8dea13dcba85b67dc460c52119798b77160c73480d00e7f1331aaae7d2e0cf1"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/cosim/rtl_bb_single_target.csv",
+      "bytes": 54104,
+      "sha256": "abe495ac0c232dcbb06ce2b5f5836b3a9fb23d9e03336bbe945d5b96499128f5"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/cosim/rtl_mf_chirp.csv",
+      "bytes": 9283,
+      "sha256": "23274f1cbe9074432b68183bfb8f72b96c056d7e8b269736f1455e3d456b6f07"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/cosim/rtl_mf_dc.csv",
+      "bytes": 9558,
+      "sha256": "411cfc44aa9f1d0c1c619a364824fa22e126f6a96cd7d6327c2308b5246d437a"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/cosim/rtl_mf_impulse.csv",
+      "bytes": 8402,
+      "sha256": "12d978e2f85b78248cf8ed91df9dbe4c825c2fe3f1f22316fc7fb61d5ff92d97"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/cosim/rtl_mf_tone5.csv",
+      "bytes": 10820,
+      "sha256": "35fc78bda3e8fef81860819e6ab5d33bb32e374bbdee9f3ee39d8acd8eec0db5"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/cosim/rx_final_doppler_out.csv",
+      "bytes": 52327,
+      "sha256": "73878f594f4c12d5eb2aee9a8d5e19ea1f8c03b2fab60b95dc14359772313923"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/cosim/scenario_info.txt",
+      "bytes": 994,
+      "sha256": "4a39fbdad3a027ae6a5f6442ac2195bfeb7f69481dc593c2d5ee6344437c3e7e"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/cosim/validate_mem_files.py",
+      "bytes": 21781,
+      "sha256": "56a213ff6f61ebdbe1d0f09699046791406c08f9ad29c8bcf1ec67c76e7a8cd6"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/ddc_120mhz_output.csv",
+      "bytes": 84104,
+      "sha256": "47311b412b9ef8e4b3865af3c3c25b3b1ac1a76dd4c23ff7fece00ac252b3741"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/fir_dc_output.csv",
+      "bytes": 748,
+      "sha256": "b4daba4e70655c33987772de75dc25ef66fe23207344024ae8f0748a73d3a472"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/fir_impulse_output.csv",
+      "bytes": 228,
+      "sha256": "478d5f23497cf600eb0d56a386817769667bf3cede535d5858d810d19d453216"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/fir_sine_passband.csv",
+      "bytes": 7511,
+      "sha256": "b888aeb357864e450413c1d48d0df9920201d13b51bd22ce5c9d3d6f54d50ab6"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/gen_mf_golden_ref.py",
+      "bytes": 9543,
+      "sha256": "601e0c1c82a0c19078754caff2a7921d1bdbd6f307825a6004cf78e0d02b6d84"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/golden/golden_doppler.mem",
+      "bytes": 20224,
+      "sha256": "2a406bf84cccecc5c02f4264829eccf2526be7ec17f74b68b747a42d4723c86c"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/mf_golden_out_i_case1.hex",
+      "bytes": 5120,
+      "sha256": "49a7d268dcf762f754f43b1c60865cb39b1059e16c0e9093cec6fd14adc2a343"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/mf_golden_out_i_case2.hex",
+      "bytes": 5120,
+      "sha256": "685f3836b36e24ef0506407b035d62de4da69c2fe662ecc8fdff65f008c09ff2"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/mf_golden_out_i_case3.hex",
+      "bytes": 5120,
+      "sha256": "9d6b6b67f546527297f615864dfd261fe2b24bc267e4bed7e3b667e13004ee8a"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/mf_golden_out_i_case4.hex",
+      "bytes": 5120,
+      "sha256": "55cd37fc60f6ffd1512778ae457fd16b063af967b90dec593db1043d8dee2e22"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/mf_golden_out_q_case1.hex",
+      "bytes": 5120,
+      "sha256": "e7e233497d806cb619d7e8298219a3f017d2739745b77378c831dce865330083"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/mf_golden_out_q_case2.hex",
+      "bytes": 5120,
+      "sha256": "26df329e3999c1b190a7a5ba5e40e549cc23bd3be82d032e01e4168704c76cbf"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/mf_golden_out_q_case3.hex",
+      "bytes": 5120,
+      "sha256": "83f2f95eacf06b71bee64c2710b90dd5bf704a9ab3c50c9d931269350e4798ed"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/mf_golden_out_q_case4.hex",
+      "bytes": 5120,
+      "sha256": "e7e233497d806cb619d7e8298219a3f017d2739745b77378c831dce865330083"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/mf_golden_ref_i_case1.hex",
+      "bytes": 5120,
+      "sha256": "fb0772310ba07c29c0e69f6f632b3f743addebfb4c06163bbac0388374f378cd"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/mf_golden_ref_i_case2.hex",
+      "bytes": 5120,
+      "sha256": "1a142c7d1005e3902bf5ee13c76a2ba0a3047b2c2b6d14de0c530af3d000336f"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/mf_golden_ref_i_case3.hex",
+      "bytes": 5120,
+      "sha256": "a94ed73d8df6932247b298131b498d47d2f771d202563fa4a8831fd1d84ad25b"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/mf_golden_ref_i_case4.hex",
+      "bytes": 5120,
+      "sha256": "55cd37fc60f6ffd1512778ae457fd16b063af967b90dec593db1043d8dee2e22"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/mf_golden_ref_q_case1.hex",
+      "bytes": 5120,
+      "sha256": "e7e233497d806cb619d7e8298219a3f017d2739745b77378c831dce865330083"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/mf_golden_ref_q_case2.hex",
+      "bytes": 5120,
+      "sha256": "fb59b648a0e4de86ca4abad6c43a4c81bfb0711e709fccbcab59087e3e832c31"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/mf_golden_ref_q_case3.hex",
+      "bytes": 5120,
+      "sha256": "7d8dddd62f768df1051c22a7d1b2e5c3cb8b2b4d0122336ab3c5e7f7cd297766"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/mf_golden_ref_q_case4.hex",
+      "bytes": 5120,
+      "sha256": "e7e233497d806cb619d7e8298219a3f017d2739745b77378c831dce865330083"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/mf_golden_sig_i_case1.hex",
+      "bytes": 5120,
+      "sha256": "fb0772310ba07c29c0e69f6f632b3f743addebfb4c06163bbac0388374f378cd"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/mf_golden_sig_i_case2.hex",
+      "bytes": 5120,
+      "sha256": "1a142c7d1005e3902bf5ee13c76a2ba0a3047b2c2b6d14de0c530af3d000336f"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/mf_golden_sig_i_case3.hex",
+      "bytes": 5120,
+      "sha256": "1a142c7d1005e3902bf5ee13c76a2ba0a3047b2c2b6d14de0c530af3d000336f"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/mf_golden_sig_i_case4.hex",
+      "bytes": 5120,
+      "sha256": "55cd37fc60f6ffd1512778ae457fd16b063af967b90dec593db1043d8dee2e22"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/mf_golden_sig_q_case1.hex",
+      "bytes": 5120,
+      "sha256": "e7e233497d806cb619d7e8298219a3f017d2739745b77378c831dce865330083"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/mf_golden_sig_q_case2.hex",
+      "bytes": 5120,
+      "sha256": "fb59b648a0e4de86ca4abad6c43a4c81bfb0711e709fccbcab59087e3e832c31"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/mf_golden_sig_q_case3.hex",
+      "bytes": 5120,
+      "sha256": "fb59b648a0e4de86ca4abad6c43a4c81bfb0711e709fccbcab59087e3e832c31"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/mf_golden_sig_q_case4.hex",
+      "bytes": 5120,
+      "sha256": "e7e233497d806cb619d7e8298219a3f017d2739745b77378c831dce865330083"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/mf_golden_summary.txt",
+      "bytes": 3011,
+      "sha256": "59e25965897fea12792da0946971e12d0bfca043305ce6525100e3a6a1795cd7"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/mf_pipeline_output.csv",
+      "bytes": 1190,
+      "sha256": "3c0ed9310f11d6544afb48e990cdf73b0e5c51752fe67dd455d0e40d27791ae2"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/nco_120mhz_output.csv",
+      "bytes": 1683,
+      "sha256": "10fa541adcea8583674095ffd649da5989746a50e66a2a1d7f0e96cfa2b734cc"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/nco_1mhz_output.csv",
+      "bytes": 9044,
+      "sha256": "1c335e41b86ec63f0d45b92121ee4bae6cfb8708513bf67ab3641e48d57ef773"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/nco_freq_switch.csv",
+      "bytes": 3148,
+      "sha256": "71bd0bd570cf6daaab6983a64d0ac01292869064ffe5e1885bf8897f0388c2d7"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/nco_quadrature.csv",
+      "bytes": 1059,
+      "sha256": "fa1a5dac8f7e1c4554a0bd5cf576ddf91316eb40f363cf1d7eddb1741cb58362"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/radar_system_tb.v",
+      "bytes": 21932,
+      "sha256": "bc261d145c7f881edcf9602fe3b08565760421f69dc17a96cf81de3ac2170969"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/tb_ad9484_xsim.v",
+      "bytes": 14353,
+      "sha256": "500a7a0c42c22fdef922e87202e587a76b872a8e526f21acc07612081cd8ee57"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/tb_cdc_modules.v",
+      "bytes": 36916,
+      "sha256": "9d96d90192ea67261ee638ab69abf8948df3f23cddea776b5973a7ca047671ca"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/tb_cfar_ca.v",
+      "bytes": 23778,
+      "sha256": "8eaea4311846b1bf64e563bb8fd040894ea43a8b875f6916f54e906dc5e6a380"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/tb_chirp_contract.v",
+      "bytes": 19634,
+      "sha256": "730e8f3ffaa74b2de6df4904bf0ece37c948fbdb4728ced2897712f7ee6728c4"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/tb_chirp_controller.v",
+      "bytes": 17751,
+      "sha256": "55b6c3d18762930085746c0ebd288b93f68ede68a72ffad8a657ed79b4efd75f"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/tb_cic_decimator.v",
+      "bytes": 16085,
+      "sha256": "ccf1200ba3767f3f46acdff3b0f34b569a88b766ddb245b0bd5cfc3c71db9065"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/tb_ddc_400m.v",
+      "bytes": 11096,
+      "sha256": "ecdd632fc26652c98dc473906a58c3f7852c79a98a96a51581c5d954aaa6dab8"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/tb_ddc_cosim.v",
+      "bytes": 12101,
+      "sha256": "9d41e280495a8dc826bfa1db1e9080227727a8fff4e515514ee90483e0222614"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/tb_ddc_input_interface.v",
+      "bytes": 12883,
+      "sha256": "0446a23cb9debdbaa0b4758ab5d33c746aad42cf15fa28172802a3183bdb5392"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/tb_doppler_cosim.v",
+      "bytes": 16484,
+      "sha256": "ad1fe7dcc917d41a5c2872d533c9bc37f15318f8fbc81441354e1ab77933860c"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/tb_doppler_realdata.v",
+      "bytes": 12227,
+      "sha256": "bce6f0738558a67778873cb4b2468e364556b154dc0a9dc1476c943886404444"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/tb_edge_detector.v",
+      "bytes": 6816,
+      "sha256": "8733cb4d0ab39f4af185cf492cdb6217d39c9c7770dec8759f2f1fe2939ba529"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/tb_fft_engine.v",
+      "bytes": 16914,
+      "sha256": "24d5babc4fb99abc3866bcc4680db4c744bbed30e1481ebb2437d3ccc68d9ffd"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/tb_fir_lowpass.v",
+      "bytes": 14826,
+      "sha256": "aafa104108cfc5651e7955fd82f4f222684c0d4342e7a201cf3dc4f70d4de3dc"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/tb_fpga_self_test.v",
+      "bytes": 7668,
+      "sha256": "aa9bd913287d2065f159c2cfd2f5605db3ce33a4eb80e1961ff3e2036bef759c"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/tb_freq_matched_filter.v",
+      "bytes": 15794,
+      "sha256": "5924d4cfe41e37906f143830cba174bc1e4250b1bdea943cac5a96a8017cf090"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/tb_fullchain_mti_cfar_realdata.v",
+      "bytes": 26632,
+      "sha256": "d41a912beec0824089ae18b2701817f7ac4349061d41b48ffd4ca85792f1789c"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/tb_fullchain_realdata.v",
+      "bytes": 17058,
+      "sha256": "d86db19c5154d1c2ab26013b9a4bfa47df306ba7cbe516f74d9bfc88c8e76267"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/tb_latency_buffer.v",
+      "bytes": 19003,
+      "sha256": "f7b78e398b0766ae8e4ca165e466a0fd5a4eea785b01a9b965fd04e0c72012b1"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/tb_matched_filter_processing_chain.v",
+      "bytes": 32947,
+      "sha256": "c49a374506a344e12767667da8170b86cebf9cbaa7e407eae828afc1097bd82e"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/tb_mf_chain_synth.v",
+      "bytes": 23848,
+      "sha256": "748bbb5e3730ebc09b21c4ec628080a2be0aedd0d8d8673c96695b34ff362394"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/tb_mf_cosim.v",
+      "bytes": 10273,
+      "sha256": "7917520bedafe670f8c3eb8b133c802a1e07715b5c10c7241aa6081d2433b82c"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/tb_mti_canceller.v",
+      "bytes": 14665,
+      "sha256": "c1f06d7826ffffb443e6f7cb53346cbb57a63af8e731f2921b5dc4b7ac5c09c5"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/tb_multiseg_cosim.v",
+      "bytes": 24230,
+      "sha256": "f4c9046bda44f5eb6be834c3611e1dc5d0252a8ae19888d5273410de95c4e30c"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/tb_nco_400m.v",
+      "bytes": 15209,
+      "sha256": "f927a6d0af99616dac4396224f9b973f44b6265803f136c16567df640d65c48c"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/tb_nco_xsim.v",
+      "bytes": 15387,
+      "sha256": "39d57eec9a2441eca18a702d480c2048243116263e8f94393e0edda2f3ac2957"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/tb_radar_mode_controller.v",
+      "bytes": 35672,
+      "sha256": "f69ef0ef6424a40225576134b11d9b56c5792d73787d78d3358f78e59c4f5d52"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/tb_radar_receiver_final.v",
+      "bytes": 32613,
+      "sha256": "8c043c2d5fbd37929b889a205cc2046a49d5e904dd0549217d20d2169f878fdc"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/tb_range_bin_decimator.v",
+      "bytes": 38563,
+      "sha256": "98dd71802cb4370b2f4472bd4babec54c2d7815c801f0b515c8da77fe22e597b"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/tb_range_fft_realdata.v",
+      "bytes": 9097,
+      "sha256": "e50a3425291e07ed704a6b4709c613fdd98a03c8702aa5811007da26dbdedc40"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/tb_rx_gain_control.v",
+      "bytes": 31963,
+      "sha256": "68f27e9cb775150b2bebdd3102c129eaab49c838ab45e026f8705021b7a11041"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/tb_system_e2e.v",
+      "bytes": 45218,
+      "sha256": "01ba9525d9e83a179d8c07c604d37eb1961f75ca6645539ce0c3bb5bc7204178"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/tb_threshold_detector.v",
+      "bytes": 11253,
+      "sha256": "382cb949290b80285575fbd414c4d08b3a6c6a42262e7bdfc4528b606e489fc1"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/tb/tb_usb_data_interface.v",
+      "bytes": 46837,
+      "sha256": "8ea023041501faa5522d61918de0c2b369cdd73d265db333d269e3b6843f04da"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/usb_data_interface.v",
+      "bytes": 31916,
+      "sha256": "bca2110d69c03ffb504ff9627276c49b418b33af9f79098ead11bd7ecbb57a64"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/usb_data_interface_ft2232h.v",
+      "bytes": 27085,
+      "sha256": "e7ac3324d64c759b4cbc4783d5d64a3ffb74d48c503571f0d8097bfae0d17a0e"
+    },
+    {
+      "path": "9_Firmware/9_2_FPGA/xfft_16.v",
+      "bytes": 7872,
+      "sha256": "d9ba6cc7fafb8bce90bc0fbca17ec6492c6375f692d46ddbdc61406ea142fe30"
+    },
+    {
+      "path": "9_Firmware/9_3_GUI/GUI_PyQt_Map.py",
+      "bytes": 61205,
+      "sha256": "caed41a5b9a6cdcb0c50269a20bf255eefd950ae58bb99ff99f8bdb573d082f5"
+    },
+    {
+      "path": "9_Firmware/9_3_GUI/GUI_V5.py",
+      "bytes": 64557,
+      "sha256": "cebe1d44cb7c22074e40f93a31036995ffa459e4b8f1434beca76757e75b9f5c"
+    },
+    {
+      "path": "9_Firmware/9_3_GUI/GUI_V5_Demo.py",
+      "bytes": 53622,
+      "sha256": "95c33afcf1eaff4424f39c43f63d7bc819ce8d5fabe96023418626389f09aa24"
+    },
+    {
+      "path": "9_Firmware/9_3_GUI/GUI_V6.gif",
+      "bytes": 3063642,
+      "sha256": "951405e9f9da0799f12855783788c73b1e4d17507d8affb9474ad45cd0f95eda"
+    },
+    {
+      "path": "9_Firmware/9_3_GUI/GUI_V6.py",
+      "bytes": 75517,
+      "sha256": "038dcadedfd26319ae0b03cd25b9368cfba77a94bbd74d6c77a3a923daac1373"
+    },
+    {
+      "path": "9_Firmware/9_3_GUI/GUI_V65_Tk.py",
+      "bytes": 65013,
+      "sha256": "ff701a4afa2d01798fe4aabfddec91d1114cf22b694679bc4e5deda0f9850287"
+    },
+    {
+      "path": "9_Firmware/9_3_GUI/GUI_V6_Demo.py",
+      "bytes": 48349,
+      "sha256": "9594bc489d3cac7c636a6c599ba347be78ec007ee56977cc25d3d381712bf97e"
+    },
+    {
+      "path": "9_Firmware/9_3_GUI/GUI_V7_PyQt.py",
+      "bytes": 781,
+      "sha256": "18547a770fc52c879b8f16b4bbb09b3ad1e1c32766f525ef077fc4379241c59f"
+    },
+    {
+      "path": "9_Firmware/9_3_GUI/GUI_versions.txt",
+      "bytes": 724,
+      "sha256": "0c844ec7706fbc89cfcee5fe8e6d995e06d8b97114ef7fd3d9dbf634abfb692c"
+    },
+    {
+      "path": "9_Firmware/9_3_GUI/adi_agc_analysis.py",
+      "bytes": 13292,
+      "sha256": "2ab8f19492c709cda83338c4b11c17b0f42ffb5d0ad01db839b040ef637a8208"
+    },
+    {
+      "path": "9_Firmware/9_3_GUI/radar_protocol.py",
+      "bytes": 30864,
+      "sha256": "f54ac3295643ebf6be90ca5233aa62f0179f628c18576ea1190496f2d79a6bde"
+    },
+    {
+      "path": "9_Firmware/9_3_GUI/requirements_dashboard.txt",
+      "bytes": 275,
+      "sha256": "3c9e17a4b4981f6b671be398b569e644b70af96603e8f96391695a887059adbc"
+    },
+    {
+      "path": "9_Firmware/9_3_GUI/requirements_pyqt_gui.txt",
+      "bytes": 580,
+      "sha256": "7a866fb957596c352ddcf24f2f75b9a022d244e617ba54be3571613edc4633bb"
+    },
+    {
+      "path": "9_Firmware/9_3_GUI/requirements_v7.txt",
+      "bytes": 414,
+      "sha256": "eeb5a08e4aea87b6f75c1e0598b84ff55181c66bb03a97bdf5161bd4fde3828e"
+    },
+    {
+      "path": "9_Firmware/9_3_GUI/smoke_test.py",
+      "bytes": 7633,
+      "sha256": "b219210b034bfb6c730c3d89b29e1a3cb68cda35295e9bf985e771073974451a"
+    },
+    {
+      "path": "9_Firmware/9_3_GUI/test_GUI_V65_Tk.py",
+      "bytes": 37713,
+      "sha256": "355770659d54b25f9866e14604860d901597465a2c0fa1b04805fc3530a08e56"
+    },
+    {
+      "path": "9_Firmware/9_3_GUI/test_radar_data.csv",
+      "bytes": 475630,
+      "sha256": "1ddf0e9d22faf312d7db5ac0517972f56449f7245e36d176f86e754edebab8e5"
+    },
+    {
+      "path": "9_Firmware/9_3_GUI/test_v7.py",
+      "bytes": 38769,
+      "sha256": "b8f36c7f0e6bc7c57095897273ea7aea8d2a0f3c823bd43ea69ef377d4eeac9e"
+    },
+    {
+      "path": "9_Firmware/9_3_GUI/v7/__init__.py",
+      "bytes": 3281,
+      "sha256": "4ebef0c267768e8355a22cbc3635d4de042322dd43f8ca632dcb17faa32e2583"
+    },
+    {
+      "path": "9_Firmware/9_3_GUI/v7/agc_sim.py",
+      "bytes": 8118,
+      "sha256": "4f9093d4b01e204cbbc2ce25653f5da23f658687a43c505c2e9acf0b0a68ebf9"
+    },
+    {
+      "path": "9_Firmware/9_3_GUI/v7/dashboard.py",
+      "bytes": 83133,
+      "sha256": "222ba37941212df31ca7e89bd8678d1249b5bac5fe9cdbbbc6e005602d6d11e5"
+    },
+    {
+      "path": "9_Firmware/9_3_GUI/v7/hardware.py",
+      "bytes": 6133,
+      "sha256": "50efab1fd64929c6aa54a46f62b6d5439a0884cb93f37a7f7dd69e7b6c5e9720"
+    },
+    {
+      "path": "9_Firmware/9_3_GUI/v7/map_widget.py",
+      "bytes": 22492,
+      "sha256": "65fe5038e2399b6ffe1a4fd2520da6d227f693db20e30207399036a63fa1dc6b"
+    },
+    {
+      "path": "9_Firmware/9_3_GUI/v7/models.py",
+      "bytes": 9246,
+      "sha256": "30214a55871558061ea30ca495e421f52532a1063ed78c7df2828adaf432cb15"
+    },
+    {
+      "path": "9_Firmware/9_3_GUI/v7/processing.py",
+      "bytes": 19288,
+      "sha256": "74621b4b1a7cb74285cb0404d7736d0ea50aceca6981b68b1b66a05f752d07a9"
+    },
+    {
+      "path": "9_Firmware/9_3_GUI/v7/replay.py",
+      "bytes": 10621,
+      "sha256": "5ed08562d3047ea83f450e9a294451a34bc18c8087cd0532656e51a62f9a396d"
+    },
+    {
+      "path": "9_Firmware/9_3_GUI/v7/software_fpga.py",
+      "bytes": 10485,
+      "sha256": "9c78e6c087e1840c9dd8769454080590e37ae17aeae0c9092d7b546644666c04"
+    },
+    {
+      "path": "9_Firmware/9_3_GUI/v7/workers.py",
+      "bytes": 19368,
+      "sha256": "a9dc91dde7742d46a2344cf8d3d12e3cef1dfa13eb230e3d57927f3d4a8311b6"
+    },
+    {
+      "path": "9_Firmware/tests/cross_layer/.gitignore",
+      "bytes": 163,
+      "sha256": "cba03b630915d9707c3bbe9facc59de1d98a94ae3e78178b1e43ed0b7bff6d78"
+    },
+    {
+      "path": "9_Firmware/tests/cross_layer/adar1000_vm_reference.py",
+      "bytes": 10980,
+      "sha256": "0fbc0c446e47d15861cca3bf008473eed71f7978048cdb0f164c5a5517446877"
+    },
+    {
+      "path": "9_Firmware/tests/cross_layer/contract_parser.py",
+      "bytes": 27274,
+      "sha256": "46fae810f4e113f8dea69dbeab9458b512f6a496223e2a40d40c9d1874e7d3bd"
+    },
+    {
+      "path": "9_Firmware/tests/cross_layer/stm32_settings_stub.cpp",
+      "bytes": 2669,
+      "sha256": "74c8210822b3ffb49e5714ce89a1f9d22984a0a8ed428f13f559492efda1ffe3"
+    },
+    {
+      "path": "9_Firmware/tests/cross_layer/tb_cross_layer_ft2232h.v",
+      "bytes": 29299,
+      "sha256": "eb8ce5b80fb7615e09557cbcc7b37d5022a2083b6971c8c8af6d5f262b29a280"
+    },
+    {
+      "path": "9_Firmware/tests/cross_layer/test_cross_layer_contract.py",
+      "bytes": 54211,
+      "sha256": "b485fb4b40cb2fdca598b0ab71146da10d18d2fdac2f1721aba3258767afdecc"
+    },
+    {
+      "path": "9_Firmware/tools/uart_capture.py",
+      "bytes": 11372,
+      "sha256": "087bb28e70e8f1c35c8e0bcadbf9e656cd36c84b9903b48f9d62bf854da7eff8"
+    },
+    {
+      "path": "AGENTS.md",
+      "bytes": 1560,
+      "sha256": "c5e0081651d75684642a94dcca38867ee84250f013f6432cbb9af5388e9966f9"
+    },
+    {
+      "path": "CONTRIBUTING.md",
+      "bytes": 4852,
+      "sha256": "984f5fe0605d532f0cca6f2bae2395927edfb70103de3c9c28a7a86eadfad695"
+    },
+    {
+      "path": "Licence",
+      "bytes": 5970,
+      "sha256": "f6aa5570b72e43c69e2e2774416c58ce0a7350413536a6231cdd53ec82e57f4a"
+    },
+    {
+      "path": "README.md",
+      "bytes": 13054,
+      "sha256": "bf965050d14b95d14d3261e8224c6facfef9de6cb1cc25bf8e0e812411200629"
+    },
+    {
+      "path": "config/pilot.json",
+      "bytes": 1569,
+      "sha256": "0c6428eee523a32ef6937ed06aaad526272e6c3a161442cf213eb7bcd765473e"
+    },
+    {
+      "path": "docs/.nojekyll",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs/AERIS_Antenna_Report.pdf",
+      "bytes": 1653518,
+      "sha256": "a23574276ef8b9f3c6c20f22c90002d0d576e949ebdf301cc4d28524b24300b1"
+    },
+    {
+      "path": "docs/AERIS_Simulation_Report.pdf",
+      "bytes": 9624545,
+      "sha256": "66364c5530cfc7e05d5801a102d2454cd42df4bbaf3c8463526949df8eb69a0a"
+    },
+    {
+      "path": "docs/AERIS_Simulation_Report_v2.pdf",
+      "bytes": 233215,
+      "sha256": "ae8ce4b16360ea5c627e2c3798e9c6d591ac27cfd3c2c5a04ca64f0c979fa63e"
+    },
+    {
+      "path": "docs/architecture.html",
+      "bytes": 3451,
+      "sha256": "5be36f22e2356118a7911770bf11efb4fa840e3fa9b30701e5651738a233d561"
+    },
+    {
+      "path": "docs/artifacts/te0713-te0701-heartbeat-2026-03-21.bit",
+      "bytes": 9730792,
+      "sha256": "b21e57a8ec2f7b11895eb315ffa135e9c3807957e0d58964716c772dd41d3991"
+    },
+    {
+      "path": "docs/artifacts/te0713-te0701-heartbeat-2026-03-21.md",
+      "bytes": 966,
+      "sha256": "b3cbfe4d8806d8f3de3ab8062134990a1e1aeba6417358682d75c591c11a77a6"
+    },
+    {
+      "path": "docs/artifacts/te0713-te0701-umft601x-dev-2026-03-21.bit",
+      "bytes": 9730801,
+      "sha256": "442bb575b7c2731d044c3c11769b5758d88d64913a8a3f8ae27b4bd1ab99122a"
+    },
+    {
+      "path": "docs/artifacts/te0713-te0701-umft601x-dev-2026-03-21.md",
+      "bytes": 3037,
+      "sha256": "8fbcb2bfe1f96737239cd960dc20698b15e841efe877b56d12b4b449e3155a31"
+    },
+    {
+      "path": "docs/artifacts/te0713-te0701-umft601x-dev-timing-2026-03-21.rpt",
+      "bytes": 1872213,
+      "sha256": "3a562a8abb7df296b7da6b061cbf5c307a0ec049f38fece60fb2f39b26e12d36"
+    },
+    {
+      "path": "docs/assets/img/0044.jpg",
+      "bytes": 125074,
+      "sha256": "785fa206dd4ca59f1a39bd26a4f46db27089cecbbd9a0dbef4f79f6eb3d6ad8f"
+    },
+    {
+      "path": "docs/assets/img/3fb1dabf-2c6d-4b5d-b471-48bc461ce914.jpg",
+      "bytes": 269288,
+      "sha256": "d6695017eb9bba588b79ab5bf6a0a3965ba257111c9be306c3fb46ff94a596d5"
+    },
+    {
+      "path": "docs/assets/img/Antenna_Array.jpg",
+      "bytes": 90814,
+      "sha256": "8c5be5fd10bec45924510d7a3b0c252b13879cf78e9e8ca2497697811bae43f8"
+    },
+    {
+      "path": "docs/assets/img/GUI.jpg",
+      "bytes": 102265,
+      "sha256": "18ed0c20671e103c3dc0e4b0af349c3250d2ce25204cf25cb8e0142be4a8bd59"
+    },
+    {
+      "path": "docs/assets/img/GUI_V6.gif",
+      "bytes": 3063642,
+      "sha256": "951405e9f9da0799f12855783788c73b1e4d17507d8affb9474ad45cd0f95eda"
+    },
+    {
+      "path": "docs/assets/img/PCBWAY.jpg",
+      "bytes": 61784,
+      "sha256": "b28bd7ae82b6e9ecbc5d1ff60f5af0e1ce51572ee4246511179352449b34b098"
+    },
+    {
+      "path": "docs/assets/img/RADAR_V6.jpg",
+      "bytes": 186550,
+      "sha256": "93cfe5784162ab15ae9bd6faca8d78c14dfc681d537ffc78c3674bc6326f5327"
+    },
+    {
+      "path": "docs/assets/img/RADAR_V6_V2.jpg",
+      "bytes": 282816,
+      "sha256": "29c6ca9d2d454844b3ff66237649681e7dd1a0489ab7ee19d5a4a658c42e610d"
+    },
+    {
+      "path": "docs/assets/img/RADAR_V6_V2.png",
+      "bytes": 454081,
+      "sha256": "b0a6cb6ff0d50a08f27e81db662ba4a6da5bebe29d532a3096300b2433e3bf04"
+    },
+    {
+      "path": "docs/assets/img/SplitRing_test.mp4",
+      "bytes": 1622125,
+      "sha256": "a1ba167799968b9af64c563954b4aa4573482b0b178ab4d99f83f6c840ae9633"
+    },
+    {
+      "path": "docs/assets/img/b79a6fe3-5abf-473d-b3e2-178e6a9cf4da - Copie.jpg",
+      "bytes": 152797,
+      "sha256": "f46dff117c4122a4cdd99d68b003e7b88811d816fcee830034eff3ba54ec2844"
+    },
+    {
+      "path": "docs/assets/style.css",
+      "bytes": 3530,
+      "sha256": "0da9df1d64f9cb6c594e4d0eba2389a24180463a0caf7dae726ea0cc84dc4cf2"
+    },
+    {
+      "path": "docs/board-day-worksheet.html",
+      "bytes": 8401,
+      "sha256": "572ee6a7292199a435cacb6bb05e40a43261c18de9d667d4541be0737fc19c93"
+    },
+    {
+      "path": "docs/bring-up.html",
+      "bytes": 10844,
+      "sha256": "03cf6303e2b328510233766074941711eb4b7e8ca218d2b202db7aae14331766"
+    },
+    {
+      "path": "docs/cloud-mcp-pilot.md",
+      "bytes": 8975,
+      "sha256": "3e118b7bb2388b9b10d47590871085d8cb034feba18798d7909d5e9678638628"
+    },
+    {
+      "path": "docs/implementation-log.html",
+      "bytes": 11715,
+      "sha256": "82994f587105637f11974e0baae501305fbf856a76ba5bfdfaadc1461f0e8e8e"
+    },
+    {
+      "path": "docs/index.html",
+      "bytes": 3984,
+      "sha256": "dcc6a618898212c330beeba09aa4e8f9e9f83913caabf85c858b11d8bdeb6cf4"
+    },
+    {
+      "path": "docs/release-notes.html",
+      "bytes": 15391,
+      "sha256": "01fd4244ec90e597930e0d19e78964a197c733323b6dfdee97def9b900d3e702"
+    },
+    {
+      "path": "docs/reports.html",
+      "bytes": 38901,
+      "sha256": "b42ca73ca506ef05baea868db3b979d197ebdea43798ecaa03bed1e1b2654a2d"
+    },
+    {
+      "path": "pyproject.toml",
+      "bytes": 2237,
+      "sha256": "b5c52d7f119b4cbaa3bb7f4e711f32d86f5c8a74fe927f3963e4a9b7f8e9a65a"
+    },
+    {
+      "path": "tests/test_pilot.py",
+      "bytes": 11745,
+      "sha256": "1c9253e158caaf8aba42200b707f88db8e6a7b2d4c482825c7540ee59600d21c"
+    },
+    {
+      "path": "tools/__init__.py",
+      "bytes": 74,
+      "sha256": "67485a41aa32485289c391bdc0f5e51f9e1d45bfe2e1cd5f31bdb78a5e608bba"
+    },
+    {
+      "path": "tools/pilot.py",
+      "bytes": 12284,
+      "sha256": "1a46f735da60b4e05df05e2aea3cbb1172b0e29fdc9cc7b7152c8bee29829ef5"
+    },
+    {
+      "path": "uv.lock",
+      "bytes": 41806,
+      "sha256": "79a6b6969efc61d855a2888cf0151e81de47a908f769a1ce2c791dd8b1d05385"
+    }
+  ]
+}
